@@ -147,6 +147,11 @@
     margin: 0 auto;
     padding: 2.25rem 1.5rem 4rem;
   }
+  @media (min-width: 901px) {
+  .container {
+    padding-top: 7.75rem;
+  }
+}
 
   /* Header Block */
   .doc-header {
@@ -277,6 +282,11 @@
     color: var(--text-muted);
     margin-left: 0.3rem;
   }
+  section.chapter,
+h2.chapter-title,
+h3.subchapter-title {
+  scroll-margin-top: 85px;
+}
 
   /* Info Grids (Location, Contacts, Hours, Features) */
   .info-grid-2 {
