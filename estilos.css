@@ -91,11 +91,14 @@
     padding: 0.3rem 0.55rem;
     border-radius: 4px;
     transition: background-color 0.15s, color 0.15s;
+    border: 1px solid var(--border-light);
   }
 
   .nav-links a:hover {
     background-color: var(--bg-subtle);
     color: var(--accent-red);
+    border-color: var(--accent-red);
+    
   }
 
   .tools-bar {
