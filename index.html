@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>São Luiz Teatro Municipal — Sala Luis Miguel Cintra | Rider Técnico / Technical Rider 2026–2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <nav class="topbar" aria-label="Navegação do Rider Técnico">
+    <div class="topbar-inner">
+      <a href="#topo" class="brand-mini">
+        <img id="topbarLogo" src="imagens/logo-sao-luiz.png" alt="São Luiz Teatro Municipal">
+        <span id="topbarBrand">SLMC · Rider Técnico</span>
+      </a>
+      <div class="nav-links" id="navLinks"></div>
+      <div class="tools-bar">
+        <input type="search" id="riderSearch" class="search-input" placeholder="Pesquisar equipamento..." aria-label="Pesquisar equipamento">
+        <button type="button" class="btn-print" onclick="window.print()">Imprimir / PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" id="topo">
+    <div id="searchStatus" class="search-status">
+      <span id="searchCount"></span>
+      <button type="button" class="search-clear" onclick="clearSearch()">Limpar pesquisa</button>
+    </div>
+
+    <header class="doc-header">
+      <div class="doc-title-group">
+        <h1 id="docInstitution">São Luiz Teatro Municipal</h1>
+        <div class="venue-sub" id="docVenue">Sala Luis Miguel Cintra</div>
+        <p class="rider-label" id="docRiderLabel">Rider Técnico <em>Technical rider</em> · 2026 / 2027</p>
+      </div>
+      <div class="doc-logo">
+        <img id="docLogo" src="imagens/logo-sao-luiz.png" alt="São Luiz Teatro Municipal">
+      </div>
+    </header>
+
+    <div id="heroContainer"></div>
+    <div id="chaptersContainer"></div>
+
+    <footer class="doc-footer">
+      <div id="footerLeft"><strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra · Rider Técnico / <em>Technical Rider</em></div>
+      <div id="footerRight">Temporada 2026 / 2027 · Rua António Maria Cardoso, 38, 1200-027 Lisboa</div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
