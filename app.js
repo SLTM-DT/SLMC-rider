@@ -421,18 +421,28 @@ function handleInitialHash() {
   if (!topbar) return;
 
   const mobileQuery = window.matchMedia("(max-width: 900px)");
+  let lastScrollY = window.scrollY;
 
   function updateTopbarVisibility() {
+    const currentScrollY = window.scrollY;
+
     if (!mobileQuery.matches) {
       topbar.classList.remove("topbar-scrolled");
+      lastScrollY = currentScrollY;
       return;
     }
 
-    if (window.scrollY > 40) {
+    if (currentScrollY <= 40) {
+      topbar.classList.remove("topbar-scrolled");
+    } else if (currentScrollY > lastScrollY + 4) {
+      // A descer: esconde a barra
       topbar.classList.add("topbar-scrolled");
-    } else {
+    } else if (currentScrollY < lastScrollY - 4) {
+      // A subir: mostra a barra
       topbar.classList.remove("topbar-scrolled");
     }
+
+    lastScrollY = currentScrollY;
   }
 
   updateTopbarVisibility();
