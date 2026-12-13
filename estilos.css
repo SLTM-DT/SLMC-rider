@@ -529,7 +529,7 @@ h3.subchapter-title {
   }
   }
 
-  /* Print */
+ /* Print */
   @media print {
     .topbar, .search-status {
       display: none !important;
@@ -538,8 +538,24 @@ h3.subchapter-title {
       max-width: 100%;
       padding: 0;
     }
-    figure.doc-figure {
+    h2.chapter-title,
+    h3.subchapter-title,
+    .info-card h4 {
       break-inside: avoid;
+      page-break-inside: avoid;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    figure.doc-figure,
+    .info-card,
+    .shared-badge,
+    .bilingual-intro,
+    tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    thead {
+      display: table-header-group;
     }
     table {
       font-size: 0.82rem;
@@ -547,6 +563,32 @@ h3.subchapter-title {
     a {
       color: var(--text-primary);
       text-decoration: none;
+    }
+    thead th {
+      background-color: #f2f2f2 !important;
+      color: var(--text-primary) !important;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .doc-title-group h1 {
+      font-size: 1.45rem !important;
+      color: #595959 !important;
+    }
+    .doc-title-group .venue-sub {
+      font-size: 1rem !important;
+      color: #666666 !important;
+    }
+    .doc-title-group .rider-label {
+      font-size: 0.85rem !important;
+      color: #767676 !important;
+    }
+    footer.doc-footer,
+    footer.doc-footer p,
+    footer.doc-footer div,
+    footer.doc-footer span,
+    footer.doc-footer a {
+      font-size: 0.74rem !important;
+      color: #767676 !important;
     }
   }
   mark.search-hit {

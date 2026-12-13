@@ -52,7 +52,7 @@ function createFigureElement(block) {
   const img = document.createElement('img');
   img.src = block.src;
   img.alt = block.alt || '';
-  img.loading = 'lazy';
+  img.decoding = 'async';
   fig.appendChild(img);
   if (block.caption) {
     const cap = document.createElement('figcaption');
