@@ -509,7 +509,7 @@
     transition: transform 0.25s ease, opacity 0.25s ease;
   }
 
-  .topbar.topbar-at-top {
+  .topbar.topbar-scrolled {
     transform: translateY(-100%);
     opacity: 0;
     pointer-events: none;
