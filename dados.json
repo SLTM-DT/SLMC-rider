@@ -38,6 +38,10 @@
     {
       "href": "#comunicacoes",
       "label": "6. Comunicações"
+    },
+    {
+      "href": "#anexos",
+      "label": "7. Anexos"
     }
   ],
   "heroFigure": {
@@ -4803,6 +4807,64 @@
                 {
                   "html": "Preto e branco <span class=\"en-sub\">B&amp;W</span>"
                 }
+              ]
+            }
+          ]
+        }    
+        
+      ]
+      
+    },
+    {
+      "id": "anexos",
+      "title": "7. ANEXOS <em>ANNEXES</em>",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Documentação complementar, plantas técnicas e ficheiros de apoio."
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "html": "Documento <em>Document</em>",
+              "class": ""
+            },
+            {
+              "html": "Descrição / Ligação <em>Description / Link</em>",
+              "class": ""
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "html": "Desenhos Técnicos <em>Technical drawings</em>",
+                  "class": "col-type",
+                  "rowspan": 2
+                },
+                {
+                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (PDF)"
+                }
+              ]
+            },
+            {
+              "cells": [
+                
+                {
+                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027.dwg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (DWG)"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "Guia do São Luiz <em>São Luiz Guide</em>",
+                  "class": "col-type"
+                },
+                {
+                  "html": "<a href=\"https://guia-saoluiz.my.canva.site/guia\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Guia do São Luiz <em>São Luiz Giude</em></a>"
+              }
               ]
             }
           ]
