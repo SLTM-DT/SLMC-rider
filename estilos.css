@@ -604,3 +604,12 @@ tr.search-target-row {
   margin-top: 1.5rem;
   margin-bottom: 1rem;
 }
+.table-wrap th.col-center,
+.table-wrap td.col-qty {
+  text-align: center;
+  white-space: nowrap;
+  word-break: keep-all;
+  min-width: 72px;
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
+}
