@@ -421,10 +421,10 @@ function handleInitialHash() {
   if (!topbar) return;
 
   const mobileQuery = window.matchMedia("(max-width: 900px)");
-  let lastScrollY = window.scrollY;
+  let lastScrollY = Math.max(0, window.scrollY);
 
   function updateTopbarVisibility() {
-    const currentScrollY = window.scrollY;
+    const currentScrollY = Math.max(0, window.scrollY);
 
     if (!mobileQuery.matches) {
       topbar.classList.remove("topbar-scrolled");
@@ -432,13 +432,15 @@ function handleInitialHash() {
       return;
     }
 
+    const delta = currentScrollY - lastScrollY;
+
     if (currentScrollY <= 40) {
       topbar.classList.remove("topbar-scrolled");
-    } else if (currentScrollY > lastScrollY + 4) {
-      // A descer: esconde a barra
+    } else if (delta > 6) {
+      // A descer com alguma margem: esconde a barra
       topbar.classList.add("topbar-scrolled");
-    } else if (currentScrollY < lastScrollY - 4) {
-      // A subir: mostra a barra
+    } else if (delta < -1) {
+      // Assim que começa a subir: mostra a barra
       topbar.classList.remove("topbar-scrolled");
     }
 
