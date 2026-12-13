@@ -502,6 +502,9 @@
     .search-input {
       width: 145px;
     }
+    .table-wrap table {
+      min-width: 600px;
+    }
   }
 
   /* Print */
