@@ -420,18 +420,18 @@ function handleInitialHash() {
   const topbar = document.querySelector(".topbar");
   if (!topbar) return;
 
-  const mobileQuery = window.matchMedia("(max-width: 780px)");
+  const mobileQuery = window.matchMedia("(max-width: 900px)");
 
   function updateTopbarVisibility() {
     if (!mobileQuery.matches) {
-      topbar.classList.remove("topbar-at-top");
+      topbar.classList.remove("topbar-scrolled");
       return;
     }
 
     if (window.scrollY > 40) {
       topbar.classList.add("topbar-scrolled");
     } else {
-      topbar.classList.remove("topbar-at-scrolled");
+      topbar.classList.remove("topbar-scrolled");
     }
   }
 
