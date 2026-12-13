@@ -1,7 +1,7 @@
 {
   "meta": {
     "pageTitle": "São Luiz Teatro Municipal — Sala Luis Miguel Cintra | Rider Técnico / Technical Rider 2026–2027",
-    "topbarBrand": "SLMC · Rider Técnico",
+    "topbarBrand": "Sala Luis Miguel Cintra · Rider Técnico",
     "logoSrc": "imagens/logo-sao-luiz.png",
     "logoAlt": "São Luiz Teatro Municipal",
     "institution": "São Luiz Teatro Municipal",
@@ -2518,6 +2518,12 @@
           "title": "Distribuição de Sinal e Rede <em>Signal and Network Distribution</em>",
           "type": "info_card"
         },
+            {
+          "type": "figure",
+          "src": "imagens/plateia-boca-cena.jpg",
+          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
+          "caption": "© Estelle Valente"
+        },
         {
           "type": "subchapter",
           "title": "4.1. PA <em>P.A. System</em>"
@@ -3933,12 +3939,7 @@
             }
           ]
         },
-        {
-          "type": "figure",
-          "src": "imagens/plateia-boca-cena.jpg",
-          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
-          "caption": "© Estelle Valente"
-        },
+    
         {
           "type": "subchapter",
           "title": "4.8. Tripés e Acessórios de Microfone <em>Microphone Stands &amp; Accessories</em>"
@@ -4216,10 +4217,17 @@
       "id": "video",
       "title": "5. Vídeo <em>Video</em>",
       "blocks": [
+         {
+          "type": "figure",
+          "src": "imagens/cabine-projecao.jpg",
+          "alt": "Antiga cabine de projeção cinematográfica do São Luiz Teatro Municipal",
+          "caption": "© Estelle Valente"
+        },
         {
           "type": "shared_badge",
           "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em>Note: Shared Venue Equipment</em>"
         },
+      
         {
           "type": "subchapter",
           "title": "5.1. Projetores e Lentes <em>Projectors &amp; Lenses</em>"
@@ -4433,7 +4441,7 @@
             }
           ]
         },
-        {
+      {
           "type": "subchapter",
           "title": "5.3. Controlo e Distribuição de Sinal <em>Control &amp; Signal Distribution</em>"
         },
@@ -4494,9 +4502,27 @@
             {
               "cells": [
                 {
-                  "html": "Distribuição HDMI <em>HDMI Distribution</em>",
+                  "html": "Conversão de Sinal <em>Signal Conversion</em>",
+                  "class": "col-type"
+                },
+                {
+                  "html": "<a href=\"https://www.blackmagicdesign.com/pt/products/microconverters/techspecs/W-CONU-09\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Blackmagic Micro Converter BiDirectional SDI/HDMI 3G"
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Bidirecional SDI ↔ HDMI até 1080p60 <span class=\"en-sub\">Bidirectional SDI ↔ HDMI up to 1080p60</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "Distribuição e Extensão HDMI <em>HDMI Distribution &amp; Extension</em>",
                   "class": "col-type",
-                  "rowspan": 2
+                  "rowspan": 6
                 },
                 {
                   "html": "<a href=\"https://www.lindy.eu/Audio-Video/4-Port-HDMI-18G-Splitter\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Lindy 4 Port HDMI 10.2G Splitter</a>"
@@ -4513,7 +4539,7 @@
             {
               "cells": [
                 {
-                  "html": "Cabo HDMI AOC 100m"
+                  "html": "<a href=\"https://www.nanocable.com/pt/producto/cabo-hdmi-v20-aoc-4k60hz-18gbps-a-m-a-m-preto-100-m\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Cabo HDMI AOC 100m"
                 },
                 {
                   "html": "2",
@@ -4521,6 +4547,62 @@
                 },
                 {
                   "html": "HDMI 2.0 4K@60Hz 18 Gbps"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://manuals.plus/thomann/496918-swissonic-hdmi-cat-extender-80-4k-uhd-manual\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Swissonic HDMI Cat Extender 80 4K"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Extensor HDMI sobre Cat (até 80 m) <span class=\"en-sub\">HDMI over Cat extender (up to 80 m)</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://hallresearch.com/product/at-uhd-ex-70c-tx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-70C-TX"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Transmissor HDMI → RJ45 <span class=\"en-sub\">HDMI → RJ45 transmitter</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.markertek.com/Attachments/Manuals/Atlona/AT-UHD-EX-100CE-RX-Manual.pdf?srsltid=AY6E960drv-59TvDrc2FmP7iH4amKe_eN_-8BugHtgfFqvsFBvp9y52u\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-100CE-RX"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Recetor RJ45 → HDMI <span class=\"en-sub\">RJ45 → HDMI receiver</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.lindy.eu/Audio-Video/100m-Cat-6-HDMI-4K60-Audio-IR-RS-232-HDBaseT-KVM-Extender\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Lindy HDMI 4K Extender Premium C6 100m"
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Par emissor/recetor sobre Cat6 (até 100 m) <span class=\"en-sub\">TX/RX kit over Cat6 (up to 100 m)</span>"
                 }
               ]
             }
@@ -4654,13 +4736,8 @@
               ]
             }
           ]
-        },
-        {
-          "type": "figure",
-          "src": "imagens/cabine-projecao.jpg",
-          "alt": "Antiga cabine de projeção cinematográfica do São Luiz Teatro Municipal",
-          "caption": "© Estelle Valente"
         }
+     
       ]
     },
     {
@@ -4801,7 +4878,7 @@
                   "html": "—"
                 },
                 {
-                  "html": "1",
+                  "html": "2",
                   "class": "col-qty"
                 },
                 {
