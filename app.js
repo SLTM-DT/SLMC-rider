@@ -429,9 +429,9 @@ function handleInitialHash() {
     }
 
     if (window.scrollY > 40) {
-      topbar.classList.remove("topbar-at-top");
+      topbar.classList.add("topbar-scrolled");
     } else {
-      topbar.classList.add("topbar-at-top");
+      topbar.classList.remove("topbar-at-scrolled");
     }
   }
 
