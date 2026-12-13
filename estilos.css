@@ -505,6 +505,15 @@
     .table-wrap table {
       min-width: 600px;
     }
+    .topbar {
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .topbar.topbar-at-top {
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+  }
   }
 
   /* Print */
