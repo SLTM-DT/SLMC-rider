@@ -4903,7 +4903,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "Documentação complementar, plantas técnicas e ficheiros de apoio."
+          "html": "Documentação complementar, plantas técnicas e ficheiros de apoio.</a><br> <span class=\"en-sub\">Supplementary documentation, technical drawings, and supporting files.</span>"
         },
         {
           "type": "table",
