@@ -169,7 +169,8 @@ function renderChapters(chapters) {
       switch (block.type) {
         case 'subchapter': {
           const h3 = document.createElement('h3');
-          h3.className = 'subchapter-title';
+          h3.className = 'subchapter-title' + (block.class ? ' ' + block.class : '');
+          if (block.id) h3.id = block.id;
           h3.innerHTML = block.title || '';
           sec.appendChild(h3);
           break;

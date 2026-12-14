@@ -16,7 +16,7 @@
       "label": "Info"
     },
     {
-      "href": "#sala",
+      "href": "#sala-lmc",
       "label": "1. Sala"
     },
     {
@@ -161,6 +161,10 @@
           "type": "subchapter",
           "title": "Horários <em>Operating Hours</em>"
         },
+     {
+      "href": "#sala-lmc",
+      "label": "1. Sala"
+    },
     
         {
           "type": "table",
@@ -213,6 +217,7 @@
       
         {
           "type": "subchapter",
+          "id": "sala-lmc",
           "title": "Sala Luis Miguel Cintra"
         },
         {
@@ -1182,7 +1187,7 @@
               "class": ""
             },
             {
-              "html": "<strong>Configurações:</strong> 2 configurações disponíveis (Grande e Pequena). <span class=\"en-sub\">Configurations: 2 available setups (Large and Small).</span>",
+              "html": "<strong>Configurações:</strong> 2 configurações disponíveis: Grande e Pequena. <span class=\"en-sub\">Configurations: 2 available setups: Large and Small.</span>",
               "class": ""
             }
           ],
@@ -1471,7 +1476,7 @@
             {
               "cells": [
                 {
-                  "html": "Praticáveis Nivoflex Professional <em>Nivoflex Professional platforms</em>",
+                  "html": "<a href=\"https://www.schnakenberg.de/en/mobile-platform-systems/nivoflex-scissor-platforms/nivoflex-professional.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Praticáveis Nivoflex Professional</a> <em>Nivoflex Professional platforms</em>",
                   "class": "col-type"
                 },
                 {
@@ -1502,7 +1507,7 @@
             {
               "cells": [
                 {
-                  "html": "Praticáveis Mott Stage Universal <em>Mott Stage Universal platforms</em>",
+                  "html": "<a href=\"https://mott.de/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Praticáveis Mott Stage Universal</a> <em>Mott Stage Universal platforms</em>",
                   "class": "col-type"
                 },
                 {
@@ -1634,7 +1639,7 @@
             {
               "cells": [
                 {
-                  "html": "Tripés <em>Tripods</em> — <a href=\"https://www.thomann.pt/varytec_wind_up_85_kg.htm\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Varytec Wind Up 85 kg TÜV</a>",
+                  "html": "<a href=\"https://www.thomann.pt/varytec_wind_up_85_kg.htm\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Tripés Varytec Wind Up 85 kg TÜV</a><em>Tripods</em>",
                   "class": "col-type"
                 },
                 {
