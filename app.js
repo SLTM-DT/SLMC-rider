@@ -26,8 +26,9 @@ function renderMeta(meta) {
   document.getElementById('topbarBrand').textContent = meta.topbarBrand || '';
   document.getElementById('topbarLogo').src = meta.logoSrc || '';
   document.getElementById('topbarLogo').alt = meta.logoAlt || '';
-  document.getElementById('docLogo').src = meta.logoSrc || '';
-  document.getElementById('docLogo').alt = meta.logoAlt || '';
+const docLogo = document.getElementById('docLogo');
+  docLogo.src = meta.docLogoSrc || meta.logoSrc || '';
+  docLogo.alt = meta.logoAlt || meta.institution || '';
   document.getElementById('docInstitution').textContent = meta.institution || '';
   document.getElementById('docVenue').textContent = meta.venue || '';
   document.getElementById('docRiderLabel').innerHTML = meta.riderLabel || '';
@@ -169,7 +170,7 @@ function renderChapters(chapters) {
       switch (block.type) {
         case 'subchapter': {
           const h3 = document.createElement('h3');
-          h3.className = 'subchapter-title' + (block.class ? ' ' + block.class : '');
+          h3.className = 'subchapter-title';
           if (block.id) h3.id = block.id;
           h3.innerHTML = block.title || '';
           sec.appendChild(h3);
