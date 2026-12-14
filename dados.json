@@ -113,7 +113,7 @@
           "type": "info_grid",
           "cards": [
             {
-              "neutral": true,
+              "neutral": false,
               "items": [
                 {
                   "html": "<strong>Direção Técnica</strong> <em>Technical Management</em>: João Chicó — <a href=\"mailto:joaochico@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaochico@egeac.pt</a>",
@@ -135,7 +135,7 @@
               "title": "Contactos da Equipa <em>Contacts</em>"
             },
             {
-              "neutral": false,
+              "neutral": true,
               "items": [
                 {
                   "html": "Para aceder à visita virtual em 3D das zonas de público e de bastidores do São Luiz Teatro Municipal <a href=\"https://my.matterport.com/show/?m=Wyy7hs77eEv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">clique aqui</a>.",
@@ -633,7 +633,7 @@
           "type": "info_grid",
           "cards": [
             {
-              "neutral": true,
+              "neutral": false,
               "items": [
                 {
                   "html": "Palco sem inclinação <span class=\"en-sub\">Unraked stage</span>",
@@ -678,7 +678,7 @@
           "type": "info_grid",
           "cards": [
             {
-              "neutral": true,
+              "neutral": false,
               "items": [
                 {
                   "html": "As régies situam-se atrás da segunda plateia, por debaixo do primeiro balcão. A régie de luz e vídeo fica à direita e a de som à esquerda de cena, separadas pela coxia central.",

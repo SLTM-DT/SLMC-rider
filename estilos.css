@@ -342,7 +342,7 @@ h3.subchapter-title {
     font-size: 0.82rem;
     background: var(--bg-subtle);
     border: 1px solid var(--border-light);
-    border-left: 3px solid var(--text-muted);
+    border-left: 3px solid var(--accent-red);
     color: var(--text-secondary);
     border-radius: 3px;
   }
