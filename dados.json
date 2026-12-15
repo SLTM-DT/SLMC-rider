@@ -1723,11 +1723,11 @@
             {
               "cells": [
                 {
-                  "html": "Estantes de música <em>Music stands</em>",
+                  "html": "Estantes de orquestra <em>Orchestra music stands</em>",
                   "class": "col-type"
                 },
                 {
-                  "html": "<a href=\"https://www.k-m.de/en/products/music-stands/music-stands-with-collapsible-desk/101-music-stand-black?c=3514\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">K&amp;M 101</a>"
+                  "html": "<a href=\"https://www.k-m.de/en/music-stands-with-non-collapsible-desk/118-1-orchestra-music-stand-black-stand-black-aluminum-desk\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">K&amp;M 118/1</a>"
                 },
                 {
                   "html": "24",
@@ -4573,6 +4573,24 @@
                 }
               ]
             },
+             {
+              "cells": [
+                {
+                  "html": "Reprodução <em>Playback</em>",
+                  "class": "col-type"
+                },
+                {
+                  "html": "<a href=\"https://support.apple.com/pt-pt/111949\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">MacBook Pro 15.4-inch, 2018"
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Bidirecional SDI ↔ HDMI até 1080p60 <span class=\"en-sub\">Bidirectional SDI ↔ HDMI up to 1080p60</span>"
+                }
+              ]
+            },
             {
               "cells": [
                 {
@@ -4783,11 +4801,11 @@
                   "html": "<a href=\"https://avstumpfl.com/en/projection-screens/mobile-projection-screens/monoblox/monoblox/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AV Stumpfl Fast-Fold</a>"
                 },
                 {
-                  "html": "—",
+                  "html": "1",
                   "class": "col-qty"
                 },
                 {
-                  "html": "5,00 m × 3,00 m · Cinzento claro (projeção frontal / retroprojeção) · (Comum às salas) <span class=\"en-sub\">Light grey (front / rear projection) · (Shared venue equipment)</span>"
+                  "html": "5,00 m × 3,00 m · Cinzento claro (projeção frontal / retroprojeção) <span class=\"en-sub\">Light grey (front / rear projection)</span>"
                 }
               ]
             }
@@ -4839,7 +4857,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Direção de cena <span class=\"en-sub\">Stage manager</span>"
+                  "html": "—"
                 }
               ]
             },
