@@ -1915,7 +1915,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "—"
+                  "html": "Dimerizável <span class=\"en-sub\">Dimmable</span>"
                 }
               ]
             },
@@ -3088,7 +3088,49 @@
                   "class": "col-type",
                   "rowspan": 8
                 },
+         {
+                  "html": "<a href=\"https://www.akg.com/D112MkII.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG D112</a>"
+                },
                 {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },
+                  {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/md-421-ii/md-421-ii-000984?srsltid=AY6E9621t-prVU3m2lfehAJVqj88e31gpz0ojNDjZYB8az1LamDZKfYc\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser MD 421-II</a>"
+                },
+                {
+                  "html": "4",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/e-904/e-904-500200?srsltid=AY6E961sCzLSsOiLTEzU3weYxlgWdEMomy4ZLg1n--mDF31aPpvekU1e\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser e904</a>"
+                },
+                {
+                  "html": "4",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "c/ pinça <span class=\"en-sub\">w/ clip</span>"
+                }
+              ]
+            },
+             {
+              "cells": [
+       {
                   "html": "<a href=\"https://www.shure.com/pt-BR/produtos/microfones/sm58?variant=SM58-LC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure SM58</a>"
                 },
                 {
@@ -3098,7 +3140,7 @@
                 {
                   "html": "—"
                 }
-              ]
+   ]
             },
             {
               "cells": [
@@ -3155,11 +3197,17 @@
                   "html": "—"
                 }
               ]
-            },
+            },   
+     
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/md-421-ii/md-421-ii-000984?srsltid=AY6E9621t-prVU3m2lfehAJVqj88e31gpz0ojNDjZYB8az1LamDZKfYc\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser MD 421-II</a>"
+                  "html": "Condensadores <em>Condensers</em>",
+                  "class": "col-type",
+                  "rowspan": 8
+                },
+           {
+                  "html": "<a href=\"https://omnison.com/en/product/akg-c419-condenser-clip-on-microphone/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG C419-L</a>"
                 },
                 {
                   "html": "4",
@@ -3170,24 +3218,24 @@
                 }
               ]
             },
-            {
+                {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/e-904/e-904-500200?srsltid=AY6E961sCzLSsOiLTEzU3weYxlgWdEMomy4ZLg1n--mDF31aPpvekU1e\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser e904</a>"
+                  "html": "<a href=\"https://www.dpamicrophones.com/microphones/instrument/4099?variant=29\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4099</a>"
                 },
                 {
-                  "html": "4",
+                  "html": "10",
                   "class": "col-qty"
                 },
                 {
-                  "html": "c/ pinça <span class=\"en-sub\">w/ clip</span>"
+                  "html": "10x adaptador DAD6001 <span class=\"en-sub\">10x DAD6001 adapter</span>"
                 }
               ]
-            },
+            },        
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.akg.com/D112MkII.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG D112</a>"
+                  "html": "<a href=\"https://micpedia.com/microphone/dpa-microphones-4023/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4023</a>"
                 },
                 {
                   "html": "2",
@@ -3197,14 +3245,20 @@
                   "html": "—"
                 }
               ]
+            },  
+             {
+              "cells": [
+{
+                  "html": "<a href=\"https://www.neumann.com/pt-br/products/microphones/km-184-series-180\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann KM 184</a>"
+                },
+                {
+                  "html": "10",
+                  "class": "col-qty"
+                }
+   ]
             },
             {
               "cells": [
-                {
-                  "html": "Condensadores <em>Condensers</em>",
-                  "class": "col-type",
-                  "rowspan": 5
-                },
                 {
                   "html": "<a href=\"https://www.neumann.com/pt-br/products/microphones/tlm-102\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann TLM 102</a>"
                 },
@@ -3231,6 +3285,20 @@
                 }
               ]
             },
+                     {
+              "cells": [
+                {
+                  "html": "<a href=\"https://schoeps.de/en/products/colette/microphone-amplifiers/cmc-6.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Schoeps CMC 6U</a>"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Cápsula MK 21 <span class=\"en-sub\">MK 21 capsule</span>"
+                }
+              ]
+            },
             {
               "cells": [
                 {
@@ -3244,36 +3312,8 @@
                   "html": "—"
                 }
               ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://www.dpamicrophones.com/microphones/instrument/4099?variant=29\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA d:vote 4099</a>"
-                },
-                {
-                  "html": "10",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "10x adaptador DAD6001 <span class=\"en-sub\">10x DAD6001 adapter</span>"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://omnison.com/en/product/akg-c419-condenser-clip-on-microphone/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG C419-L</a>"
-                },
-                {
-                  "html": "4",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "—"
-                }
-              ]
-            },
-            {
+            },                 
+              {
               "cells": [
                 {
                   "html": "Superfície / Boundary <em>Boundary Microphones</em>",
@@ -3373,7 +3413,7 @@
                   "html": "<a href=\"https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG CK93</a>"
                 },
                 {
-                  "html": "6",
+                  "html": "3",
                   "class": "col-qty"
                 },
                 {
@@ -3402,11 +3442,11 @@
                   "class": "col-type",
                   "rowspan": 4
                 },
-                {
-                  "html": "<a href=\"https://content-files.shure.com/publications/userGuide/en/prologue-14h-14l-user-guide.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure Prologue 14L</a>"
+            {
+                  "html": "<a href=\"https://www.audio-technica.com/pt-br/pro-31\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Audio-Technica PRO 31</a>"
                 },
                 {
-                  "html": "1",
+                  "html": "2",
                   "class": "col-qty"
                 },
                 {
@@ -3417,15 +3457,16 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.audio-technica.com/pt-br/pro-31\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Audio-Technica PRO 31</a>"
+                  "html": "<a href=\"https://content-files.shure.com/publications/userGuide/en/prologue-14h-14l-user-guide.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure Prologue 14L</a>"
                 },
                 {
-                  "html": "2",
+                  "html": "1",
                   "class": "col-qty"
                 },
                 {
                   "html": "—"
                 }
+                
               ]
             },
             {
@@ -3881,7 +3922,7 @@
                   "html": "<a href=\"https://www.klarkteknik.com/en/products/0809-AAG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Klark Teknik DN200</a>"
                 },
                 {
-                  "html": "6",
+                  "html": "5",
                   "class": "col-qty"
                 },
                 {
@@ -3941,7 +3982,7 @@
                   "html": "<a href=\"https://www.canford.co.uk/Products/20-032_EMO-E525-DI-BOX-Passive-2-channel-with-earth-lift\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">EMO E525</a>"
                 },
                 {
-                  "html": "—",
+                  "html": "1",
                   "class": "col-qty"
                 },
                 {
@@ -3992,7 +4033,7 @@
                   "html": "Grandes <span class=\"en-sub\">Tall boom stands</span>"
                 },
                 {
-                  "html": "16",
+                  "html": "25",
                   "class": "col-qty"
                 },
                 {
@@ -4020,7 +4061,7 @@
                   "html": "Base redonda <span class=\"en-sub\">Round base</span>"
                 },
                 {
-                  "html": "5",
+                  "html": "4",
                   "class": "col-qty"
                 },
                 {
@@ -4034,7 +4075,7 @@
                   "html": "Bombo <span class=\"en-sub\">Kick drum stand</span>"
                 },
                 {
-                  "html": "3",
+                  "html": "2",
                   "class": "col-qty"
                 },
                 {
