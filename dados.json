@@ -3248,14 +3248,17 @@
             },  
              {
               "cells": [
-{
+                {
                   "html": "<a href=\"https://www.neumann.com/pt-br/products/microphones/km-184-series-180\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann KM 184</a>"
                 },
                 {
                   "html": "10",
                   "class": "col-qty"
+                },
+                {
+                  "html": "—"
                 }
-   ]
+                ]
             },
             {
               "cells": [
@@ -4222,7 +4225,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.neumann.com/en-us/products/microphone-accessories/ds-120\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann DS 120</a>"
+                  "html": "<a href=\"https://www.bhphotovideo.com/c/product/219346-REG/Neumann_SMK_8_I_SMK8I_Gooseneck_Stand.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann SMK 8i</a>"
                 },
                 {
                   "html": "4",
