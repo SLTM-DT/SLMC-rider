@@ -1081,7 +1081,7 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "100Kg",
+                  "html": "150Kg",
                   "class": "col-num"
                 }
               ]
@@ -1188,7 +1188,7 @@
               "class": ""
             },
             {
-              "html": "<strong>Configurações:</strong> 2 configurações disponíveis: Grande e Pequena. <span class=\"en-sub\">Configurations: 2 available setups: Large and Small.</span>",
+              "html": "<strong>Configurações:</strong> 2 configurações disponíveis - Grande e Pequena. <span class=\"en-sub\">Configurations: 2 available setups - Large and Small.</span>",
               "class": ""
             }
           ],
@@ -1584,7 +1584,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.tallescope.co.uk/tallescopes/tallescope-models/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Escada Tallescope Model 50524</a> <em>Tallescope access ladder Model 50524</em>",
+                  "html": "<a href=\"https://www.tallescope.co.uk/tallescopes/tallescope-models/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Escada Tallescope Model 50524</a> <em>Tallescope access ladder</em>",
                   "class": "col-type"
                 },
                 {
@@ -1878,7 +1878,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Inclui iluminação <span class=\"en-sub\">Illuminated</span>"
+                  "html": "—"
                 }
               ]
             },
@@ -3134,7 +3134,7 @@
                   "html": "<a href=\"https://www.shure.com/pt-BR/produtos/microfones/sm58?variant=SM58-LC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure SM58</a>"
                 },
                 {
-                  "html": "10",
+                  "html": "11",
                   "class": "col-qty"
                 },
                 {
@@ -3291,14 +3291,14 @@
                      {
               "cells": [
                 {
-                  "html": "<a href=\"https://schoeps.de/en/products/colette/microphone-amplifiers/cmc-6.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Schoeps CMC 6U</a>"
+                  "html": "<a href=\"https://schoeps.de/en/products/stereo/sets/stereo-set-cmc-6.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Schoeps Stereo Set CMC 6U</a>"
                 },
                 {
                   "html": "2",
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cápsula MK 21 <span class=\"en-sub\">MK 21 capsule</span>"
+                  "html": "Cápsula MK 21<span class=\"en-sub\">MK 21 capsule</span>"
                 }
               ]
             },
@@ -3388,7 +3388,7 @@
                   "html": "<a href=\"https://micpedia.com/microphone/akg-se-300-b/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG SE 300 B</a>"
                 },
                 {
-                  "html": "11",
+                  "html": "12",
                   "class": "col-qty"
                 },
                 {
@@ -3911,7 +3911,7 @@
                   "html": "<a href=\"https://www.klarkteknik.com/en/products/0809-AAF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Klark Teknik DN100</a>"
                 },
                 {
-                  "html": "9",
+                  "html": "10",
                   "class": "col-qty"
                 },
                 {
@@ -3925,7 +3925,7 @@
                   "html": "<a href=\"https://www.klarkteknik.com/en/products/0809-AAG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Klark Teknik DN200</a>"
                 },
                 {
-                  "html": "5",
+                  "html": "6",
                   "class": "col-qty"
                 },
                 {
@@ -4243,11 +4243,11 @@
                   "html": "<a href=\"https://www.lpmusic.com/products/lp592a-x-claw-with-mic-mount/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">LP 592A-X</a>"
                 },
                 {
-                  "html": "2",
+                  "html": "3",
                   "class": "col-qty"
                 },
                 {
-                  "html": "Claw with Mic Mount"
+                  "html": "Pinça para percussão <span class=\"en-sub\">Claw with Mic Mount</span>"
                 }
               ]
             },
@@ -4587,7 +4587,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bidirecional SDI ↔ HDMI até 1080p60 <span class=\"en-sub\">Bidirectional SDI ↔ HDMI up to 1080p60</span>"
+                  "html": "QLab 5 Áudio + Vídeo"
                 }
               ]
             },
@@ -4911,10 +4911,6 @@
               "class": ""
             },
             {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
               "html": "Qtd. <em>Qty</em>",
               "class": "col-center"
             },
@@ -4930,9 +4926,7 @@
                   "html": "Câmara Frontal <em>Front Camera</em>",
                   "class": "col-type"
                 },
-                {
-                  "html": "—"
-                },
+            
                 {
                   "html": "1",
                   "class": "col-qty"
@@ -4948,9 +4942,7 @@
                   "html": "Câmara CCTV <em>Camera</em>",
                   "class": "col-type"
                 },
-                {
-                  "html": "—"
-                },
+              
                 {
                   "html": "2",
                   "class": "col-qty"
