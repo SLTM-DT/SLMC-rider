@@ -28,10 +28,12 @@ function setupMobileNav() {
   if (!toggleBtn || !navLinks) return;
 
   const mobileQuery = window.matchMedia('(max-width: 900px)');
+  let openedAt = 0;
 
   function setMenuOpen(isOpen) {
     navLinks.classList.toggle('is-open', isOpen);
     toggleBtn.setAttribute('aria-expanded', String(isOpen));
+    if (isOpen) openedAt = Date.now();
   }
 
   toggleBtn.addEventListener('click', event => {
@@ -46,12 +48,15 @@ function setupMobileNav() {
     }
   });
 
-  document.addEventListener('click', event => {
+  function handleOutsidePress(event) {
     if (!mobileQuery.matches) return;
     if (!navLinks.classList.contains('is-open')) return;
+    if (Date.now() - openedAt < 120) return; // evita fechar no próprio toque de abertura
     if (navLinks.contains(event.target) || toggleBtn.contains(event.target)) return;
     setMenuOpen(false);
-  });
+  }
+
+  document.addEventListener('pointerdown', handleOutsidePress, { passive: true });
 
   mobileQuery.addEventListener('change', event => {
     if (!event.matches) {
