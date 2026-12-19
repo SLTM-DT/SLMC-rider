@@ -34,7 +34,8 @@ function setupMobileNav() {
     toggleBtn.setAttribute('aria-expanded', String(isOpen));
   }
 
-  toggleBtn.addEventListener('click', () => {
+  toggleBtn.addEventListener('click', event => {
+    event.stopPropagation();
     const willOpen = !navLinks.classList.contains('is-open');
     setMenuOpen(willOpen);
   });
@@ -43,6 +44,13 @@ function setupMobileNav() {
     if (mobileQuery.matches && event.target.closest('a')) {
       setMenuOpen(false);
     }
+  });
+
+  document.addEventListener('click', event => {
+    if (!mobileQuery.matches) return;
+    if (!navLinks.classList.contains('is-open')) return;
+    if (navLinks.contains(event.target) || toggleBtn.contains(event.target)) return;
+    setMenuOpen(false);
   });
 
   mobileQuery.addEventListener('change', event => {
@@ -162,25 +170,46 @@ function createTableElement(block) {
     table.appendChild(thead);
   }
 
-  const tbody = document.createElement('tbody');
+const tbody = document.createElement('tbody');
+  let remainingFirstColRowspan = 0;
+  let groupIndex = 0;
+
   (block.rows || []).forEach(row => {
     const tr = document.createElement('tr');
+
     if (row.note !== undefined) {
       tr.className = 'table-note-row';
       const td = document.createElement('td');
       td.colSpan = row.colspan || (block.headers ? block.headers.length : 1);
       td.innerHTML = row.note;
       tr.appendChild(td);
-    } else {
-      (row.cells || []).forEach(cell => {
-        const td = document.createElement('td');
-        if (cell.class) td.className = cell.class;
-        if (cell.rowspan) td.rowSpan = cell.rowspan;
-        if (cell.colspan) td.colSpan = cell.colspan;
-        td.innerHTML = cell.html || '';
-        tr.appendChild(td);
-      });
+      tbody.appendChild(tr);
+      return;
     }
+
+    const cells = row.cells || [];
+    const firstCell = cells[0];
+    const isContinuation = remainingFirstColRowspan > 0;
+
+    if (!isContinuation) {
+      groupIndex += 1;
+      const firstRowspan = firstCell && firstCell.rowspan ? Number(firstCell.rowspan) : 1;
+      remainingFirstColRowspan = firstRowspan > 1 ? firstRowspan - 1 : 0;
+    } else {
+      remainingFirstColRowspan -= 1;
+    }
+
+    tr.dataset.zebra = groupIndex % 2 === 0 ? 'even' : 'odd';
+
+    cells.forEach(cell => {
+      const td = document.createElement('td');
+      if (cell.class) td.className = cell.class;
+      if (cell.rowspan) td.rowSpan = cell.rowspan;
+      if (cell.colspan) td.colSpan = cell.colspan;
+      td.innerHTML = cell.html || '';
+      tr.appendChild(td);
+    });
+
     tbody.appendChild(tr);
   });
 
@@ -204,10 +233,22 @@ function renderChapters(chapters) {
   const container = document.getElementById('chaptersContainer');
   container.innerHTML = '';
 
+  let startPageBreak = false;
+
   (chapters || []).forEach(ch => {
     const sec = document.createElement('section');
     sec.className = 'chapter';
     if (ch.id) sec.id = ch.id;
+
+    const isSalaLmc =
+      ch.id === 'sala' ||
+      ch.id === 'sala-luis-miguel-cintra' ||
+      /lu[ií]s\s+miguel\s+cintra/i.test(ch.title || '');
+
+    if (startPageBreak || isSalaLmc) {
+      sec.classList.add('page-break-before');
+      startPageBreak = true;
+    }
 
     const h2 = document.createElement('h2');
     h2.className = 'chapter-title';
@@ -265,7 +306,6 @@ function renderChapters(chapters) {
     container.appendChild(sec);
   });
 }
-
 let searchMarks = [];
 let currentHitIndex = -1;
 
@@ -384,6 +424,7 @@ function setupSearch() {
   const searchInput = document.getElementById('riderSearch');
   const searchStatus = document.getElementById('searchStatus');
   const searchCount = document.getElementById('searchCount');
+  if (!searchInput || !searchStatus || !searchCount) return;
   ensureSearchNavControls(searchStatus);
 
   const navControls = document.getElementById('searchNavControls');
@@ -398,7 +439,7 @@ function setupSearch() {
     clearSearchHighlights();
 
     if (!q) {
-      rows.forEach(r => r.classList.remove('hidden-row'));
+      
       searchStatus.classList.remove('active');
       return;
     }
@@ -468,26 +509,18 @@ function handleInitialHash() {
 }
 (() => {
   const topbar = document.querySelector(".topbar");
-  function setMenuOpen(isOpen) {
-    navLinks.classList.toggle('is-open', isOpen);
-    toggleBtn.setAttribute('aria-expanded', String(isOpen));
-    if (topbar) {
-      topbar.classList.toggle('menu-open', isOpen);
-      if (isOpen) {
-        topbar.classList.remove('topbar-scrolled');
-      }
-    }
-  }
-
+  
   const mobileQuery = window.matchMedia("(max-width: 900px)");
   let lastScrollY = Math.max(0, window.scrollY);
 
   function updateTopbarVisibility() {
-const currentScrollY = Math.max(0, window.scrollY);
+    const currentScrollY = Math.max(0, window.scrollY);
     const navLinks = document.getElementById('navLinks');
     const isMenuOpen = Boolean(navLinks && navLinks.classList.contains('is-open'));
+    const searchInput = document.getElementById('riderSearch');
+    const hasActiveSearch = Boolean(searchInput && searchInput.value.trim());
 
-    if (!mobileQuery.matches || isMenuOpen) {
+    if (!mobileQuery.matches || isMenuOpen || hasActiveSearch) {
       topbar.classList.remove("topbar-scrolled");
       lastScrollY = currentScrollY;
       return;

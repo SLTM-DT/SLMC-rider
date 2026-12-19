@@ -5,11 +5,11 @@
     "logoSrc": "imagens/logo-sao-luiz2.jpg",
     "logoAlt": "São Luiz Teatro Municipal",
     "docLogoSrc": "imagens/logo-sao-luiz.png",
-    "doclogoAlt": "São Luiz Teatro Municipal",
     "institution": "São Luiz Teatro Municipal",
-    "riderLabel": "Rider Técnico <em>Technical rider</em> · 2026 / 2027",
+    "riderLabel": "Rider Técnico <span class=\"en-inline\">Technical rider</span> · 2026 / 2027",
     "lastUpdated": "Atualizado: 17/12/2026",
-    "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra · Rider Técnico / <em>Technical Rider</em>",
+    "venue": "Sala Luis Miguel Cintra",
+    "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra · Rider Técnico / <span class=\"en-inline\">Technical Rider</span>",
     "footerRight": "Temporada 2026 / 2027 · Rua António Maria Cardoso, 38, 1200-027 Lisboa"
   },
   "navigation": [
@@ -99,7 +99,7 @@
                   "class": ""
                 },
                 {
-                  "html": "Autocarro <em>Bus</em>: 758  |  Elétrico <em>Tram</em>: 28, 24",
+                  "html": "Autocarro <span class=\"en-inline\">Bus</span>: 758  |  Elétrico <span class=\"en-inline\">Tram</span>: 28, 24",
                   "class": ""
                 },
                 {
@@ -118,19 +118,19 @@
               "neutral": false,
               "items": [
                 {
-                  "html": "<strong>Direção Técnica</strong> <em>Technical Management</em>: João Chicó — <a href=\"mailto:joaochico@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaochico@egeac.pt</a>",
+                  "html": "<strong>Direção Técnica</strong> <span class=\"en-inline\">Technical Management</span>:<br> João Chicó — <a href=\"mailto:joaochico@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaochico@egeac.pt</a>",
                   "class": ""
                 },
                 {
-                  "html": "<strong>Adjunto da Direção Técnica</strong> <em>Deputy Technical Management</em>: João Nunes — <a href=\"mailto:joaonunes@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaonunes@egeac.pt</a>",
+                  "html": "<strong>Adjunto da Direção Técnica</strong> <span class=\"en-inline\">Deputy Technical Management</span>:<br> João Nunes — <a href=\"mailto:joaonunes@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaonunes@egeac.pt</a>",
                   "class": ""
                 },
                 {
-                  "html": "<strong>Coordenação da Direção de Cena</strong> <em>Stage Management</em>: Marta Pedroso — <a href=\"mailto:martapedroso@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">martapedroso@egeac.pt</a>",
+                  "html": "<strong>Coordenação da Direção de Cena</strong> <span class=\"en-inline\">Stage Management</span>:<br> Marta Pedroso — <a href=\"mailto:martapedroso@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">martapedroso@egeac.pt</a>",
                   "class": ""
                 },
                 {
-                  "html": "<strong>Direção de Produção</strong> <em>Production Management</em>: Mafalda Santos — <a href=\"mailto:mafaldasantos@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">mafaldasantos@egeac.pt</a>",
+                  "html": "<strong>Direção de Produção</strong> <span class=\"en-inline\">Production Management</span>:<br> Mafalda Santos — <a href=\"mailto:mafaldasantos@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">mafaldasantos@egeac.pt</a>",
                   "class": ""
                 }
               ],
@@ -162,26 +162,21 @@
         {
           "type": "subchapter",
           "title": "Horários <em>Operating Hours</em>"
-        },
-     {
-      "href": "#sala-lmc",
-      "label": "1. Sala"
-    },
-    
+        },   
         {
           "type": "table",
           "headers": [
             {
-              "html": "Setor <em>Department</em>",
+              "html": "Setor <span class=\"en-inline\">Department</span>",
               "class": ""
             },
         
             {
-              "html": "Horário <em>Schedule</em>",
+              "html": "Horário <span class=\"en-inline\">Schedule</span>",
               "class": ""
             },
             {
-              "html": "Nota <em>Note</em>",
+              "html": "Nota <span class=\"en-inline\">Note</span>",
               "class": ""
             }
           ],
@@ -189,7 +184,7 @@
             {
               "cells": [
                 {
-                  "html": "Bilheteira <em>Box office</em>",
+                  "html": "Bilheteira <span class=\"en-sub\">Box office</span>",
                   "class": "col-type"
                 },
                 {
@@ -203,7 +198,7 @@
             {
               "cells": [
                 {
-                  "html": "Equipa Técnica <em>Technical Crew</em>",
+                  "html": "Equipa Técnica <span class=\"en-sub\">Technical Crew</span>",
                   "class": "col-type"
                 },
                 {
@@ -247,15 +242,15 @@
           "type": "table",
           "headers": [
             {
-              "html": "Piso <em>Floor</em>",
+              "html": "Piso <span class=\"en-inline\">Floor</span>",
               "class": ""
             },
             {
-              "html": "Setores <em>Seating Section</em>",
+              "html": "Setores <span class=\"en-inline\">Seating Section</span>",
               "class": ""
             },
             {
-              "html": "Lugares <em>Seats</em>",
+              "html": "Lugares <span class=\"en-inline\">Seats</span>",
               "class": "col-center"
             }
           ],
@@ -263,7 +258,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 0 <em>Ground Floor</em>",
+                  "html": "Piso 0 <span class=\"en-sub\">Ground Floor</span>",
                   "class": "col-type",
                   "rowspan": 3
                 },
@@ -301,7 +296,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 1 <em>First Floor</em>",
+                  "html": "Piso 1 <span class=\"en-sub\">First Floor</span>",
                   "class": "col-type",
                   "rowspan": 4
                 },
@@ -350,7 +345,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 2 <em>Second Floor</em>",
+                  "html": "Piso 2 <span class=\"en-sub\">Second Floor</span>",
                   "class": "col-type",
                   "rowspan": 2
                 },
@@ -404,7 +399,7 @@
             {
               "cells": [
                 {
-                  "html": "Palco <em>Stage</em>",
+                  "html": "Palco <span class=\"en-sub\">Stage</span>",
                   "class": "col-type"
                 },
                 {
@@ -424,7 +419,7 @@
             {
               "cells": [
                 {
-                  "html": "Boca de Cena <em>Proscenium</em>",
+                  "html": "Boca de Cena <span class=\"en-sub\">Proscenium</span>",
                   "class": "col-type"
                 },
                 {
@@ -444,7 +439,7 @@
             {
               "cells": [
                 {
-                  "html": "Palco à teia <em>Stage to Grid</em>",
+                  "html": "Palco à teia <span class=\"en-sub\">Stage to Grid</span>",
                   "class": "col-type"
                 },
                 {
@@ -464,7 +459,7 @@
             {
               "cells": [
                 {
-                  "html": "Palco à 3ª Varanda <em>Stage to 3rd Fly Floor</em>",
+                  "html": "Palco à 3ª Varanda <span class=\"en-sub\">Stage to 3rd Fly Floor</span>",
                   "class": "col-type"
                 },
                 {
@@ -484,7 +479,7 @@
             {
               "cells": [
                 {
-                  "html": "Palco à 2ª Varanda <em>Stage to 2nd Fly Floor</em>",
+                  "html": "Palco à 2ª Varanda <span class=\"en-sub\">Stage to 2nd Fly Floor</span>",
                   "class": "col-type"
                 },
                 {
@@ -504,7 +499,7 @@
             {
               "cells": [
                 {
-                  "html": "Palco à 1ª Varanda <em>Stage to 1st Fly Floor</em>",
+                  "html": "Palco à 1ª Varanda <span class=\"en-sub\">Stage to 1st Fly Floor</span>",
                   "class": "col-type"
                 },
                 {
@@ -524,7 +519,7 @@
             {
               "cells": [
                 {
-                  "html": "Boca de cena até à última vara <em>Proscenium to Last Fly Bar</em>",
+                  "html": "Boca de cena até à última vara <span class=\"en-sub\">Proscenium to Last Fly Bar</span>",
                   "class": "col-type"
                 },
                 {
@@ -544,7 +539,7 @@
             {
               "cells": [
                 {
-                  "html": "Fosso de orquestra (3 plataformas) <em>Orchestra Pit (3 platforms)</em>",
+                  "html": "Fosso de orquestra (3 plataformas) <span class=\"en-sub\">Orchestra Pit (3 platforms)</span>",
                   "class": "col-type"
                 },
                 {
@@ -564,7 +559,7 @@
             {
               "cells": [
                 {
-                  "html": "Área das quarteladas <em>Trapped area</em>",
+                  "html": "Área das quarteladas <span class=\"en-sub\">Trapped area</span>",
                   "class": "col-type"
                 },
                 {
@@ -584,7 +579,7 @@
             {
               "cells": [
                 {
-                  "html": "Portão de carga <em>Loading gate</em>",
+                  "html": "Portão de carga <span class=\"en-sub\">Loading gate</span>",
                   "class": "col-type"
                 },
                 {
@@ -604,7 +599,7 @@
             {
               "cells": [
                 {
-                  "html": "Monta-cargas <em>Goods lift</em>",
+                  "html": "Monta-cargas <span class=\"en-sub\">Goods lift</span>",
                   "class": "col-type"
                 },
                 {
@@ -622,7 +617,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong>: O chão do palco fica a 1,50m da cota 0 do Portão de carga · <em>Note: The stage floor is 1.50m above the loading gate's ground level</em>",
+              "note": "<strong>Nota</strong>: O chão do palco fica a 1,50m da cota 0 do Portão de carga · <span class=\"en-inline\"><strong>Note:</strong> The stage floor is 1.50m above the loading gate's ground level</span>",
               "colspan": 4
             }
           ]
@@ -722,15 +717,15 @@
           "type": "table",
           "headers": [
             {
-              "html": "Piso <em>Floor</em>",
+              "html": "Piso <span class=\"en-inline\">Floor</span>",
               "class": ""
             },
             {
-              "html": "Designação <em>Section Name</em>",
+              "html": "Designação <span class=\"en-inline\">Section Name</span>",
               "class": ""
             },
             {
-              "html": "Capacidade <em>Capacity</em>",
+              "html": "Capacidade <span class=\"en-inline\">Capacity</span>",
               "class": "col-center"
             }
           ],
@@ -738,7 +733,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 0 <em>Ground Floor</em>",
+                  "html": "Piso 0 <span class=\"en-sub\">Ground Floor</span>",
                   "class": "col-type"
                 },
                 {
@@ -753,7 +748,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 1 <em>First Floor</em>",
+                  "html": "Piso 1 <span class=\"en-sub\">First Floor</span>",
                   "class": "col-type",
                   "rowspan": 5
                 },
@@ -813,7 +808,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 2 <em>Second Floor</em>",
+                  "html": "Piso 2 <span class=\"en-sub\">Second Floor</span>",
                   "class": "col-type",
                   "rowspan": 5
                 },
@@ -873,7 +868,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 3 <em>Third Floor</em>",
+                  "html": "Piso 3 <span class=\"en-sub\">Third Floor</span>",
                   "class": "col-type",
                   "rowspan": 4
                 },
@@ -946,27 +941,27 @@
           "type": "table",
           "headers": [
             {
-              "html": "Tipo <em>Type</em>",
+              "html": "Tipo <span class=\"en-inline\">Type</span>",
               "class": ""
             },
             {
-              "html": "Qtd. <em>Qty</em>",
+              "html": "Qtd. <span class=\"en-inline\">Qty</span>",
               "class": "col-center"
             },
             {
-              "html": "L <em>W</em>",
+              "html": "L <span class=\"en-inline\">W</span>",
               "class": "col-center"
             },
             {
-              "html": "A máx. <em>H</em>",
+              "html": "A máx. <span class=\"en-inline\">H</span>",
               "class": "col-center"
             },
             {
-              "html": "A mín. <em>H</em>",
+              "html": "A mín. <span class=\"en-inline\">H</span>",
               "class": "col-center"
             },
             {
-              "html": "Carga Máx. <em>SWL</em>",
+              "html": "Carga Máx. <span class=\"en-inline\">SWL</span>",
               "class": "col-center"
             }
           ],
@@ -1088,7 +1083,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong>: As varas laterais operam diretamente por baixo das varandas técnicas. · <em>Note: The side bars operate directly underneath the fly floors.</em>",
+              "note": "<strong>Nota</strong>: As varas laterais operam diretamente por baixo das varandas técnicas. · <span class=\"en-inline\"><strong>Note:</strong> The side bars operate directly underneath the fly floors.</span>",
               "colspan": 6
             }
           ]
@@ -1217,13 +1212,18 @@
             {
               "html": "A <em>H</em>",
               "class": "col-center"
+            },
+            {
+              "html": "Material/Cor <em>Material/Color</em>",
+              "class": "col-center"
             }
+            
           ],
           "rows": [
             {
               "cells": [
                 {
-                  "html": "Bambolina Régia fixa (veludo bordeaux) <em>Fixed House Border (burgundy velvet)</em>",
+                  "html": "Bambolina Régia fixa <em>Fixed House Border</em>",
                   "class": "col-type"
                 },
                 {
@@ -1237,13 +1237,17 @@
                 {
                   "html": "4,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "Veludo bordeaux <span class=\"en-sub\">Burgundy velvet</span> ",
+                  "class": "col-num"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Pano de Boca (veludo bordeaux) <em>House Curtain (burgundy velvet)</em>",
+                  "html": "Pano de Boca <em>House Curtain</em>",
                   "class": "col-type"
                 },
                 {
@@ -1257,13 +1261,17 @@
                 {
                   "html": "10,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "Veludo bordeaux <span class=\"en-sub\">Burgundy velvet</span> ",
+                  "class": "col-num"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Meios fundos (flanela de lã preta) <em>Half-backcloths (black wool serge)</em>",
+                  "html": "Meios fundos <em>Half-backcloths</em>",
                   "class": "col-type"
                 },
                 {
@@ -1277,13 +1285,17 @@
                 {
                   "html": "8,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "Flanela de lã preta <span class=\"en-sub\">Black wool serge</span> ",
+                  "class": "col-num"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Fundo (flanela de lã preta) <em>Full backcloth (black wool serge)</em>",
+                  "html": "Fundo <em>Full backcloth</em>",
                   "class": "col-type"
                 },
                 {
@@ -1297,13 +1309,17 @@
                 {
                   "html": "8,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "Flanela de lã preta <span class=\"en-sub\">Black wool serge</span> ",
+                  "class": "col-num"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Pernas (flanela de lã preta) <em>Legs (black wool serge)</em>",
+                  "html": "Pernas <em>Legs</em>",
                   "class": "col-type"
                 },
                 {
@@ -1317,13 +1333,17 @@
                 {
                   "html": "8,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "Flanela de lã preta <span class=\"en-sub\">Black wool serge</span> ",
+                  "class": "col-num"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Bambolinas (flanela de lã preta) <em>Borders (black wool serge)</em>",
+                  "html": "Bambolinas <em>Borders</em>",
                   "class": "col-type"
                 },
                 {
@@ -1336,6 +1356,10 @@
                 },
                 {
                   "html": "3,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "Flanela de lã preta <span class=\"en-sub\">Black wool serge</span> ",
                   "class": "col-num"
                 }
               ]
@@ -1357,6 +1381,10 @@
                 {
                   "html": "8,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "—",
+                  "class": "col-num"
                 }
               ]
             },
@@ -1376,6 +1404,10 @@
                 },
                 {
                   "html": "8,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "—",
                   "class": "col-num"
                 }
               ]
@@ -1397,6 +1429,10 @@
                 {
                   "html": "8,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "—",
+                  "class": "col-num"
                 }
               ]
             },
@@ -1417,6 +1453,10 @@
                 {
                   "html": "8,00m",
                   "class": "col-num"
+                },
+                {
+                  "html": "—",
+                  "class": "col-num"
                 }
               ]
             },
@@ -1436,6 +1476,10 @@
                 },
                 {
                   "html": "8,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "—",
                   "class": "col-num"
                 }
               ]
@@ -2003,7 +2047,7 @@
               "neutral": true,
               "items": [
                 {
-                  "html": "<strong>Protocolo</strong> <em>Protocol</em>: DMX-512A / Art-Net / sACN",
+                  "html": "<strong>Protocolo</strong> <span class=\"en-inline\">Protocol</span>: DMX-512A / Art-Net / sACN",
                   "class": ""
                 },
                 {
@@ -2274,7 +2318,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "9x 15W RGBW; Zoom 8º/60º<br> Mode: 16 ch (Ventoinhas ruidosas<em> Noisy cooling fans)</em><br>1 Unidade de reserva <em>Spare unit</em>"
+                  "html": "9x 15W RGBW; Zoom 8º/60º<br> Mode: 16 ch (Ventoinhas ruidosas<em> Noisy cooling fans</em>)<br>1 Unidade de reserva <em>Spare unit</em>"
                 }
               ]
             },
@@ -3955,7 +3999,7 @@
                   "html": "<a href=\"https://www.canford.co.uk/Products/20-032_EMO-E525-DI-BOX-Passive-2-channel-with-earth-lift\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">EMO E525</a>"
                 },
                 {
-                  "html": "—",
+                  "html": "1",
                   "class": "col-qty"
                 },
                 {
@@ -4064,7 +4108,7 @@
                   "rowspan": 7
                 },
                 {
-                  "html": "Suporte bateria <span class=\"en-sub\">Drum mount</span>"
+                  "html": "<a href=\"https://www.dpamicrophones.com/accessories/instrument-clips/d-clip/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Pinça para bateria DC4099</a><br> <span class=\"en-sub\">Drum clip</span>"
                 },
                 {
                   "html": "7",
@@ -4078,7 +4122,7 @@
             {
               "cells": [
                 {
-                  "html": "Suporte cinta <span class=\"en-sub\">Clip / strap</span>"
+                  "html": "<a href=\"https://www.dpamicrophones.com/accessories/instrument-clips/u-clip/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Cinta de velcro UC4099</a><br> <span class=\"en-sub\">hook-and-loop strap</span>"
                 },
                 {
                   "html": "6",
@@ -4092,7 +4136,7 @@
             {
               "cells": [
                 {
-                  "html": "Suporte metais <span class=\"en-sub\">Brass mount</span>"
+                  "html": "<a href=\"https://www.dpamicrophones.com/accessories/instrument-clips/stc4099/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Pinça para sopros STC4099</a><br> <span class=\"en-sub\">Woodwind / Brass clip</span>"
                 },
                 {
                   "html": "5",
@@ -4106,13 +4150,13 @@
             {
               "cells": [
                 {
-                  "html": "Suporte violoncelo <span class=\"en-sub\">Cello mount</span>"
+                  "html": "<a href=\"https://www.dpamicrophones.com/accessories/instrument-clips/c-clip/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Pinça para violoncelo CC4099</a><br> <span class=\"en-sub\">Cello clip</span>"
                 },
                 {
                   "html": "2",
                   "class": "col-qty"
                 },
-                {
+                { 
                   "html": "—"
                 }
               ]
@@ -4120,7 +4164,7 @@
             {
               "cells": [
                 {
-                  "html": "Suporte guitarra haste grande <span class=\"en-sub\">Guitar mount long</span>"
+                  "html": "<a href=\"https://www.dpamicrophones.com/accessories/instrument-clips/gc4099/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Pinça para guitarra GC4099</a><br> <span class=\"en-sub\">Guitar clip</span>"
                 },
                 {
                   "html": "2",
@@ -4148,7 +4192,7 @@
             {
               "cells": [
                 {
-                  "html": "Suporte contrabaixo <span class=\"en-sub\">Double bass mount</span>"
+                  "html": "<a href=\"https://www.dpamicrophones.com/accessories/instrument-clips/bc4099/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Pinça para contrabaixo BC4099</a><br> <span class=\"en-sub\">Double bass clip</span>"
                 },
                 {
                   "html": "1",
@@ -4252,8 +4296,7 @@
         {
           "type": "shared_badge",
           "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>"
-        },
-      
+        },      
         {
           "type": "subchapter",
           "title": "5.1. Projetores e Lentes <em>Projectors &amp; Lenses</em>"
@@ -4294,7 +4337,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Projetor<em>Projector</em> Laser 15.000 ANSI Lumens"
+                  "html": "Projetor <span class=\"en-inline\">Projector</span> Laser 15.000 ANSI Lumens"
                 }
               ]
             },
@@ -4308,7 +4351,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 1,57–2,56:1"
+                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 1,57–2,56:1"
                 }
               ]
             },
@@ -4322,7 +4365,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 0,48–0,57:1"
+                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 0,48–0,57:1"
                 }
               ]
             },
@@ -4336,7 +4379,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Acessório <em>Accessorie</em> Stacking frame"
+                  "html": "Acessório <span class=\"en-inline\">Accessory</span> Stacking frame"
                 }
               ]
             },
@@ -4355,7 +4398,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Projetor<em>Projector</em> Laser 6.000 ANSI Lumens"
+                  "html": "Projetor <span class=\"en-inline\">Projector</span> Laser 6.000 ANSI Lumens"
                 }
               ]
             },
@@ -4369,7 +4412,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 1,70–2,80:1"
+                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 1,70–2,80:1"
                 }
               ]
             },
@@ -4383,7 +4426,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 0,80:1"
+                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 0,80:1"
                 }
               ]
             }
@@ -4532,7 +4575,7 @@
                   "class": "col-type"
                 },
                 {
-                  "html": "<a href=\"https://www.blackmagicdesign.com/pt/products/microconverters/techspecs/W-CONU-09\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Blackmagic Micro Converter BiDirectional SDI/HDMI 3G"
+                  "html": "<a href=\"https://www.blackmagicdesign.com/pt/products/microconverters/techspecs/W-CONU-09\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Blackmagic Micro Converter BiDirectional SDI/HDMI 3G</a>"
                 },
                 {
                   "html": "1",
@@ -4565,7 +4608,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.nanocable.com/pt/producto/cabo-hdmi-v20-aoc-4k60hz-18gbps-a-m-a-m-preto-100-m\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Cabo HDMI AOC 100m"
+                  "html": "<a href=\"https://www.nanocable.com/pt/producto/cabo-hdmi-v20-aoc-4k60hz-18gbps-a-m-a-m-preto-100-m\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Cabo HDMI AOC 100m</a>"
                 },
                 {
                   "html": "2",
@@ -4579,7 +4622,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://manuals.plus/thomann/496918-swissonic-hdmi-cat-extender-80-4k-uhd-manual\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Swissonic HDMI Cat Extender 80 4K"
+                  "html": "<a href=\"https://manuals.plus/thomann/496918-swissonic-hdmi-cat-extender-80-4k-uhd-manual\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Swissonic HDMI Cat Extender 80 4K</a>"
                 },
                 {
                   "html": "2",
@@ -4593,7 +4636,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://hallresearch.com/product/at-uhd-ex-70c-tx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-70C-TX"
+                  "html": "<a href=\"https://hallresearch.com/product/at-uhd-ex-70c-tx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-70C-TX</a>"
                 },
                 {
                   "html": "2",
@@ -4607,7 +4650,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.markertek.com/Attachments/Manuals/Atlona/AT-UHD-EX-100CE-RX-Manual.pdf?srsltid=AY6E960drv-59TvDrc2FmP7iH4amKe_eN_-8BugHtgfFqvsFBvp9y52u\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-100CE-RX"
+                  "html": "<a href=\"https://www.markertek.com/Attachments/Manuals/Atlona/AT-UHD-EX-100CE-RX-Manual.pdf?srsltid=AY6E960drv-59TvDrc2FmP7iH4amKe_eN_-8BugHtgfFqvsFBvp9y52u\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-100CE-RX</a>"
                 },
                 {
                   "html": "2",
@@ -4621,7 +4664,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.lindy.eu/Audio-Video/100m-Cat-6-HDMI-4K60-Audio-IR-RS-232-HDBaseT-KVM-Extender\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Lindy HDMI 4K Extender Premium C6 100m"
+                  "html": "<a href=\"https://www.lindy.eu/Audio-Video/100m-Cat-6-HDMI-4K60-Audio-IR-RS-232-HDBaseT-KVM-Extender\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Lindy HDMI 4K Extender Premium C6 100m</a>"
                 },
                 {
                   "html": "1",
@@ -4711,7 +4754,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Suporte de chão para painéis LED<em><br>Ground support system for LED wall panels</em></span>"
+                  "html": "Suporte de chão para painéis LED <em><br>Ground support system for LED wall panels</em>"
                 }
               ]
             }
@@ -4757,7 +4800,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "5,00 m × 3,00 m · Cinzento claro (projeção frontal / retroprojeção) · (Comum às salas) <span class=\"en-sub\">Light grey (front / rear projection) · (Shared venue equipment)</span>"
+                  "html": "5,00 m × 3,00 m · Cinzento claro (projeção frontal / retroprojeção) <span class=\"en-sub\">Light grey (front / rear projection)</span>"
                 }
               ]
             }
@@ -4924,7 +4967,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "html": "Desenhos técnicos, documentação complementar e ficheiros de apoio.</a><br> <span class=\"en-sub\">Technical drawings, supplementary documentation and supporting files.</span>"
+         "html": "Desenhos técnicos, documentação complementar e ficheiros de apoio.<br> <span class=\"en-sub\">Technical drawings, supplementary documentation and supporting files.</span>"
         },
         {
           "type": "table",
@@ -4962,12 +5005,12 @@
               {
               "cells": [
                 {
-                  "html": "Manuais<em>Manuals</em>",
+                  "html": "Manuais <em>Manuals</em>",
                   "class": "col-type",
-                  "rowspan": 4
+                  "rowspan": 6
                 },
                 {
-                  "html": "<a href=\"anexos/Rivale_Profile_DMX-V122.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Rivale Profile"
+                  "html": "<a href=\"anexos/Rivale_Profile_DMX-V122.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Ayrton Rivale Profile</a>"
                 }
               ]
             },
@@ -4975,7 +5018,7 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/LED_wash.PDF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">F&S Light Wash Zoom</a>"
+                  "html": "<a href=\"anexos/LED_wash.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">F&S Light Wash Zoom</a>"
               }
               ]
             },
@@ -4983,7 +5026,7 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/Leding-Super-Solar-RGBW-User-Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Leding SuperSolar V3 </a>"
+                  "html": "<a href=\"anexos/Leding-Super-Solar-RGBW-User-Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Leding SuperSolar V.3 </a>"
               }
               ]
               
@@ -4995,16 +5038,31 @@
                   "html": "<a href=\"anexos/ColorSource_CYC_v1.7_v3.1_v4.0_InstallGuide_revG.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">ETC ColorSource CYC </a>"
               }
               ]
-              
+             },
+            {
+              "cells": [
+                
+                {
+                  "html": "<a href=\"anexos/UsersGuide_L1755Useries_EN_r120.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Epson EB-L1755U </a>"
+              }
+              ]
+              },
+            {
+              "cells": [
+                
+                {
+                  "html": "<a href=\"anexos/mz670_manual_en.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Panasonic PT-MZ670 </a>"
+              }
+              ]
             },
             {
               "cells": [
                 {
-                  "html": "Guia do São Luiz <em>São Luiz Guide</em>",
+                  "html": "Normas de Funcionamento e Informações Úteis <em>Operating Rules and Useful Information</em>",
                   "class": "col-type"
                 },
                 {
-                  "html": "<a href=\"https://guia-saoluiz.my.canva.site/guia\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Guia do São Luiz <em>São Luiz Giude</em></a>"
+                  "html": "<a href=\"https://guia-saoluiz.my.canva.site/guia\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Guia do São Luiz <em>São Luiz Guide</em></a>"
               }
               ]
             }

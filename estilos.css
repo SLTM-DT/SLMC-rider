@@ -2,7 +2,6 @@
     --bg-page: #ffffff;
     --bg-subtle: #f7f7f7;
     --bg-table-head: #f2f2f2;
-    --bg-table-zebra: #fafafa;
     --border-light: #e2e2e2;
     --border-mid: #cccccc;
     --text-primary: #1a1a1a;
@@ -391,9 +390,23 @@ h3.subchapter-title {
     color: var(--text-secondary);
   }
 
-  tbody tr:nth-child(even) {
-    background: var(--bg-table-zebra);
-  }
+ tbody tr[data-zebra="odd"] > td {
+  background-color: var(--table-row-odd, #ffffff);
+}
+
+tbody tr[data-zebra="even"] > td {
+  background-color: var(--table-row-even, #f6f6f6);
+}
+
+/* Mantém a célula com rowspan alinhada ao topo do grupo */
+tbody td[rowspan] {
+  vertical-align: top;
+}
+
+/* Se tiveres destaque de pesquisa, garante que sobrepõe o zebra */
+tbody tr.search-target-row > td {
+  background-color: var(--search-row-bg, #fff7db);
+}
 
   tbody tr:last-child td {
     border-bottom: none;
@@ -433,16 +446,19 @@ h3.subchapter-title {
     white-space: nowrap;
   }
 
-  th.col-center {
-    text-align: center;
-  }
-
+/* Texto em Inglês */
   .en-sub {
     display: block;
     font-style: italic;
     color: var(--text-muted);
     font-size: 0.83rem;
   }
+    .en-inline {
+  display: inline;
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 0.83rem;
+}
 
   /* Hyperlinks */
   a {
@@ -531,6 +547,77 @@ h3.subchapter-title {
 
  /* Print */
   @media print {
+    * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .chapter.page-break-before {
+    break-before: page;
+    page-break-before: always;
+  }
+  .chapter-title,
+  .subchapter-title {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  section.chapter.page-break-before {
+    break-before: page !important;
+    page-break-before: always !important;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  /* Evita que o título + nota (ex.: 4.6) fiquem isolados da tabela seguinte */
+  .subchapter-title {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .subchapter-title + .shared-badge {
+    break-before: avoid;
+    page-break-before: avoid;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .shared-badge + .table-wrap thead,
+  .subchapter-title + .table-wrap thead {
+    break-before: avoid;
+    page-break-before: avoid;
+  }
+
+  /* Se a nota de equipamento comum ficar entre o h3 e a tabela */
+  .subchapter-title + .shared-badge,
+  .subchapter-title + .info-card,
+  .subchapter-title + p {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Evita que o cabeçalho da tabela fique isolado da primeira linha */
+  thead {
+    display: table-header-group;
+  }
+
+  tr,
+  .shared-badge {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Evita uma página em branco extra se o capítulo já estiver no topo */
+  .chapter:first-child {
+    break-before: auto;
+    page-break-before: auto;
+  }
+
+  tbody tr[data-zebra="odd"] > td,
+  tbody tr[data-zebra="even"] > td,
+  tbody td[rowspan] {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
     .topbar, .search-status {
       display: none !important;
     }
@@ -653,7 +740,6 @@ tr.search-target-row {
 }
 
 .table-wrap td[rowspan],
-.table-wrap td.v-center,
 .table-wrap th.v-center {
   vertical-align: middle;
 }
@@ -733,7 +819,6 @@ tr.search-target-row {
     padding-top: 0.35rem;
   }
 
-@media (max-width: 900px) {
   .topbar-inner .nav-links.is-open {
     display: flex;
     flex-direction: row;
@@ -751,4 +836,35 @@ tr.search-target-row {
     white-space: nowrap;
   }
 }
+
+.topbar-inner .tools-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.topbar-inner .search-status {
+  display: none;
+  margin: 0;
+  padding: 0.28rem 0.55rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-mid);
+  border-radius: 4px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  align-items: center;
+  gap: 0.45rem;
+  white-space: nowrap;
+}
+
+.topbar-inner .search-status.active {
+  display: inline-flex;
+}
+
+@media (max-width: 900px) {
+  .topbar-inner .search-status,
+  .topbar-inner .search-status.active {
+    display: none !important;
+  }
 }
