@@ -513,42 +513,60 @@ function handleInitialHash() {
   }
 }
 (() => {
-  const topbar = document.querySelector(".topbar");
-  
-  const mobileQuery = window.matchMedia("(max-width: 900px)");
+  const topbar = document.querySelector('.topbar');
+  if (!topbar) return;
+
+  const mobileQuery = window.matchMedia('(max-width: 900px)');
   let lastScrollY = Math.max(0, window.scrollY);
+  let upwardAccum = 0;
+  let rafId = null;
 
   function updateTopbarVisibility() {
+    rafId = null;
     const currentScrollY = Math.max(0, window.scrollY);
     const navLinks = document.getElementById('navLinks');
     const isMenuOpen = Boolean(navLinks && navLinks.classList.contains('is-open'));
     const searchInput = document.getElementById('riderSearch');
     const hasActiveSearch = Boolean(searchInput && searchInput.value.trim());
 
-    if (!mobileQuery.matches || isMenuOpen || hasActiveSearch) {
-      topbar.classList.remove("topbar-scrolled");
+    if (!mobileQuery.matches || isMenuOpen || hasActiveSearch || currentScrollY <= 48) {
+      topbar.classList.remove('topbar-scrolled');
       lastScrollY = currentScrollY;
+      upwardAccum = 0;
       return;
     }
 
     const delta = currentScrollY - lastScrollY;
 
-    if (currentScrollY <= 40) {
-      topbar.classList.remove("topbar-scrolled");
-    } else if (delta > 6) {
-      // A descer com alguma margem: esconde a barra
-      topbar.classList.add("topbar-scrolled");
-    } else if (delta < -1) {
-      // Assim que começa a subir: mostra a barra
-      topbar.classList.remove("topbar-scrolled");
+    if (delta > 0) {
+      // A descer: acumula descida e limpa subida pendente
+      upwardAccum = 0;
+      if (delta > 8 && currentScrollY > 120) {
+        topbar.classList.add('topbar-scrolled');
+      }
+    } else if (delta < 0) {
+      // A subir: só mostra após subida acumulada real (evita bounce ao parar)
+      upwardAccum += Math.abs(delta);
+      if (upwardAccum >= 28) {
+        topbar.classList.remove('topbar-scrolled');
+        upwardAccum = 0;
+      }
     }
 
     lastScrollY = currentScrollY;
   }
 
+  function onScroll() {
+    if (rafId !== null) return;
+    rafId = window.requestAnimationFrame(updateTopbarVisibility);
+  }
+
   updateTopbarVisibility();
-  window.addEventListener("scroll", updateTopbarVisibility, { passive: true });
-  mobileQuery.addEventListener("change", updateTopbarVisibility);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  mobileQuery.addEventListener('change', () => {
+    upwardAccum = 0;
+    updateTopbarVisibility();
+  });
 })();
 
 document.addEventListener('DOMContentLoaded', initRider);
