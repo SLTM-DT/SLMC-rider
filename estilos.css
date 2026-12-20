@@ -444,6 +444,25 @@ tbody tr.search-target-row > td {
   color: var(--text-muted);
 }
 
+.en-mid {
+  display: inline;
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 0.83rem;
+}
+
+.en-mid::before {
+  content: "\00a0·\00a0";
+  font-style: normal;
+  color: var(--text-muted);
+}
+
+.en-mid::after {
+  content: "\00a0·\00a0";
+  font-style: normal;
+  color: var(--text-muted);
+}
+
   /* Hyperlinks */
   a {
     color: var(--link-color);

@@ -100,7 +100,7 @@
                   "class": ""
                 },
                 {
-                  "html": "Autocarro<span class=\"en-inline\">Bus</span>: 758  |  Elétrico<span class=\"en-inline\">Tram</span>: 28, 24",
+                  "html": "Autocarro<span class=\"en-mid\">Bus</span>: 758  |  Elétrico<span class=\"en-mid\">Tram</span>: 28, 24",
                   "class": ""
                 },
                 {
@@ -754,7 +754,7 @@
                   "rowspan": 5
                 },
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.1"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>1.1"
                 },
                 {
                   "html": "2",
@@ -765,7 +765,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.2"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>1.2"
                 },
                 {
                   "html": "1",
@@ -776,7 +776,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.3"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>1.3"
                 },
                 {
                   "html": "2",
@@ -787,7 +787,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.4"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>1.4"
                 },
                 {
                   "html": "2",
@@ -798,7 +798,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.5"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>1.5"
                 },
                 {
                   "html": "2",
@@ -814,7 +814,7 @@
                   "rowspan": 5
                 },
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.1"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>2.1"
                 },
                 {
                   "html": "2",
@@ -825,7 +825,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.2"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>2.2"
                 },
                 {
                   "html": "1",
@@ -836,7 +836,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.3"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>2.3"
                 },
                 {
                   "html": "2",
@@ -847,7 +847,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.4"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>2.4"
                 },
                 {
                   "html": "2",
@@ -858,7 +858,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.5"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>2.5"
                 },
                 {
                   "html": "2",
@@ -874,7 +874,7 @@
                   "rowspan": 4
                 },
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.1"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>3.1"
                 },
                 {
                   "html": "6",
@@ -885,7 +885,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.2"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>3.2"
                 },
                 {
                   "html": "2",
@@ -896,7 +896,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.3"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>3.3"
                 },
                 {
                   "html": "2",
@@ -907,7 +907,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.4"
+                  "html": "Camarim<span class=\"en-mid\">Dressing Room</span>3.4"
                 },
                 {
                   "html": "2",
@@ -2048,7 +2048,7 @@
               "neutral": true,
               "items": [
                 {
-                  "html": "<strong>Protocolo</strong> <span class=\"en-inline\">Protocol</span>: DMX-512A / Art-Net / sACN",
+                  "html": "<strong>Protocolo</strong> <span class=\"en-mid\">Protocol</span>: DMX-512A / Art-Net / sACN",
                   "class": ""
                 },
                 {
@@ -2503,7 +2503,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "—"
+                  "html": "Mode 2 e<span class=\"en-mid\">and</span>Mode 3"
                 }
               ]
             }
@@ -2584,11 +2584,11 @@
           "neutral": true,
           "items": [
             {
-              "html": "<strong>Protocolo</strong> <em>Protocol</em>: Dante / AES50 / AES3 / Analog",
+              "html": "<strong>Protocolo</strong> <span class=\"en-mid\">Protocol</span>: Dante / AES50 / AES3 / Analog",
               "class": ""
             },
             {
-              "html": "<strong>Linhas de Rede</strong> <em>Network lines</em>: 4",
+              "html": "<strong>Linhas de Rede</strong> <span class=\"en-mid\">Network lines</span>: 4",
               "class": ""
             }
           ],
@@ -3306,7 +3306,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Adaptadores<span class=\"en-inline\">adapters</span> DAD6001"
+                  "html": "Adaptadores DAD6001<span class=\"en-inline\">adapters</span>"
                 }
               ]
             },
@@ -3334,7 +3334,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Diafragma Grande <span class=\"en-sub\">Large-Diaphragm</span>"
+                  "html": "Diafragma Grande<span class=\"en-inline\">Large-Diaphragm</span>"
                 }
               ]
             },
@@ -3362,7 +3362,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cápsula <span class=\"en-inline\">Capsule</span> MK 21 (Matched Pair)"
+                  "html": "Cápsula MK 21 (Matched Pair)<span class=\"en-inline\">Capsule</span>"
                 }
               ]
             },
@@ -3395,7 +3395,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Corpos <span class=\"en-sub\">Powering modules</span>"
+                  "html": "Corpos<span class=\"en-inline\">Powering modules</span>"
                 }
               ]
             },
@@ -3409,7 +3409,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cápsula cardioide <span class=\"en-sub\">Cardioid capsule</span>"
+                  "html": "Cápsula cardioide<span class=\"en-inline\">Cardioid capsule</span>"
                 }
               ]
             },
@@ -3423,7 +3423,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cápsula hipercardioide <span class=\"en-sub\">Hypercardioid capsule</span>"
+                  "html": "Cápsula hipercardioide<span class=\"en-inline\">Hypercardioid capsule</span>"
                 }
               ]
             },
@@ -3437,7 +3437,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cápsula <span class=\"en-inline\">capsule</span> shotgun"
+                  "html": "Cápsula Shotgun<span class=\"en-inline\">capsule</span>"
                 }
               ]
             }, 
@@ -3613,7 +3613,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Gestor de Espetro <span class=\"en-sub\">Spectrum Manager</span>"
+                  "html": "Gestor de Espetro<span class=\"en-inline\">Spectrum Manager</span>"
                 }
               ]
             },
@@ -3627,7 +3627,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Distribuidor de antena <span class=\"en-sub\">Antenna distribution</span>"
+                  "html": "Distribuidor de antena<span class=\"en-inline\">Antenna distribution</span>"
                 }
               ]
             },
@@ -3641,7 +3641,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Ponto de acesso ShowLink <span class=\"en-sub\">ShowLink access point</span>"
+                  "html": "Ponto de acesso ShowLink<span class=\"en-inline\">access point</span>"
                 }
               ]
             },
@@ -3660,7 +3660,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Omnidirecional <span class=\"en-sub\">Omnidirectional</span>"
+                  "html": "Omnidirecional<span class=\"en-inline\">Omnidirectional</span>"
                 }
               ]
             },
@@ -3674,7 +3674,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Direcional <span class=\"en-sub\">Directional</span>"
+                  "html": "Direcional<span class=\"en-inline\">Directional</span>"
                 }
               ]
             },
@@ -3693,7 +3693,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Duplo canal (14 canais) <span class=\"en-sub\">Dual-channel (14 ch)</span>"
+                  "html": "Duplo canal (14 canais)<span class=\"en-inline\">Dual-channel (14 ch)</span>"
                 }
               ]
             },
@@ -3707,7 +3707,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Quádruplo canal (4 canais) <span class=\"en-sub\">Quad-channel (4 ch)</span>"
+                  "html": "Quádruplo canal (4 canais)<span class=\"en-inline\">Quad-channel (4 ch)</span>"
                 }
               ]
             },
@@ -3759,7 +3759,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Emissor de mão <span class=\"en-sub\">Handheld transmitter</span>"
+                  "html": "Emissor de mão<span class=\"en-inline\">Handheld transmitter</span>"
                 }
               ]
             },
@@ -3773,7 +3773,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Emissor plug-on <span class=\"en-sub\">Plug-on transmitter</span>"
+                  "html": "Emissor plug-on<span class=\"en-inline\">Plug-on transmitter</span>"
                 }
               ]
             },
@@ -3787,7 +3787,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cápsula de voz <span class=\"en-sub\">Vocal capsule</span>"
+                  "html": "Cápsula de voz<span class=\"en-inline\">Vocal capsule</span>"
                 }
               ]
             },
@@ -3806,7 +3806,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha LEMO3 <span class=\"en-sub\">Beige, LEMO3 connector</span>"
+                  "html": "Bege<span class=\"en-inline\">Beige</span>, ficha LEMO3<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -3820,7 +3820,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto, ficha LEMO3 <span class=\"en-sub\">Black, LEMO3 connector</span>"
+                  "html": "Preto<span class=\"en-inline\">Black</span>, ficha LEMO3<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -3834,7 +3834,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha TA4F <span class=\"en-sub\">Beige, TA4F connector</span>"
+                  "html": "Bege<span class=\"en-inline\">Beige</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -3848,7 +3848,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto, ficha TA4F <span class=\"en-sub\">Black, TA4F connector</span>"
+                  "html": "Preto<span class=\"en-inline\">Black</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -3862,7 +3862,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha LEMO3 <span class=\"en-sub\">Beige, LEMO3 connector</span>"
+                  "html": "Bege<span class=\"en-inline\">Beige</span>, ficha LEMO3<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -3876,7 +3876,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha TA4F <span class=\"en-sub\">Beige, TA4F connector</span>"
+                  "html": "Bege<span class=\"en-inline\">Beige</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -3890,7 +3890,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto, ficha TA4F <span class=\"en-sub\">Black, TA4F connector</span>"
+                  "html": "Preto<span class=\"en-inline\">Black</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
                 }
               ]
             },         
@@ -3906,11 +3906,11 @@
                   "html": "<a href=\"https://www.dpamicrophones.com/microphones/headset-and-earset/4066/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4066</a>"
                 },
                 {
-                  "html": "9",
+                  "html": "5",
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto, ficha TA4F (Headset/Omni) <span class=\"en-sub\">Black, TA4F connector</span>"
+                  "html": "Beje<span class=\"en-inline\">Beije</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -3920,11 +3920,11 @@
                   "html": "<a href=\"https://www.dpamicrophones.com/microphones/headset-and-earset/4066/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4066</a>"
                 },
                 {
-                  "html": "5",
+                  "html": "9",
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha TA4F (Headset/Omni) <span class=\"en-sub\">Beige, TA4F connector</span>"
+                  "html": "Preto<span class=\"en-inline\">Black</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
                 }
               ]
             }
@@ -4002,7 +4002,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "2 canais (estéreo) <span class=\"en-sub\">2-channel / stereo</span>"
+                  "html": "2 canais (estéreo)<span class=\"en-inline\">2-channel / stereo</span>"
                 }
               ]
             },
@@ -4030,7 +4030,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Estéreo <span class=\"en-sub\">Stereo</span>"
+                  "html": "Estéreo<span class=\"en-inline\">Stereo</span>"
                 }
               ]
             },
@@ -4044,7 +4044,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Áudio USB 24-bit <span class=\"en-sub\">24-bit USB audio</span>"
+                  "html": "Áudio USB 24-bit<span class=\"en-inline\">24-bit USB audio</span>"
                 }
               ]
             },
@@ -4062,7 +4062,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Dupla (2 canais) <span class=\"en-sub\">Dual (2-channel)</span>"
+                  "html": "Dupla (2 canais)<span class=\"en-inline\">Dual (2-channel)</span>"
                 }
               ]
             }
@@ -4277,7 +4277,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Suspensão elástica <span class=\"en-sub\">Elastic suspension</span>"
+                  "html": "Suspensão elástica<span class=\"en-inline\">Elastic suspension</span>"
                 }
               ]
             },
@@ -4291,7 +4291,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Base de mesa <span class=\"en-sub\">Table stand</span>"
+                  "html": "Base de mesa<span class=\"en-inline\">Table stand</span>"
                 }
               ]
             },
@@ -4305,7 +4305,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Barra estéreo <span class=\"en-sub\">Stereo mounting bar</span>"
+                  "html": "Barra estéreo<span class=\"en-inline\">Stereo mounting bar</span>"
                 }
               ]
             },
@@ -4320,7 +4320,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Pinça com suporte para microfone <span class=\"en-sub\">Claw with Mic Mount</span>"
+                  "html": "Pinça com suporte para microfone<span class=\"en-inline\">Claw with Mic Mount</span>"
                 }
               ]
             },
@@ -4334,7 +4334,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Base de mesa <span class=\"en-sub\">Table stand</span>"
+                  "html": "Base de mesa<span class=\"en-inline\">Table stand</span>"
                 }
               ]
             }
@@ -4396,7 +4396,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Projetor<span class=\"en-inline\">Projector</span> Laser 15.000 ANSI Lumens"
+                  "html": "Projetor Laser 15.000 ANSI Lumens<span class=\"en-inline\">Projector</span>"
                 }
               ]
             },
@@ -4410,7 +4410,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 1,57–2,56:1"
+                  "html": "Lente 1,57–2,56:1<span class=\"en-inline\">Lens Throw ratio</span>"
                 }
               ]
             },
@@ -4424,7 +4424,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 0,48–0,57:1"
+                  "html": "Lente 0,48–0,57:1<span class=\"en-inline\">Lens Throw ratio</span>"
                 }
               ]
             },
@@ -4438,7 +4438,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Acessório<span class=\"en-inline\">Accessory</span> Stacking frame"
+                  "html": "Acessório Stacking frame<span class=\"en-inline\">Accessory</span>"
                 }
               ]
             },
@@ -4457,7 +4457,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Projetor<span class=\"en-inline\">Projector</span> Laser 6.000 ANSI Lumens"
+                  "html": "Projetor Laser 6.000 ANSI Lumens<span class=\"en-inline\">Projector</span>"
                 }
               ]
             },
@@ -4471,7 +4471,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 1,70–2,80:1"
+                  "html": "Lente 1,70–2,80:1<span class=\"en-inline\">Lens Throw ratio</span>"
                 }
               ]
             },
@@ -4485,7 +4485,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 0,80:1"
+                  "html": "Lente 0,80:1<span class=\"en-inline\">Lens Throw ratio</span>"
                 }
               ]
             }
@@ -4530,7 +4530,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "LCD 43\" · Full HD (1920x1080) · c/ suporte de rodas <span class=\"en-sub\">w/ rolling stand</span>"
+                  "html": "LCD 43\" · Full HD (1920x1080) · c/ suporte de rodas<span class=\"en-inline\">w/ rolling stand</span>"
                 }
               ]
             },
@@ -4549,7 +4549,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "17\" · Entrada HDMI <span class=\"en-sub\">HDMI input</span>"
+                  "html": "17\" · Entrada HDMI<span class=\"en-inline\">input</span>"
                 }
               ]
             },
@@ -4563,7 +4563,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "17\" · Entradas VGA + DVI <span class=\"en-sub\">VGA + DVI inputs</span>"
+                  "html": "17\" · Entradas VGA + DVI<span class=\"en-inline\">inputs</span>"
                 }
               ]
             }
@@ -4660,7 +4660,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Distribuidor 1 entrada / 4 saídas <span class=\"en-sub\">1-in / 4-out splitter</span>"
+                  "html": "Distribuidor 1 entrada / 4 saídas<span class=\"en-inline\">1-in / 4-out splitter</span>"
                 }
               ]
             },
@@ -4702,7 +4702,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Transmissor HDMI → RJ45 <span class=\"en-sub\">HDMI → RJ45 transmitter</span>"
+                  "html": "Transmissor HDMI → RJ45<span class=\"en-inline\">transmitter</span>"
                 }
               ]
             },
@@ -4716,7 +4716,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Recetor RJ45 → HDMI <span class=\"en-sub\">RJ45 → HDMI receiver</span>"
+                  "html": "Recetor RJ45 → HDMI<span class=\"en-inline\">receiver</span>"
                 }
               ]
             },
@@ -4730,7 +4730,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Par emissor/recetor sobre Cat6 (até 100 m) <span class=\"en-sub\">TX/RX kit over Cat6 (up to 100 m)</span>"
+                  "html": "Par emissor/recetor sobre Cat6 (até 100 m)<span class=\"en-inline\">TX/RX kit over Cat6 (up to 100 m)</span>"
                 }
               ]
             }
@@ -5010,7 +5010,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto e branco <span class=\"en-sub\">B&amp;W</span>"
+                  "html": "Preto e branco<span class=\"en-inline\">B&amp;W</span>"
                 }
               ]
             }
