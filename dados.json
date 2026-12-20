@@ -3327,7 +3327,21 @@
                   "html": "—"
                 }
               ]
-            },         
+            },   
+                {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.neumann.com/pt-br/products/microphones/kms-104-13e77994\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann KMS 104</a>"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },      
             {
               "cells": [              
                 {
@@ -3341,21 +3355,7 @@
                   "html": "Diafragma Grande<span class=\"en-inline\">Large-Diaphragm</span>"
                 }
               ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://www.neumann.com/pt-br/products/microphones/kms-104-13e77994\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann KMS 104</a>"
-                },
-                {
-                  "html": "2",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "—"
-                }
-              ]
-            },
+            },        
             {
               "cells": [
                 {
