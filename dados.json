@@ -634,15 +634,15 @@
               "neutral": false,
               "items": [
                 {
-                  "html": "Palco sem inclinação <span class=\"en-sub\">Unraked stage</span>",
+                  "html": "Palco sem inclinação<span class=\"en-inline\">Unraked stage</span>",
                   "class": ""
                 },
                 {
-                  "html": "Cortina corta-fogo <span class=\"en-sub\">Safety Curtain</span>",
+                  "html": "Cortina corta-fogo<span class=\"en-inline\">Safety Curtain</span>",
                   "class": ""
                 },
                 {
-                  "html": "Pano de Boca (apenas abertura à alemã manual) <span class=\"en-sub\">House Curtain (manual fly opening only)</span>",
+                  "html": "Pano de Boca (apenas abertura à alemã manual)<span class=\"en-inline\">House Curtain (manual fly opening only)</span>",
                   "class": ""
                 }
               ],
@@ -652,19 +652,19 @@
               "neutral": true,
               "items": [
                 {
-                  "html": "Palco <span class=\"en-sub\">Stage</span>",
+                  "html": "Palco<span class=\"en-inline\">Stage</span>",
                   "class": ""
                 },
                 {
-                  "html": "Plateia <span class=\"en-sub\">Stalls Level</span>",
+                  "html": "Plateia<span class=\"en-inline\">Stalls Level</span>",
                   "class": ""
                 },
                 {
-                  "html": "Sub-Palco <span class=\"en-sub\">Understage</span>",
+                  "html": "Sub-Palco<span class=\"en-inline\">Understage</span>",
                   "class": ""
                 },
                 {
-                  "html": "Sub-Plateia (apenas plataforma central) <span class=\"en-sub\">Under-Stalls (central platform only)</span>",
+                  "html": "Sub-Plateia (apenas plataforma central)<span class=\"en-inline\">Under-Stalls (central platform only)</span>",
                   "class": ""
                 }
               ],
