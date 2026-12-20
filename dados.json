@@ -2242,7 +2242,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lâmpadas<span class=\"en-inline\">Lamps</span>: CP60; CP61; CP62"
+                  "html": "Lâmpadas: CP60; CP61; CP62<span class=\"en-inline\">Lamps</span>"
                 },
                 {
                   "html": "36 Porta-Filtros<span class=\"en-inline\">Color Frame</span>"
@@ -4969,10 +4969,6 @@
               "class": ""
             },
             {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
               "html": "Qtd. <em>Qty</em>",
               "class": "col-center"
             },
@@ -4989,9 +4985,6 @@
                   "class": "col-type"
                 },
                 {
-                  "html": "—"
-                },
-                {
                   "html": "1",
                   "class": "col-qty"
                 },
@@ -5005,10 +4998,7 @@
                 {
                   "html": "Câmara CCTV <em>Camera</em>",
                   "class": "col-type"
-                },
-                {
-                  "html": "—"
-                },
+                },               
                 {
                   "html": "2",
                   "class": "col-qty"
