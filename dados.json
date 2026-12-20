@@ -168,16 +168,16 @@
           "type": "table",
           "headers": [
             {
-              "html": "Setor <span class=\"en-inline\">Department</span>",
+              "html": "Setor <em>Department</em>",
               "class": ""
             },
         
             {
-              "html": "Horário <span class=\"en-inline\">Schedule</span>",
+              "html": "Horário <em>Schedule</em>",
               "class": ""
             },
             {
-              "html": "Nota <span class=\"en-inline\">Note</span>",
+              "html": "Nota <em>Note</em>",
               "class": ""
             }
           ],
@@ -243,15 +243,15 @@
           "type": "table",
           "headers": [
             {
-              "html": "Piso <span class=\"en-inline\">Floor</span>",
+              "html": "Piso <em>Floor</em>",
               "class": ""
             },
             {
-              "html": "Setores <span class=\"en-inline\">Seating Section</span>",
+              "html": "Setores <em>Seating Section</em>",
               "class": ""
             },
             {
-              "html": "Lugares <span class=\"en-inline\">Seats</span>",
+              "html": "Lugares <em>Seats</em>",
               "class": "col-center"
             }
           ],
@@ -718,15 +718,15 @@
           "type": "table",
           "headers": [
             {
-              "html": "Piso <span class=\"en-inline\">Floor</span>",
+              "html": "Piso <em>Floor</em>",
               "class": ""
             },
             {
-              "html": "Designação <span class=\"en-inline\">Section Name</span>",
+              "html": "Designação <em>Section Name</em>",
               "class": ""
             },
             {
-              "html": "Capacidade <span class=\"en-inline\">Capacity</span>",
+              "html": "Capacidade <em>Capacity</em>",
               "class": "col-center"
             }
           ],
@@ -942,27 +942,27 @@
           "type": "table",
           "headers": [
             {
-              "html": "Tipo <span class=\"en-inline\">Type</span>",
+              "html": "Tipo <em>Type</em>",
               "class": ""
             },
             {
-              "html": "Qtd. <span class=\"en-inline\">Qty</span>",
+              "html": "Qtd. <em>Qty</em>",
               "class": "col-center"
             },
             {
-              "html": "L <span class=\"en-inline\">W</span>",
+              "html": "L <em>W</em>",
               "class": "col-center"
             },
             {
-              "html": "A máx. <span class=\"en-inline\">H</span>",
+              "html": "A máx. <em>H</em>",
               "class": "col-center"
             },
             {
-              "html": "A mín. <span class=\"en-inline\">H</span>",
+              "html": "A mín. <em>H</em>",
               "class": "col-center"
             },
             {
-              "html": "Carga Máx. <span class=\"en-inline\">SWL</span>",
+              "html": "Carga Máx. <em>SWL</em>",
               "class": "col-center"
             }
           ],
