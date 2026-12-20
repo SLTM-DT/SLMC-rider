@@ -16,9 +16,11 @@ async function initRider() {
   } catch (err) {
     console.error(err);
     const chaptersContainer = document.getElementById('chaptersContainer');
+    if (chaptersContainer){
     chaptersContainer.innerHTML =
       '<div class="info-card"><h4>Erro ao carregar os dados</h4>' +
       '<p>Não foi possível ler o ficheiro <code>dados.json</code>. Se estiver a abrir localmente, utilize um servidor local (ex.: Live Server) ou publique no Netlify.</p></div>';
+    }
   }
 }
 
@@ -76,20 +78,46 @@ function formatLastModified(headerValue) {
   return `atualizado · updated ${formatted}`;
 }
 
+function setElementText(id, value) {
+  const el = document.getElementById(id);
+  if (el) el.textContent = value;
+}
+
+function setElementHtml(id, value) {
+  const el = document.getElementById(id);
+  if (el) el.innerHTML = value;
+}
+
 function renderMeta(meta, lastModifiedHeader) {
   if (!meta) return;
   document.title = meta.pageTitle || document.title;
-  document.getElementById('topbarBrand').textContent = meta.topbarBrand || '';
-  document.getElementById('topbarLogo').src = meta.logoSrc || '';
-  document.getElementById('topbarLogo').alt = meta.logoAlt || '';
+
+  setElementText('topbarBrand', meta.topbarBrand || '');
+
+  const topbarLogo = document.getElementById('topbarLogo');
+  if (topbarLogo) {
+    if (meta.logoSrc) topbarLogo.src = meta.logoSrc;
+    topbarLogo.alt = meta.logoAlt || '';
+  }
+
   const docLogo = document.getElementById('docLogo');
-  docLogo.src = meta.docLogoSrc || meta.logoSrc || '';
-  docLogo.alt = meta.logoAlt || meta.institution || '';
-  document.getElementById('docInstitution').textContent = meta.institution || '';
-  document.getElementById('docVenue').textContent = meta.venue || '';
-  document.getElementById('docRiderLabel').innerHTML = meta.riderLabel || '';
-  document.getElementById('footerLeft').innerHTML = meta.footerLeft || '';
-  document.getElementById('footerRight').innerHTML = meta.footerRight || '';
+  if (docLogo) {
+    const logoSrc = meta.docLogoSrc || meta.logoSrc;
+    if (logoSrc) docLogo.src = logoSrc;
+    docLogo.alt = meta.logoAlt || meta.institution || '';
+  }
+
+  setElementText('docInstitution', meta.institution || '');
+  setElementText('docVenue', meta.venue || '');
+  setElementHtml('docRiderLabel', meta.riderLabel || '');
+  setElementHtml('footerLeft', meta.footerLeft || '');
+  setElementHtml('footerRight', meta.footerRight || '');
+
+  const footerDisclaimerEl = document.getElementById('footerDisclaimer');
+  if (footerDisclaimerEl) {
+    footerDisclaimerEl.innerHTML = meta.footerDisclaimer || '';
+    footerDisclaimerEl.style.display = meta.footerDisclaimer ? '' : 'none';
+  }
 
   const lastUpdatedEl = document.getElementById('lastUpdated');
   if (lastUpdatedEl) {
@@ -99,6 +127,7 @@ function renderMeta(meta, lastModifiedHeader) {
 
 function renderNavigation(navItems) {
   const navContainer = document.getElementById('navLinks');
+  if (!navContainer) return;
   navContainer.innerHTML = '';
   (navItems || []).forEach(item => {
     const a = document.createElement('a');
@@ -225,6 +254,7 @@ const tbody = document.createElement('tbody');
 
 function renderHero(heroFigure, heroIntro) {
   const heroContainer = document.getElementById('heroContainer');
+  if (!heroContainer) return;
   heroContainer.innerHTML = '';
   if (heroFigure) {
     heroContainer.appendChild(createFigureElement(heroFigure));
@@ -245,12 +275,17 @@ function renderChapters(chapters) {
     sec.className = 'chapter';
     if (ch.id) sec.id = ch.id;
 
-    const isSalaLmc =
+    const legacySalaLmcFallback =
       ch.id === 'sala' ||
       ch.id === 'sala-luis-miguel-cintra' ||
       /lu[ií]s\s+miguel\s+cintra/i.test(ch.title || '');
 
-    if (startPageBreak || isSalaLmc) {
+    const shouldBreakHere =
+      typeof ch.pageBreakBefore === 'boolean'
+        ? ch.pageBreakBefore
+        : legacySalaLmcFallback;
+
+    if (startPageBreak || shouldBreakHere) {
       sec.classList.add('page-break-before');
       startPageBreak = true;
     }
@@ -309,10 +344,47 @@ function renderChapters(chapters) {
     });
 
     container.appendChild(sec);
-  });
+  });  
 }
 let searchMarks = [];
 let currentHitIndex = -1;
+let searchOriginY = null;
+let userScrolledDuringSearch = false;
+let isSearchProgrammaticScroll = false;
+let searchScrollGuardTimer = null;
+
+function cancelSearchProgrammaticScroll() {
+  isSearchProgrammaticScroll = false;
+  clearTimeout(searchScrollGuardTimer);
+}
+
+function markSearchProgrammaticScroll(duration = 900) {
+  isSearchProgrammaticScroll = true;
+  clearTimeout(searchScrollGuardTimer);
+  searchScrollGuardTimer = setTimeout(() => {
+    isSearchProgrammaticScroll = false;
+  }, duration);
+}
+
+function markUserScrolledDuringSearch() {
+  if (searchOriginY === null) return;
+  userScrolledDuringSearch = true;
+  cancelSearchProgrammaticScroll();
+}
+
+window.addEventListener('wheel', markUserScrolledDuringSearch, { passive: true });
+window.addEventListener('touchmove', markUserScrolledDuringSearch, { passive: true });
+document.addEventListener('pointerdown', event => {
+  if (searchOriginY === null) return;
+  if (event.target.closest('.topbar, .search-status')) return;
+  markUserScrolledDuringSearch();
+}, { passive: true });
+
+window.addEventListener('scrollend', () => {
+  if (isSearchProgrammaticScroll) {
+    cancelSearchProgrammaticScroll();
+  }
+}, { passive: true });
 
 function clearSearchHighlights() {
   document.querySelectorAll('tbody td[data-orig-html]').forEach(td => {
@@ -324,6 +396,18 @@ function clearSearchHighlights() {
   });
   searchMarks = [];
   currentHitIndex = -1;
+}
+
+function setSearchScrollPosition(top) {
+  const htmlEl = document.documentElement;
+  const prevBehavior = htmlEl.style.scrollBehavior;
+  htmlEl.style.scrollBehavior = 'auto';
+
+  window.scrollTo(0, top);
+
+  requestAnimationFrame(() => {
+    htmlEl.style.scrollBehavior = prevBehavior;
+  });
 }
 
 function escapeRegExp(str) {
@@ -380,6 +464,7 @@ function focusSearchHit(index, shouldScroll = true) {
 
   if (shouldScroll) {
     const row = activeMark.closest('tr') || activeMark;
+    markSearchProgrammaticScroll(900);
     row.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
@@ -441,13 +526,29 @@ function setupSearch() {
     const q = rawQuery.toLowerCase();
     const rows = document.querySelectorAll('tbody tr');
 
+// Guarda o local original apenas no início de uma nova pesquisa
+    if (q && searchOriginY === null) {
+      searchOriginY = window.scrollY;
+      userScrolledDuringSearch = false;
+    }
+
     clearSearchHighlights();
 
     if (!q) {
-      
+      const returnY = searchOriginY;
+      const shouldRestore = returnY !== null && !userScrolledDuringSearch;
+      searchOriginY = null;
+      userScrolledDuringSearch = false;
+      cancelSearchProgrammaticScroll();
       searchStatus.classList.remove('active');
+      if (shouldRestore) {
+        markSearchProgrammaticScroll(150);
+        setSearchScrollPosition(returnY);
+      }
       return;
     }
+
+    
 
     let matches = 0;
     const regex = new RegExp(escapeRegExp(rawQuery), 'gi');
@@ -477,6 +578,8 @@ function setupSearch() {
       ? `1 registo encontrado para "${rawQuery}"`
       : `${matches} registos encontrados para "${rawQuery}"`;
 
+// ... contagem de matches e highlight igual ao que já tens ...
+
     if (searchMarks.length > 0) {
       navControls.style.display = 'flex';
       const hasMultiple = searchMarks.length > 1;
@@ -487,6 +590,7 @@ function setupSearch() {
       navControls.style.display = 'none';
       const posEl = document.getElementById('searchHitPos');
       if (posEl) posEl.textContent = '';
+      // Sem reposição aqui: fica no último resultado válido
     }
 
     searchStatus.classList.add('active');
@@ -502,9 +606,10 @@ function setupSearch() {
 
 function clearSearch() {
   const searchInput = document.getElementById('riderSearch');
+  if (!searchInput) return;
   searchInput.value = '';
   searchInput.dispatchEvent(new Event('input'));
-}
+  }
 
 function handleInitialHash() {
   if (window.location.hash) {

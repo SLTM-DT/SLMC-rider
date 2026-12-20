@@ -9,8 +9,9 @@
     "riderLabel": "Rider Técnico <span class=\"en-inline\">Technical rider</span> · 2026 / 2027",
     "lastUpdated": "Atualizado: 17/12/2026",
     "venue": "Sala Luis Miguel Cintra",
-    "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra · Rider Técnico / <span class=\"en-inline\">Technical Rider</span>",
-    "footerRight": "Temporada 2026 / 2027 · Rua António Maria Cardoso, 38, 1200-027 Lisboa"
+    "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra - Rider Técnico <span class=\"en-inline\">Technical Rider</span>",
+    "footerRight": "",
+    "footerDisclaimer": "© 2026–2027 Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.<br><span class=\"en-inline\">All rights reserved. External links are illustrative only and non-binding. Subject to change without notice.</span>"
   },
   "navigation": [
     {
@@ -99,7 +100,7 @@
                   "class": ""
                 },
                 {
-                  "html": "Autocarro <span class=\"en-inline\">Bus</span>: 758  |  Elétrico <span class=\"en-inline\">Tram</span>: 28, 24",
+                  "html": "Autocarro<span class=\"en-inline\">Bus</span>: 758  |  Elétrico<span class=\"en-inline\">Tram</span>: 28, 24",
                   "class": ""
                 },
                 {
@@ -263,7 +264,7 @@
                   "rowspan": 3
                 },
                 {
-                  "html": "1ª Plateia <span class=\"en-sub\">1st Stalls</span>"
+                  "html": "1ª Plateia<span class=\"en-inline\">1st Stalls</span>"
                 },
                 {
                   "html": "254",
@@ -274,7 +275,7 @@
             {
               "cells": [
                 {
-                  "html": "2ª Plateia <span class=\"en-sub\">2nd Stalls</span>"
+                  "html": "2ª Plateia<span class=\"en-inline\">2nd Stalls</span>"
                 },
                 {
                   "html": "72",
@@ -285,7 +286,7 @@
             {
               "cells": [
                 {
-                  "html": "Frisas <span class=\"en-sub\">Boxes</span>"
+                  "html": "Frisas<span class=\"en-inline\">Boxes</span>"
                 },
                 {
                   "html": "40",
@@ -301,7 +302,7 @@
                   "rowspan": 4
                 },
                 {
-                  "html": "1º Balcão <span class=\"en-sub\">1st Balcony</span>"
+                  "html": "1º Balcão<span class=\"en-inline\">1st Balcony</span>"
                 },
                 {
                   "html": "44",
@@ -312,7 +313,7 @@
             {
               "cells": [
                 {
-                  "html": "1º Balcão Lateral <span class=\"en-sub\">1st Side Balcony</span>"
+                  "html": "1º Balcão Lateral<span class=\"en-inline\">1st Side Balcony</span>"
                 },
                 {
                   "html": "12",
@@ -323,7 +324,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarotes Centrais <span class=\"en-sub\">Central Boxes</span>"
+                  "html": "Camarotes Centrais<span class=\"en-inline\">Central Boxes</span>"
                 },
                 {
                   "html": "42",
@@ -334,7 +335,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarotes 1ª Lateral <span class=\"en-sub\">1st Tier Side Boxes</span>"
+                  "html": "Camarotes 1ª Lateral<span class=\"en-inline\">1st Tier Side Boxes</span>"
                 },
                 {
                   "html": "28",
@@ -350,7 +351,7 @@
                   "rowspan": 2
                 },
                 {
-                  "html": "2º Balcão <span class=\"en-sub\">2nd Balcony</span>"
+                  "html": "2º Balcão<span class=\"en-inline\">2nd Balcony</span>"
                 },
                 {
                   "html": "147",
@@ -361,7 +362,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarotes 2ª Lateral <span class=\"en-sub\">2nd Tier Side Boxes</span>"
+                  "html": "Camarotes 2ª Lateral<span class=\"en-inline\">2nd Tier Side Boxes</span>"
                 },
                 {
                   "html": "28",
@@ -696,7 +697,7 @@
                   "class": ""
                 },
                 {
-                  "html": "The laundry room is in the understage area and is equipped with 2 washing machines (8Kg) and 1 tumble dryer (10Kg).",
+                  "html": "The laundry room is in the understage area (level -2) and is equipped with 2 washing machines (8Kg) and 1 tumble dryer (10Kg).",
                   "class": "en-line"
                 }
               ],
@@ -753,7 +754,7 @@
                   "rowspan": 5
                 },
                 {
-                  "html": "Camarim 1.1 <span class=\"en-sub\">Dressing Room 1.1</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.1"
                 },
                 {
                   "html": "2",
@@ -764,7 +765,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 1.2 <span class=\"en-sub\">Dressing Room 1.2</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.2"
                 },
                 {
                   "html": "1",
@@ -775,7 +776,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 1.3 <span class=\"en-sub\">Dressing Room 1.3</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.3"
                 },
                 {
                   "html": "2",
@@ -786,7 +787,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 1.4 <span class=\"en-sub\">Dressing Room 1.4</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.4"
                 },
                 {
                   "html": "2",
@@ -797,7 +798,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 1.5 <span class=\"en-sub\">Dressing Room 1.5</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 1.5"
                 },
                 {
                   "html": "2",
@@ -813,7 +814,7 @@
                   "rowspan": 5
                 },
                 {
-                  "html": "Camarim 2.1 <span class=\"en-sub\">Dressing Room 2.1</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.1"
                 },
                 {
                   "html": "2",
@@ -824,7 +825,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 2.2 <span class=\"en-sub\">Dressing Room 2.2</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.2"
                 },
                 {
                   "html": "1",
@@ -835,7 +836,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 2.3 <span class=\"en-sub\">Dressing Room 2.3</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.3"
                 },
                 {
                   "html": "2",
@@ -846,7 +847,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 2.4 <span class=\"en-sub\">Dressing Room 2.4</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.4"
                 },
                 {
                   "html": "2",
@@ -857,7 +858,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 2.5 <span class=\"en-sub\">Dressing Room 2.5</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 2.5"
                 },
                 {
                   "html": "2",
@@ -873,7 +874,7 @@
                   "rowspan": 4
                 },
                 {
-                  "html": "Camarim 3.1 <span class=\"en-sub\">Dressing Room 3.1</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.1"
                 },
                 {
                   "html": "6",
@@ -884,7 +885,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 3.2 <span class=\"en-sub\">Dressing Room 3.2</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.2"
                 },
                 {
                   "html": "2",
@@ -895,7 +896,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 3.3 <span class=\"en-sub\">Dressing Room 3.3</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.3"
                 },
                 {
                   "html": "2",
@@ -906,7 +907,7 @@
             {
               "cells": [
                 {
-                  "html": "Camarim 3.4 <span class=\"en-sub\">Dressing Room 3.4</span>"
+                  "html": "Camarim<span class=\"en-inline\">Dressing Room · </span> 3.4"
                 },
                 {
                   "html": "2",
@@ -1083,7 +1084,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong>: As varas laterais operam diretamente por baixo das varandas técnicas. · <span class=\"en-inline\"><strong>Note:</strong> The side bars operate directly underneath the fly floors.</span>",
+              "note": "<strong>Nota</strong>: As varas laterais operam diretamente por baixo das varandas técnicas. · <em><strong>Note:</strong> The side bars operate directly underneath the fly floors.</em>",
               "colspan": 6
             }
           ]
@@ -1146,7 +1147,7 @@
                   "html": "Plataformas elevatórias do fosso <span class=\"en-sub\">Orchestra pit lift platforms</span>"
                 },
                 {
-                  "html": "1000Kg/cada <em>each</em>",
+                  "html": "1000Kg/cada<span class=\"en-inline\">each</span>",
                   "class": "col-num"
                 }
               ]
@@ -1184,7 +1185,7 @@
               "class": ""
             },
             {
-              "html": "<strong>Configurações:</strong> 2 configurações disponíveis: Grande e Pequena. <span class=\"en-sub\">Configurations: 2 available setups: Large and Small.</span>",
+              "html": "<strong>Configurações:</strong> 2 configurações disponíveis - Grande e Pequena. <span class=\"en-sub\">Configurations: 2 available setups - Large and Small.</span>",
               "class": ""
             }
           ],
@@ -1223,7 +1224,7 @@
             {
               "cells": [
                 {
-                  "html": "Bambolina Régia fixa <em>Fixed House Border</em>",
+                  "html": "Bambolina Régia Fixa <em>Fixed House Border</em>",
                   "class": "col-type"
                 },
                 {
@@ -1239,7 +1240,7 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "Veludo bordeaux <span class=\"en-sub\">Burgundy velvet</span> ",
+                  "html": "Veludo bordô <span class=\"en-sub\">Burgundy velvet</span> ",
                   "class": "col-num"
                 }
               ]
@@ -1263,7 +1264,7 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "Veludo bordeaux <span class=\"en-sub\">Burgundy velvet</span> ",
+                  "html": "Veludo bordô <span class=\"en-sub\">Burgundy velvet</span> ",
                   "class": "col-num"
                 }
               ]
@@ -1573,7 +1574,7 @@
             {
               "cells": [
                 {
-                  "html": "Chão de dança dupla face preto/branco (rolos) <em>Reversible black/white Marley floor (rolls)</em>",
+                  "html": "Chão de dança reversível preto/branco (rolos) <em>Reversible black/white Marley floor (rolls)</em>",
                   "class": "col-type"
                 },
                 {
@@ -1629,7 +1630,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.tallescope.co.uk/tallescopes/tallescope-models/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Escada Tallescope Model 50524</a> <em>Tallescope access ladder Model 50524</em>",
+                  "html": "<a href=\"https://www.tallescope.co.uk/tallescopes/tallescope-models/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Escada Tallescope Model 50524</a> <em>Tallescope access ladder</em>",
                   "class": "col-type"
                 },
                 {
@@ -1685,7 +1686,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.thomann.pt/varytec_wind_up_85_kg.htm\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Tripés Varytec Wind Up 85 kg TÜV</a><em>Tripods</em>",
+                  "html": "<a href=\"https://www.thomann.pt/varytec_wind_up_85_kg.htm\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Tripés Varytec Wind Up 85 kg TÜV</a> <em>Tripods</em>",
                   "class": "col-type"
                 },
                 {
@@ -1772,7 +1773,7 @@
                   "class": "col-type"
                 },
                 {
-                  "html": "<a href=\"https://www.k-m.de/en/products/music-stands/music-stands-with-collapsible-desk/101-music-stand-black?c=3514\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">K&amp;M 101</a>"
+                  "html": "<a href=\"https://www.k-m.de/en/music-stands-with-non-collapsible-desk/118-1-orchestra-music-stand-black-stand-black-aluminum-desk\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">K&amp;M 118/1</a>"
                 },
                 {
                   "html": "24",
@@ -1923,7 +1924,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Inclui iluminação <span class=\"en-sub\">Illuminated</span>"
+                  "html": "—"
                 }
               ]
             },
@@ -2061,7 +2062,13 @@
               ],
               "title": "Distribuição de DMX e Rede <em>DMX and Network Distribution</em>"
             }
-          ]
+          ]          
+        },
+        {
+          "type": "figure",
+          "src": "imagens/varas-luz.jpg",
+          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
+          "caption": "© Estelle Valente"
         },
         {
           "type": "subchapter",
@@ -2110,7 +2117,7 @@
                   "html": "Zoom 15º/40º · 2kW · <strong>Fixos na FOH</strong> <span class=\"en-sub\"><strong>Fixed FOH Lighting</strong></span>"
                 },
                 {
-                  "html": "14 Porta-Filtros <em>Color Frame</em><br>14 Porta-Gobos <em>Gobo holders</em><br>14 Iris"
+                  "html": "14 Porta-Filtros<span class=\"en-inline\">Color Frame</span><br>14 Porta-Gobos<span class=\"en-inline\">Gobo holders</span><br>14 Iris"
                 }
               ]
             },
@@ -2127,7 +2134,7 @@
                   "html": "Zoom 11º/26º · <strong>Fixos na FOH</strong> <span class=\"en-sub\"><strong>Fixed FOH Lighting</strong></span>"
                 },
                 {
-                  "html": "10 Porta-Filtros <em>Color Frame</em><br>10 Porta-Gobos <em>Gobo holders</em><br>10 Iris"
+                  "html": "10 Porta-Filtros<span class=\"en-inline\">Color Frame</span><br>10 Porta-Gobos<span class=\"en-inline\">Gobo holders</span><br>10 Iris"
                 }
               ]
             },
@@ -2144,7 +2151,7 @@
                   "html": "Zoom 11º/26º"
                 },
                 {
-                  "html": "34 Porta-Filtros <em>Color Frame</em><br>34 Porta-Gobos <em>Gobo holders</em><br>26 Iris",
+                  "html": "34 Porta-Filtros<span class=\"en-inline\">Color Frame</span><br>34 Porta-Gobos<span class=\"en-inline\">Gobo holders</span><br>26 Iris",
                   "rowspan": 2
                 }
               ]
@@ -2181,7 +2188,7 @@
                   "html": "PC 2kW"
                 },
                 {
-                  "html": "8 Porta-Filtros <em>Color Frame</em><br>8 Palas <em>Barndoors</em>"
+                  "html": "8 Porta-Filtros<span class=\"en-inline\">Color Frame</span><br>8 Palas<span class=\"en-inline\">Barndoors</span>"
                 }
               ]
             },
@@ -2198,7 +2205,7 @@
                   "html": "PC 1kW"
                 },
                 {
-                  "html": "40 Porta-Filtros <em>Color Frame</em><br>40 Palas <em>Barndoors</em>",
+                  "html": "40 Porta-Filtros<span class=\"en-inline\">Color Frame</span><br>40 Palas<span class=\"en-inline\">Barndoors</span>",
                   "rowspan": 2
                 }
               ]
@@ -2231,10 +2238,10 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lâmpadas <em>Lamps</em>: CP60; CP61; CP62"
+                  "html": "Lâmpadas<span class=\"en-inline\">Lamps</span>: CP60; CP61; CP62"
                 },
                 {
-                  "html": "36 Porta-Filtros <em>Color Frame</em>"
+                  "html": "36 Porta-Filtros<span class=\"en-inline\">Color Frame</span>"
                 }
               ]
             },
@@ -2300,7 +2307,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "30.000 lm; Zoom 4º/52º<br> Mode: Extended (65 ch)<br> 1 Unidade de reserva <em>Spare unit</em>"
+                  "html": "30.000 lm; Zoom 4º/52º<br> Mode: Extended (65 ch)<br> 1 Unidade de reserva <span class=\"en-inline\">1 Spare unit</span>"
                 }
               ]
             },
@@ -2318,7 +2325,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "9x 15W RGBW; Zoom 8º/60º<br> Mode: 16 ch (Ventoinhas ruidosas<em> Noisy cooling fans</em>)<br>1 Unidade de reserva <em>Spare unit</em>"
+                  "html": "9x 15W RGBW; Zoom 8º/60º<br> Mode: 16 ch (Ventoinhas ruidosas <span class=\"en-inline\">Noisy cooling fans</span>)<br>1 Unidade de reserva <span class=\"en-inline\">1 Spare unit</span>"
                 }
               ]
             },
@@ -2336,7 +2343,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "14x 20W multichip RGBW; Zoom 8º/40º<br>Mode: TR-16 (17 ch)<br>2 Unidades de reserva <em>Spare units</em>"
+                  "html": "14x 20W multichip RGBW; Zoom 8º/40º<br>Mode: TR-16 (17 ch)<br>2 Unidades de reserva <span class=\"en-inline\">2 Spare units</span>"
                 }
               ]
             },
@@ -2489,7 +2496,7 @@
                   "class": "col-type"
                 },
                 {
-                  "html": "<a href=\"https://www.malighting.com/product/grandma3-light-4010502/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">GrandMA 3 light</a>"
+                  "html": "<a href=\"https://www.malighting.com/product/grandma3-light-4010502/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">grandMA3 light</a>"
                 },
                 {
                   "html": "1",
@@ -2797,7 +2804,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Com cabo <em>with cable</em>"
+                  "html": "Com cabo<span class=\"en-inline\">Wired</span>"
                 }
               ]
             },
@@ -2815,7 +2822,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Suspensão vertical <em>suspension</em>"
+                  "html": "Suspensão vertical<span class=\"en-inline\">suspension</span>"
                 }
               ]
             }
@@ -2900,7 +2907,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Suspensão <em>Suspension</em>"
+                  "html": "Suspensão<span class=\"en-inline\">Suspension</span>"
                 }
               ]
             },
@@ -2936,7 +2943,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Acessórios <em>Accessories</em>"
+                  "html": "Acessórios<span class=\"en-inline\">Accessories</span>"
                 }
               ]
             }
@@ -2999,7 +3006,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Régie <em>Control room</em>"
+                  "html": "Régie<span class=\"en-inline\">Control room</span>"
                 }
               ]
             },
@@ -3139,18 +3146,74 @@
             }
           ],
           "rows": [
-            {
+                  {
               "cells": [
-                {
+                    {
                   "html": "Dinâmicos <em>Dynamic</em>",
                   "class": "col-type",
                   "rowspan": 8
                 },
                 {
+                  "html": "<a href=\"https://www.akg.com/D112MkII.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG D112</a>"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/e-904/e-904-500200?srsltid=AY6E961sCzLSsOiLTEzU3weYxlgWdEMomy4ZLg1n--mDF31aPpvekU1e\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser e904</a>"
+                },
+                {
+                  "html": "4",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "c/ pinça<span class=\"en-inline\">w/ clip</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/md-421-ii/md-421-ii-000984?srsltid=AY6E9621t-prVU3m2lfehAJVqj88e31gpz0ojNDjZYB8az1LamDZKfYc\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser MD 421-II</a>"
+                },
+                {
+                  "html": "4",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },          
+            {
+              "cells": [            
+                {
                   "html": "<a href=\"https://www.shure.com/pt-BR/produtos/microfones/sm58?variant=SM58-LC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure SM58</a>"
                 },
                 {
-                  "html": "10",
+                  "html": "11",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },
+               {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.shure.com/pt-BR/produtos/microfones/sm57?variant=SM57-LC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure SM57</a>"
+                },
+                {
+                  "html": "9",
                   "class": "col-qty"
                 },
                 {
@@ -3165,20 +3228,6 @@
                 },
                 {
                   "html": "2",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "—"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://www.shure.com/pt-BR/produtos/microfones/sm57?variant=SM57-LC\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure SM57</a>"
-                },
-                {
-                  "html": "9",
                   "class": "col-qty"
                 },
                 {
@@ -3213,11 +3262,16 @@
                   "html": "—"
                 }
               ]
-            },
+            },           
             {
               "cells": [
+                  {
+                  "html": "Condensadores <em>Condensers</em>",
+                  "class": "col-type",
+                  "rowspan": 8
+                },
                 {
-                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/md-421-ii/md-421-ii-000984?srsltid=AY6E9621t-prVU3m2lfehAJVqj88e31gpz0ojNDjZYB8az1LamDZKfYc\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser MD 421-II</a>"
+                  "html": "<a href=\"https://omnison.com/en/product/akg-c419-condenser-clip-on-microphone/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG C419-L</a>"
                 },
                 {
                   "html": "4",
@@ -3231,21 +3285,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.sennheiser.com/pt-br/catalog/products/microfone/e-904/e-904-500200?srsltid=AY6E961sCzLSsOiLTEzU3weYxlgWdEMomy4ZLg1n--mDF31aPpvekU1e\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sennheiser e904</a>"
-                },
-                {
-                  "html": "4",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "c/ pinça <span class=\"en-sub\">w/ clip</span>"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://www.akg.com/D112MkII.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG D112</a>"
+                  "html": "<a href=\"https://micpedia.com/microphone/dpa-microphones-4023/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4023</a>"
                 },
                 {
                   "html": "2",
@@ -3255,14 +3295,37 @@
                   "html": "—"
                 }
               ]
-            },
+            },       
             {
               "cells": [
                 {
-                  "html": "Condensadores <em>Condensers</em>",
-                  "class": "col-type",
-                  "rowspan": 5
+                  "html": "<a href=\"https://www.dpamicrophones.com/microphones/instrument/4099?variant=29\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4099</a>"
                 },
+                {
+                  "html": "10",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Adaptadores<span class=\"en-inline\">adapters</span> DAD6001"
+                }
+              ]
+            },
+                   {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.neumann.com/pt-br/products/microphones/km-184-series-180\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann KM 184</a>"
+                },
+                {
+                  "html": "10",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },         
+            {
+              "cells": [              
                 {
                   "html": "<a href=\"https://www.neumann.com/pt-br/products/microphones/tlm-102\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Neumann TLM 102</a>"
                 },
@@ -3292,6 +3355,20 @@
             {
               "cells": [
                 {
+                  "html": "<a href=\"https://schoeps.de/en/products/stereo/sets/stereo-set-cmc-6.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Schoeps Stereo Set CMC 6 U</a>"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Cápsula <span class=\"en-inline\">Capsule</span> MK 21 (Matched Pair)"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
                   "html": "<a href=\"https://www.shure.com/pt-BR/produtos/microfones/sm87a\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure SM87A</a>"
                 },
                 {
@@ -3306,52 +3383,72 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://www.dpamicrophones.com/microphones/instrument/4099?variant=29\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA d:vote 4099</a>"
-                },
-                {
-                  "html": "10",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "10x adaptador DAD6001 <span class=\"en-sub\">10x DAD6001 adapter</span>"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://omnison.com/en/product/akg-c419-condenser-clip-on-microphone/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG C419-L</a>"
-                },
-                {
-                  "html": "4",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "—"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "Superfície / Boundary <em>Boundary Microphones</em>",
+                  "html": "Modulares <em>Modular</em>",
                   "class": "col-type",
                   "rowspan": 4
                 },
                 {
-                  "html": "<a href=\"https://www.akg.com/PCC160.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG PCC-160</a>"
+                  "html": "<a href=\"https://micpedia.com/microphone/akg-se-300-b/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG SE 300 B</a>"
+                },
+                {
+                  "html": "12",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Corpos <span class=\"en-sub\">Powering modules</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG CK91</a>"
+                },
+                {
+                  "html": "8",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Cápsula cardioide <span class=\"en-sub\">Cardioid capsule</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG CK93</a>"
+                },
+                {
+                  "html": "6",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Cápsula hipercardioide <span class=\"en-sub\">Hypercardioid capsule</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG CK98</a>"
                 },
                 {
                   "html": "4",
                   "class": "col-qty"
                 },
                 {
-                  "html": "—"
+                  "html": "Cápsula <span class=\"en-inline\">capsule</span> shotgun"
                 }
               ]
-            },
+            }, 
+   
             {
               "cells": [
+                    {
+                  "html": "Superfície / Boundary <em>Boundary Microphones</em>",
+                  "class": "col-type",
+                  "rowspan": 4
+                },
                 {
                   "html": "<a href=\"https://www.akg.com/C547BL.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG C547BL</a>"
                 },
@@ -3378,6 +3475,21 @@
                 }
               ]
             },
+             {
+              "cells": [
+              
+                {
+                  "html": "<a href=\"https://www.akg.com/PCC160.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG PCC-160</a>"
+                },
+                {
+                  "html": "4",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },
             {
               "cells": [
                 {
@@ -3392,88 +3504,13 @@
                 }
               ]
             },
-            {
+               {
               "cells": [
-                {
-                  "html": "Modulares <em>Modular</em>",
-                  "class": "col-type",
-                  "rowspan": 4
-                },
-                {
-                  "html": "<a href=\"https://micpedia.com/microphone/akg-se-300-b/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG SE 300 B</a>"
-                },
-                {
-                  "html": "11",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "Corpos <span class=\"en-sub\">Powering modules</span>"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG CK91</a>"
-                },
-                {
-                  "html": "8",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "Cápsula cardióide <span class=\"en-sub\">Cardioid capsule</span>"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG CK93</a>"
-                },
-                {
-                  "html": "6",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "Cápsula hipercardióide <span class=\"en-sub\">Hypercardioid capsule</span>"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "<a href=\"https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG CK98</a>"
-                },
-                {
-                  "html": "4",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "Cápsula shotgun <span class=\"en-sub\">Shotgun capsule</span>"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
+                    {
                   "html": "Mão com Interruptor <em>Switched Handheld</em>",
                   "class": "col-type",
                   "rowspan": 4
                 },
-                {
-                  "html": "<a href=\"https://content-files.shure.com/publications/userGuide/en/prologue-14h-14l-user-guide.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure Prologue 14L</a>"
-                },
-                {
-                  "html": "1",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "—"
-                }
-              ]
-            },
-            {
-              "cells": [
                 {
                   "html": "<a href=\"https://www.audio-technica.com/pt-br/pro-31\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Audio-Technica PRO 31</a>"
                 },
@@ -3485,11 +3522,27 @@
                   "html": "—"
                 }
               ]
-            },
+            },            
+            {
+              "cells": [
+            
+                {
+                  "html": "<a href=\"https://content-files.shure.com/publications/userGuide/en/prologue-14h-14l-user-guide.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Shure Prologue 14L</a>"
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },    
+            
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://sony.manymanuals-pt.com/microphone-accessories/fv-820/user-manual-9210\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sony F-V820</a>"
+                  "html": "<a href=\"https://audio.manualsonline.com/manuals/mfg/sony/fv610.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sony F-V610</a>"
                 },
                 {
                   "html": "1",
@@ -3503,7 +3556,7 @@
             {
               "cells": [
                 {
-                  "html": "<a href=\"https://audio.manualsonline.com/manuals/mfg/sony/fv610.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sony F-V610</a>"
+                  "html": "<a href=\"https://sony.manymanuals-pt.com/microphone-accessories/fv-820/user-manual-9210\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Sony F-V820</a>"
                 },
                 {
                   "html": "1",
@@ -3741,9 +3794,9 @@
             {
               "cells": [
                 {
-                  "html": "Microfones de Lapela / Headset <em>Lavalier / Headset Microphones</em>",
+                  "html": "Microfones de Lapela <em>Lavalier Microphones</em>",
                   "class": "col-type",
-                  "rowspan": 9
+                  "rowspan": 7
                 },
                 {
                   "html": "<a href=\"https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4061</a>"
@@ -3753,7 +3806,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha LEMO3 (Lapela/Lavalier) <span class=\"en-sub\">Beige, LEMO3 connector</span>"
+                  "html": "Bege, ficha LEMO3 <span class=\"en-sub\">Beige, LEMO3 connector</span>"
                 }
               ]
             },
@@ -3767,7 +3820,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto, ficha LEMO3 (Lapela/Lavalier) <span class=\"en-sub\">Black, LEMO3 connector</span>"
+                  "html": "Preto, ficha LEMO3 <span class=\"en-sub\">Black, LEMO3 connector</span>"
                 }
               ]
             },
@@ -3781,7 +3834,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha TA4F (Lapela/Lavalier) <span class=\"en-sub\">Beige, TA4F connector</span>"
+                  "html": "Bege, ficha TA4F <span class=\"en-sub\">Beige, TA4F connector</span>"
                 }
               ]
             },
@@ -3795,7 +3848,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto, ficha TA4F (Lapela/Lavalier) <span class=\"en-sub\">Black, TA4F connector</span>"
+                  "html": "Preto, ficha TA4F <span class=\"en-sub\">Black, TA4F connector</span>"
                 }
               ]
             },
@@ -3809,7 +3862,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha LEMO3 (Lapela/Lavalier) <span class=\"en-sub\">Beige, LEMO3 connector</span>"
+                  "html": "Bege, ficha LEMO3 <span class=\"en-sub\">Beige, LEMO3 connector</span>"
                 }
               ]
             },
@@ -3823,7 +3876,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege, ficha TA4F (Lapela/Lavalier) <span class=\"en-sub\">Beige, TA4F connector</span>"
+                  "html": "Bege, ficha TA4F <span class=\"en-sub\">Beige, TA4F connector</span>"
                 }
               ]
             },
@@ -3837,12 +3890,18 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Preto, ficha TA4F (Lapela/Lavalier) <span class=\"en-sub\">Black, TA4F connector</span>"
+                  "html": "Preto, ficha TA4F <span class=\"en-sub\">Black, TA4F connector</span>"
                 }
               ]
-            },
-            {
+            },         
+              {
               "cells": [
+                {
+                  "html": "Microfones Headset <em>Headset Microphones</em>",
+                  "class": "col-type",
+                  "rowspan": 2
+                },
+            
                 {
                   "html": "<a href=\"https://www.dpamicrophones.com/microphones/headset-and-earset/4066/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">DPA 4066</a>"
                 },
@@ -3925,7 +3984,7 @@
                   "html": "<a href=\"https://www.klarkteknik.com/en/products/0809-AAF\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Klark Teknik DN100</a>"
                 },
                 {
-                  "html": "9",
+                  "html": "10",
                   "class": "col-qty"
                 },
                 {
@@ -4050,7 +4109,7 @@
                   "html": "Grandes <span class=\"en-sub\">Tall boom stands</span>"
                 },
                 {
-                  "html": "16",
+                  "html": "25",
                   "class": "col-qty"
                 },
                 {
@@ -4078,7 +4137,7 @@
                   "html": "Base redonda <span class=\"en-sub\">Round base</span>"
                 },
                 {
-                  "html": "5",
+                  "html": "4",
                   "class": "col-qty"
                 },
                 {
@@ -4092,7 +4151,7 @@
                   "html": "Bombo <span class=\"en-sub\">Kick drum stand</span>"
                 },
                 {
-                  "html": "3",
+                  "html": "2",
                   "class": "col-qty"
                 },
                 {
@@ -4257,11 +4316,11 @@
                   "html": "<a href=\"https://www.lpmusic.com/products/lp592a-x-claw-with-mic-mount/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">LP 592A-X</a>"
                 },
                 {
-                  "html": "2",
+                  "html": "3",
                   "class": "col-qty"
                 },
                 {
-                  "html": "Claw with Mic Mount"
+                  "html": "Pinça com suporte para microfone <span class=\"en-sub\">Claw with Mic Mount</span>"
                 }
               ]
             },
@@ -4337,7 +4396,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Projetor <span class=\"en-inline\">Projector</span> Laser 15.000 ANSI Lumens"
+                  "html": "Projetor<span class=\"en-inline\">Projector</span> Laser 15.000 ANSI Lumens"
                 }
               ]
             },
@@ -4351,7 +4410,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 1,57–2,56:1"
+                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 1,57–2,56:1"
                 }
               ]
             },
@@ -4365,7 +4424,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 0,48–0,57:1"
+                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 0,48–0,57:1"
                 }
               ]
             },
@@ -4379,7 +4438,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Acessório <span class=\"en-inline\">Accessory</span> Stacking frame"
+                  "html": "Acessório<span class=\"en-inline\">Accessory</span> Stacking frame"
                 }
               ]
             },
@@ -4398,7 +4457,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Projetor <span class=\"en-inline\">Projector</span> Laser 6.000 ANSI Lumens"
+                  "html": "Projetor<span class=\"en-inline\">Projector</span> Laser 6.000 ANSI Lumens"
                 }
               ]
             },
@@ -4412,7 +4471,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 1,70–2,80:1"
+                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 1,70–2,80:1"
                 }
               ]
             },
@@ -4426,7 +4485,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lente <span class=\"en-inline\">Lens Throw ratio</span> 0,80:1"
+                  "html": "Lente<span class=\"en-inline\">Lens Throw ratio</span> 0,80:1"
                 }
               ]
             }
@@ -4679,7 +4738,7 @@
         },
                {
           "type": "subchapter",
-          "title": "5.4. Led Wall para Legendas <em>Subtitles Led Wall</em>"
+          "title": "5.4. LED Wall para Legendas <em>Subtitles LED Wall</em>"
         },
         {
           "type": "table",
@@ -4710,7 +4769,7 @@
                   
                 },
                 {
-                  "html": "<a href=\"https://bigpixel.pt/produto/video-led-p3-9mm-outdoor-serie-ryv-4cfa77ea\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Bigpixel Video Led RYV</a>"
+                  "html": "<a href=\"https://bigpixel.pt/produto/video-led-p3-9mm-outdoor-serie-ryv-4cfa77ea\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Bigpixel Video LED RYV</a>"
                 },
                 {
                   "html": "4",
@@ -4729,7 +4788,7 @@
                   
                 },
                 {
-                  "html": "<a href=\"https://bigpixel.pt/produto/novastar-tb40\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">TB40 Novastar</a>"
+                  "html": "<a href=\"https://bigpixel.pt/produto/novastar-tb40\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">NovaStar TB40</a>"
                 },
                 {
                   "html": "1",
@@ -4754,7 +4813,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Suporte de chão para painéis LED <em><br>Ground support system for LED wall panels</em>"
+                  "html": "Suporte de chão para painéis LED <span class=\"en-sub\">Ground support system for LED wall panels</span>"
                 }
               ]
             }
@@ -4852,14 +4911,14 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Estação em bastidor <span class=\"en-sub\"> rack-mount user station</span>"
+                  "html": "Estação em bastidor <span class=\"en-sub\">rack-mount user station</span>"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Posto com Fio <em>Wired Beltpack</em>",
+                  "html": "Posto com Fios <em>Wired Beltpack</em>",
                   "class": "col-type"
                 },
                 {
@@ -4870,14 +4929,14 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Beltpack com fio + headset <span class=\"en-sub\">Wired beltpack with headset</span>"
+                  "html": "Beltpack com fios + headset <span class=\"en-sub\">Wired beltpack with headset</span>"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Posto sem Fio <em>Wireless Beltpack</em>",
+                  "html": "Posto sem Fios <em>Wireless Beltpack</em>",
                   "class": "col-type"
                 },
                 {
@@ -4888,7 +4947,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Beltpack sem fio + headset <span class=\"en-sub\">Wireless beltpack with headset</span>"
+                  "html": "Beltpack sem fios + headset <span class=\"en-sub\">Wireless beltpack with headset</span>"
                 }
               ]
             }
@@ -5026,7 +5085,7 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/Leding-Super-Solar-RGBW-User-Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Leding SuperSolar V.3 </a>"
+                  "html": "<a href=\"anexos/Leding-Super-Solar-RGBW-User-Manual.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Leding SuperSolar V.3</a>"
               }
               ]
               
@@ -5035,7 +5094,7 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/ColorSource_CYC_v1.7_v3.1_v4.0_InstallGuide_revG.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">ETC ColorSource CYC </a>"
+                  "html": "<a href=\"anexos/ColorSource_CYC_v1.7_v3.1_v4.0_InstallGuide_revG.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">ETC ColorSource CYC</a>"
               }
               ]
              },
@@ -5043,7 +5102,7 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/UsersGuide_L1755Useries_EN_r120.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Epson EB-L1755U </a>"
+                  "html": "<a href=\"anexos/UsersGuide_L1755Useries_EN_r120.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Epson EB-L1755U</a>"
               }
               ]
               },
@@ -5051,7 +5110,7 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/mz670_manual_en.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Panasonic PT-MZ670 </a>"
+                  "html": "<a href=\"anexos/mz670_manual_en.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Panasonic PT-MZ670</a>"
               }
               ]
             },
