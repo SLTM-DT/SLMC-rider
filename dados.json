@@ -2052,7 +2052,7 @@
               "neutral": true,
               "items": [
                 {
-                  "html": "<strong>Protocolo</strong> <span class=\"en-mid\">Protocol</span>: DMX-512A / Art-Net / sACN",
+                  "html": "<strong>Protocolo</strong>: DMX-512A / Art-Net / sACN<span class=\"en-inline\">Protocol</span>",
                   "class": ""
                 },
                 {
@@ -2507,7 +2507,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Mode 2 e<span class=\"en-mid\">and</span>Mode 3"
+                  "html": "Modo 2 e Modo 3<span class=\"en-inline\">Mode 2 and Mode 3</span>"
                 }
               ]
             }
@@ -2588,11 +2588,11 @@
           "neutral": true,
           "items": [
             {
-              "html": "<strong>Protocolo</strong> <span class=\"en-mid\">Protocol</span>: Dante / AES50 / AES3 / Analog",
+              "html": "<strong>Protocolo</strong>: Dante / AES50 / AES3 / Analog<span class=\"en-inline\">Protocol</span>",
               "class": ""
             },
             {
-              "html": "<strong>Linhas de Rede</strong> <span class=\"en-mid\">Network lines</span>: 4",
+              "html": "<strong>Linhas de Rede</strong>: 4<span class=\"en-inline\">Network lines</span>",
               "class": ""
             }
           ],
@@ -4110,7 +4110,7 @@
                   "rowspan": 4
                 },
                 {
-                  "html": "Grandes <span class=\"en-sub\">Tall boom stands</span>"
+                  "html": "Grandes<span class=\"en-inline\">Tall boom stands</span>"
                 },
                 {
                   "html": "25",
@@ -4124,7 +4124,7 @@
             {
               "cells": [
                 {
-                  "html": "Pequenos <span class=\"en-sub\">Short boom stands</span>"
+                  "html": "Pequenos<span class=\"en-inline\">Short boom stands</span>"
                 },
                 {
                   "html": "18",
@@ -4138,7 +4138,7 @@
             {
               "cells": [
                 {
-                  "html": "Base redonda <span class=\"en-sub\">Round base</span>"
+                  "html": "Base redonda<span class=\"en-inline\">Round base</span>"
                 },
                 {
                   "html": "4",
@@ -4152,7 +4152,7 @@
             {
               "cells": [
                 {
-                  "html": "Bombo <span class=\"en-sub\">Kick drum stand</span>"
+                  "html": "Bombo<span class=\"en-inline\">Kick drum stand</span>"
                 },
                 {
                   "html": "2",
