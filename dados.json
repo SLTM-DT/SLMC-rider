@@ -5038,9 +5038,9 @@
             {
               "cells": [
                 {
-                  "html": "Desenhos Técnicos <em>Technical drawings</em>",
+                  "html": "Documentos Técnicos <em>Technical Documents</em>",
                   "class": "col-type",
-                  "rowspan": 2
+                  "rowspan": 3
                 },
                 {
                   "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (PDF)"
@@ -5052,6 +5052,14 @@
                 
                 {
                   "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.dwg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (DWG)"
+                }
+              ]
+            },
+            {
+              "cells": [
+                
+                {
+                  "html": "<a href=\"anexos/SLTM_SLMC_MapaVaras_FlyBarsList_2026_2027_PT_EN_semV15.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Mapa de Varas <em>Fly Bar List</em></a> (PDF)"
                 }
               ]
             },
