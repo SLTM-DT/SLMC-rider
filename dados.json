@@ -11,7 +11,7 @@
     "venue": "Sala Luis Miguel Cintra",
     "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra - Rider Técnico <span class=\"en-inline\">Technical Rider</span>",
     "footerRight": "",
-    "footerDisclaimer": "© 2026–2027 Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.<br><span class=\"en-inline\">All rights reserved. External links are illustrative only and non-binding. Subject to change without notice.</span>"
+    "footerDisclaimer": "© 2026–2027 Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.<span class=\"en-sub\">© 2026–2027 All rights reserved. External links are illustrative only and non-binding. Subject to change without notice.</span>"
   },
   "navigation": [
     {
@@ -618,7 +618,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong>: O chão do palco fica a 1,50m da cota 0 do Portão de carga · <span class=\"en-inline\"><strong>Note:</strong> The stage floor is 1.50m above the loading gate's ground level</span>",
+              "note": "<strong>Nota</strong>: O chão do palco fica a 1,70m da cota 0 do Portão de carga · <span class=\"en-inline\"><strong>Note:</strong> The stage floor is 1.70m above the loading gate's ground level</span>",
               "colspan": 4
             }
           ]
@@ -679,7 +679,7 @@
               "neutral": false,
               "items": [
                 {
-                  "html": "As régies situam-se atrás da segunda plateia, por debaixo do primeiro balcão. A régie de luz e vídeo fica à direita e a de som à esquerda de cena, separadas pela coxia central.",
+                  "html": "As régies situam-se atrás da segunda plateia, sob o primeiro balcão. A régie de luz e vídeo fica à direita e a de som à esquerda de cena, separadas pela coxia central.",
                   "class": ""
                 },
                 {
@@ -1364,7 +1364,7 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "Flanela de lã preta <span class=\"en-sub\">Black wool serge</span> ",
+                  "html": "Flanela de lã preta <span class=\"en-sub\">Black wool serge</span>",
                   "class": "col-num"
                 }
               ]
@@ -1420,7 +1420,7 @@
             {
               "cells": [
                 {
-                  "html": "Ciclorama PVC cinzento-médio <em>Mid-grey PVC cyclorama</em>",
+                  "html": "Ciclorama <em>Cyclorama</em>",
                   "class": "col-type"
                 },
                 {
@@ -1436,7 +1436,7 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "—",
+                  "html": "PVC cinzento-médio <span class=\"en-sub\">Mid-grey PVC</span>",
                   "class": "col-num"
                 }
               ]
@@ -1444,7 +1444,7 @@
             {
               "cells": [
                 {
-                  "html": "Ciclorama PVC cinzento-antracite <em>Charcoal grey PVC cyclorama</em>",
+                  "html": "Ciclorama <em>Cyclorama</em>",
                   "class": "col-type"
                 },
                 {
@@ -1460,7 +1460,7 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "—",
+                  "html": "PVC cinzento-antracite <span class=\"en-sub\">Charcoal grey PVC</span>",
                   "class": "col-num"
                 }
               ]
@@ -1468,7 +1468,7 @@
             {
               "cells": [
                 {
-                  "html": "Ciclorama PVC branco <em>White PVC cyclorama</em>",
+                  "html": "Ciclorama <em>Cyclorama</em>",
                   "class": "col-type"
                 },
                 {
@@ -1484,7 +1484,7 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "—",
+                  "html": "PVC branco <span class=\"en-sub\">White PVC</span>",
                   "class": "col-num"
                 }
               ]
@@ -1838,7 +1838,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cor: vermelho · h: 46 to 52cm <span class=\"en-sub\">Colour: red</span>"
+                  "html": "Cor: vermelho<span class=\"en-inline\">Colour: red</span><br>h: 48 to 53 cm"
                 }
               ]
             },
@@ -1856,7 +1856,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cor: vermelho · h: 44 to 57cm <span class=\"en-sub\">Colour: red</span>"
+                  "html": "Cor: vermelho<span class=\"en-inline\">Colour: red</span><br>h: 42 to 55 cm"
                 }
               ]
             },
@@ -1874,7 +1874,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cor: vermelho · h: 70 to 83cm <span class=\"en-sub\">Colour: red</span>"
+                  "html": "Cor: vermelho<span class=\"en-inline\">Colour: red</span><br>h: 67 to 80 cm"
                 }
               ]
             },
@@ -1983,25 +1983,25 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Alocado à SLMC <span class=\"en-sub\">Allocated to SLMC</span>"
+                  "html": "—"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Piano de 1/2 cauda <em>Semi-concert grand piano</em>",
+                  "html": "Piano de cauda de concerto <em>Concert grand piano",
                   "class": "col-type"
                 },
                 {
-                  "html": "<a href=\"https://pt.yamaha.com/pt/musical-instruments/pianos/products/grand-pianos/cx-series/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Yamaha C5</a>"
+                  "html": "<a href=\"https://www.grotrian.de/en/instruments/grand-pianos/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Grotrian-Steinweg</a>"
                 },
                 {
                   "html": "1",
                   "class": "col-qty"
                 },
                 {
-                  "html": "Alocado à SBS <span class=\"en-sub\">Allocated to SBS</span>"
+                  "html": "—"
                 }
               ]
             },
