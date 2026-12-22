@@ -2,7 +2,7 @@
   "meta": {
     "pageTitle": "São Luiz Teatro Municipal — Sala Luis Miguel Cintra | Rider Técnico / Technical Rider 2026–2027",
     "topbarBrand": "Sala Luis Miguel Cintra · Rider Técnico",
-    "logoSrc": "imagens/logo-sao-luiz2.jpg",
+    "logoSrc": "imagens/logo-sao-luiz2.png",
     "logoAlt": "São Luiz Teatro Municipal",
     "docLogoSrc": "imagens/logo-sao-luiz.png",
     "institution": "São Luiz Teatro Municipal",
@@ -259,7 +259,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 0 <span class=\"en-sub\">Ground Floor</span>",
+                  "html": "Piso 0<span class=\"en-inline\">Ground Floor</span><br><span class=\"en-sub\">366 Lugares · Seats</span>",
                   "class": "col-type",
                   "rowspan": 3
                 },
@@ -297,7 +297,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 1 <span class=\"en-sub\">First Floor</span>",
+                  "html": "Piso 1<span class=\"en-inline\">First Floor</span><br><span class=\"en-sub\">126 Lugares · Seats</span>",
                   "class": "col-type",
                   "rowspan": 4
                 },
@@ -346,7 +346,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 2 <span class=\"en-sub\">Second Floor</span>",
+                  "html": "Piso 2<span class=\"en-inline\">Second Floor</span><br><span class=\"en-sub\">175 Lugares · Seats</span>",
                   "class": "col-type",
                   "rowspan": 2
                 },
