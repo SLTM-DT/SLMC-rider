@@ -651,6 +651,11 @@ tbody tr.search-target-row > td {
     font-size: 0.74rem !important;
     color: #767676 !important;
   }
+  
+  .footer-logo-img {
+    height: 34px;
+  }
+  
 }
   mark.search-hit {
   background-color: #fff3b0;
@@ -853,3 +858,10 @@ h3#sala-lmc.subchapter-title {
     flex-basis: 100%;
     line-height: 1.45;
   }
+
+.footer-logo-img {
+  height: 42px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}

@@ -123,6 +123,15 @@ function renderMeta(meta, lastModifiedHeader) {
   if (lastUpdatedEl) {
     lastUpdatedEl.textContent = formatLastModified(lastModifiedHeader) || meta.lastUpdated || '';
   }
+
+  const footerRightEl = document.getElementById('footerRight');
+  if (footerRightEl) {
+  const footerLogoSrc = meta.footerLogoSrc || meta.logoSrc || meta.docLogoSrc;
+  const logoHtml = footerLogoSrc
+    ? `<img src="${footerLogoSrc}" alt="${meta.logoAlt || meta.institution || ''}" class="footer-logo-img">`
+    : '';
+  footerRightEl.innerHTML = meta.footerRight ? `${meta.footerRight}${logoHtml}` : logoHtml;
+  }
 }
 
 function renderNavigation(navItems) {

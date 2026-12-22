@@ -5,6 +5,7 @@
     "logoSrc": "imagens/logo-sao-luiz2.png",
     "logoAlt": "São Luiz Teatro Municipal",
     "docLogoSrc": "imagens/logo-sao-luiz.png",
+    "footerLogoSrc": "imagens/logo-sao-luiz2.png",
     "institution": "São Luiz Teatro Municipal",
     "riderLabel": "Rider Técnico <span class=\"en-inline\">Technical rider</span> · 2026 / 2027",
     "lastUpdated": "Atualizado: 17/12/2026",
@@ -259,7 +260,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 0<span class=\"en-inline\">Ground Floor</span><br><span class=\"en-sub\">366 Lugares · Seats</span>",
+                  "html": "Piso 0<span class=\"en-inline\">Ground Floor</span><br><em>366 Lugares · Seats</em>",
                   "class": "col-type",
                   "rowspan": 3
                 },
@@ -297,7 +298,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 1<span class=\"en-inline\">First Floor</span><br><span class=\"en-sub\">126 Lugares · Seats</span>",
+                  "html": "Piso 1<span class=\"en-inline\">First Floor</span><br><em>126 Lugares · Seats</em>",
                   "class": "col-type",
                   "rowspan": 4
                 },
@@ -346,7 +347,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 2<span class=\"en-inline\">Second Floor</span><br><span class=\"en-sub\">175 Lugares · Seats</span>",
+                  "html": "Piso 2<span class=\"en-inline\">Second Floor</span><br><em>175 Lugares · Seats</em>",
                   "class": "col-type",
                   "rowspan": 2
                 },
