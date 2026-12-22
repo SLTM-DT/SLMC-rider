@@ -1052,7 +1052,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong> <em><strong>Note</strong></em>: Velocidade máx. <em>speed</em> <strong>8m/s</strong>; velocidade mín. <em>speed</em> <strong>1m/s</strong>",
+              "note": "<strong>Nota</strong>: Velocidade máx. <strong>8m/s</strong>; velocidade mín. <strong>1m/s</strong> · <em><strong>Note:</strong> max. speed</em> <strong>8m/s; </strong><em>min. speed</em> <strong>1m/s</strong>",
               "colspan": 6
             },
             {
@@ -1088,7 +1088,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong>: As varas laterais operam diretamente por baixo das varandas técnicas. · <em><strong>Note:</strong> The side bars operate directly underneath the fly floors.</em>",
+              "note": "<strong>Nota</strong>: As varas laterais operam diretamente sob as varandas técnicas. · <em><strong>Note:</strong> The side bars operate directly underneath the fly floors.</em>",
               "colspan": 6
             }
           ]
@@ -1132,7 +1132,7 @@
                   "html": "Fixados na falsa teia <span class=\"en-sub\">Fixed to the over-grid</span>"
                 },
                 {
-                  "html": "500Kg",
+                  "html": "500Kg / cada<span class=\"en-inline\">each</span>",
                   "class": "col-num"
                 }
               ]
@@ -1151,7 +1151,7 @@
                   "html": "Plataformas elevatórias do fosso <span class=\"en-sub\">Orchestra pit lift platforms</span>"
                 },
                 {
-                  "html": "1000Kg/cada<span class=\"en-inline\">each</span>",
+                  "html": "1000Kg / cada<span class=\"en-inline\">each</span>",
                   "class": "col-num"
                 }
               ]
@@ -1368,60 +1368,13 @@
                   "class": "col-num"
                 }
               ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "Tule preto <em>Black tulle</em>",
-                  "class": "col-type"
-                },
-                {
-                  "html": "1",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "17,00m",
-                  "class": "col-num"
-                },
-                {
-                  "html": "8,00m",
-                  "class": "col-num"
-                },
-                {
-                  "html": "—",
-                  "class": "col-num"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "Tule branco <em>White tulle</em>",
-                  "class": "col-type"
-                },
-                {
-                  "html": "1",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "15,00m",
-                  "class": "col-num"
-                },
-                {
-                  "html": "8,00m",
-                  "class": "col-num"
-                },
-                {
-                  "html": "—",
-                  "class": "col-num"
-                }
-              ]
-            },
+            },            
             {
               "cells": [
                 {
                   "html": "Ciclorama <em>Cyclorama</em>",
-                  "class": "col-type"
+                  "class": "col-type",
+                  "rowspan": 3
                 },
                 {
                   "html": "1",
@@ -1442,11 +1395,7 @@
               ]
             },
             {
-              "cells": [
-                {
-                  "html": "Ciclorama <em>Cyclorama</em>",
-                  "class": "col-type"
-                },
+              "cells": [              
                 {
                   "html": "1",
                   "class": "col-qty"
@@ -1466,11 +1415,7 @@
               ]
             },
             {
-              "cells": [
-                {
-                  "html": "Ciclorama <em>Cyclorama</em>",
-                  "class": "col-type"
-                },
+              "cells": [             
                 {
                   "html": "1",
                   "class": "col-qty"
@@ -1485,6 +1430,51 @@
                 },
                 {
                   "html": "PVC branco <span class=\"en-sub\">White PVC</span>",
+                  "class": "col-num"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "Tule <em>Tulle</em>",
+                  "class": "col-type",
+                  "rowspan": 2
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "17,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "8,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "Preto <span class=\"en-inline\">Black</span>",
+                  "class": "col-num"
+                }
+              ]
+            },
+            {
+              "cells": [             
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "15,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "8,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "Branco <span class=\"en-inline\">White</span>",
                   "class": "col-num"
                 }
               ]
