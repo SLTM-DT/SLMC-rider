@@ -475,6 +475,13 @@ tbody tr.search-target-row > td {
     color: var(--link-hover);
   }
 
+  a:hover .en-inline,
+  a:hover .en-mid,
+  a:hover .en-sub,
+  a:hover em {
+    color: var(--link-hover);
+}
+
   a.spec-link {
     font-weight: 500;
   }

@@ -227,8 +227,8 @@
         },
         {
           "type": "bilingual_intro",
-          "pt": "A Sala Luis Miguel Cintra, até 2016 nomeada como Sala Principal, tem arquitetura à italiana, sendo composta por primeira e segunda plateias, frisas, primeiro e segundo balcão, e camarotes. Com lotação máxima de 667 espectadores e um palco amplo dispõe ainda de fosso de orquestra e foi concebida para grandes apresentações. Pelos seus dourados e vermelhos, o seu enorme e inconfundível lustre e o seu teto pintado, mantém o encanto de finais do século XIX com que o São Luiz abriu portas e deslumbrou a cidade em 1894.",
-          "en": "The Sala Luis Miguel Cintra, named until 2016 as Sala Principal, has an Italian style architecture, organized with 1st and 2nd main seats, gallery, boxes, and 1st and 2nd balconies. With maximum occupation of 667 seats and a wide stage it also includes an orchestra pit which is prepared for large presentations. With its red velvet and gold, the enormous and unmistakeable chandelier and the painted ceiling, this venue retains all the late 19th century charm with which it first opened its doors in 1894."
+          "pt": "A Sala Luis Miguel Cintra, até 2016 nomeada como Sala Principal, tem arquitetura à italiana, sendo composta por primeira e segunda plateias, frisas, primeiro e segundo balcão, e camarotes. Com lotação máxima de 683 espectadores e um palco amplo dispõe ainda de fosso de orquestra e foi concebida para grandes apresentações. Pelos seus dourados e vermelhos, o seu enorme e inconfundível lustre e o seu teto pintado, mantém o encanto de finais do século XIX com que o São Luiz abriu portas e deslumbrou a cidade em 1894.",
+          "en": "The Sala Luis Miguel Cintra, named until 2016 as Sala Principal, has an Italian style architecture, organized with 1st and 2nd main seats, gallery, boxes, and 1st and 2nd balconies. With maximum occupation of 683 seats and a wide stage it also includes an orchestra pit which is prepared for large presentations. With its red velvet and gold, the enormous and unmistakeable chandelier and the painted ceiling, this venue retains all the late 19th century charm with which it first opened its doors in 1894."
         }
       ]
     },
@@ -260,7 +260,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 0<span class=\"en-inline\">Ground Floor</span><br><em>366 Lugares · Seats</em>",
+                  "html": "Piso 0<span class=\"en-inline\">Ground Floor</span><br><em>374 Lugares · Seats</em>",
                   "class": "col-type",
                   "rowspan": 3
                 },
@@ -290,7 +290,7 @@
                   "html": "Frisas<span class=\"en-inline\">Boxes</span>"
                 },
                 {
-                  "html": "40",
+                  "html": "48",
                   "class": "col-qty"
                 }
               ]
@@ -347,7 +347,7 @@
             {
               "cells": [
                 {
-                  "html": "Piso 2<span class=\"en-inline\">Second Floor</span><br><em>175 Lugares · Seats</em>",
+                  "html": "Piso 2<span class=\"en-inline\">Second Floor</span><br><em>183 Lugares · Seats</em>",
                   "class": "col-type",
                   "rowspan": 2
                 },
@@ -366,7 +366,7 @@
                   "html": "Camarotes 2ª Lateral<span class=\"en-inline\">2nd Tier Side Boxes</span>"
                 },
                 {
-                  "html": "28",
+                  "html": "36",
                   "class": "col-qty"
                 }
               ]
@@ -619,7 +619,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong>: O chão do palco fica a 1,70m da cota 0 do Portão de carga · <span class=\"en-inline\"><strong>Note:</strong> The stage floor is 1.70m above the loading gate's ground level</span>",
+              "note": "<strong>Nota</strong>: O chão do palco fica a 1,70m da cota 0 do Portão de carga<span class=\"en-inline\"><strong>Note:</strong> The stage floor is 1.70m above the loading gate's ground level</span>",
               "colspan": 4
             }
           ]
@@ -5034,7 +5034,7 @@
                   "rowspan": 3
                 },
                 {
-                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (PDF)"
+                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos<span class=\"en-inline\">Technical drawings</span></a> <strong>(PDF)</strong>"
                 }
               ]
             },
@@ -5042,7 +5042,7 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.dwg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (DWG)"
+                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.dwg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos<span class=\"en-inline\">Technical drawings</span></a> <strong>(DWG)</strong>"
                 }
               ]
             },
@@ -5050,11 +5050,11 @@
               "cells": [
                 
                 {
-                  "html": "<a href=\"anexos/SLTM_SLMC_MapaVaras_FlyBarsList_2026_2027_PT_EN_semV15.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Mapa de Varas <em>Fly Bar List</em></a> (PDF)"
+                  "html": "<a href=\"anexos/SLTM_SLMC_MapaVaras_FlyBarsList_2026_2027_PT_EN_semV15.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Mapa de Varas<span class=\"en-inline\">Fly Bar List</span></a>"
                 }
               ]
-            },
-              {
+            },       
+            {
               "cells": [
                 {
                   "html": "Manuais <em>Manuals</em>",
@@ -5111,11 +5111,20 @@
               "cells": [
                 {
                   "html": "Normas de Funcionamento e Informações Úteis <em>Operating Rules and Useful Information</em>",
-                  "class": "col-type"
+                  "class": "col-type",
+                  "rowspan": 2
                 },
                 {
-                  "html": "<a href=\"https://guia-saoluiz.my.canva.site/guia\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Guia do São Luiz <em>São Luiz Guide</em></a>"
+                  "html": "<a href=\"https://guia-saoluiz.my.canva.site/guia\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Guia do São Luiz<span class=\"en-inline\">São Luiz Guide</span></a>"
               }
+              ]
+            },
+              {
+              "cells": [
+                
+                {
+                  "html": "<a href=\"anexos/MapaSala_SLMC.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Planta de Lotação<span class=\"en-inline\">Seating plan</span></a>"
+                }
               ]
             }
           ]
