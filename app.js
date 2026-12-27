@@ -257,6 +257,9 @@ function createBilingualIntroElement(block) {
 function createCardElement(card, extraMargin) {
   const div = document.createElement('div');
   div.className = 'info-card' + (card.neutral ? ' neutral' : '');
+  if (card.class) {
+    div.classList.add(...card.class.split(/\s+/));
+  }
   if (extraMargin) {
     div.style.marginBottom = '1.25rem';
   }

@@ -116,6 +116,7 @@
             },
             {
               "neutral": true,
+              "class": "tour-3d-card",
               "items": [
                 {
                   "html": "Para aceder à visita virtual em 3D das zonas de público e de bastidores do São Luiz Teatro Municipal <a href=\"https://my.matterport.com/show/?m=Wyy7hs77eEv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">clique aqui</a>.",
@@ -126,7 +127,7 @@
                   "class": "en-line"
                 }
               ],
-              "title": "Visita Virtual 3D <em>Virtual Tour</em>"
+              "title": "<a href=\"https://my.matterport.com/show/?m=Wyy7hs77eEv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"tour-3d-title-link\">Visita Virtual 3D <em>Virtual Tour</em></a>"
             }
           ]
         },
