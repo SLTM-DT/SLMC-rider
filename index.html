@@ -34,13 +34,14 @@
         ☰ Menu
       </button>
       <div class="nav-links" id="navLinks" role="navigation" aria-label="Capítulos"></div>
-      <div class="tools-bar">
-        <button type="button" class="btn-print" onclick="window.print()">Imprimir / PDF</button>
+   <div class="tools-bar">
+        <button type="button" id="langToggle" class="btn-lang" aria-label="Alternar idioma do menu">PT / EN</button>
         <input type="search" id="riderSearch" class="search-input" placeholder="Pesquisar equipamento...">
         <div id="searchStatus" class="search-status">
           <span id="searchCount"></span>
           <button type="button" class="search-clear" onclick="clearSearch()">Limpar</button>
         </div>
+        <button type="button" class="btn-print" onclick="window.print()">Imprimir / PDF</button>
       </div>
     </div>
   </header>
@@ -64,6 +65,7 @@
       <div id="footerLeft"><strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra · Rider Técnico / <em>Technical Rider</em></div>
       <div id="footerRight">Temporada 2026 / 2027 · Rua António Maria Cardoso, 38, 1200-027 Lisboa</div>
       <div id="footerDisclaimer" class="footer-disclaimer"></div>
+      <div id="footer-last-updated" class="footer-last-updated"></div>
     </footer>
   </main>
 

@@ -8,6 +8,7 @@ async function initRider() {
     const data = await response.json();
     renderMeta(data.meta, lastModified);
     renderNavigation(data.navigation);
+    setupNavLanguageToggle();
     setupMobileNav();
     renderHero(data.heroFigure, data.heroIntro);
     renderChapters(data.chapters);
@@ -50,11 +51,15 @@ function setupMobileNav() {
     }
   });
 
-  function handleOutsidePress(event) {
+function handleOutsidePress(event) {
     if (!mobileQuery.matches) return;
     if (!navLinks.classList.contains('is-open')) return;
     if (Date.now() - openedAt < 120) return; // evita fechar no próprio toque de abertura
-    if (navLinks.contains(event.target) || toggleBtn.contains(event.target)) return;
+    if (
+      navLinks.contains(event.target) ||
+      toggleBtn.contains(event.target) ||
+      event.target.closest('.tools-bar')
+    ) return;
     setMenuOpen(false);
   }
 
@@ -124,6 +129,13 @@ function renderMeta(meta, lastModifiedHeader) {
     lastUpdatedEl.textContent = formatLastModified(lastModifiedHeader) || meta.lastUpdated || '';
   }
 
+  const updatedText = formatLastModified(lastModifiedHeader) || meta.lastUpdated || '';
+  if (lastUpdatedEl) {
+  lastUpdatedEl.textContent = updatedText;
+  }
+  
+  setElementText('footer-last-updated', updatedText);
+
   const footerRightEl = document.getElementById('footerRight');
   if (footerRightEl) {
   const footerLogoSrc = meta.footerLogoSrc || meta.logoSrc || meta.docLogoSrc;
@@ -134,15 +146,82 @@ function renderMeta(meta, lastModifiedHeader) {
   }
 }
 
+let navLang = 'pt';
+let cachedNavItems = [];
+
 function renderNavigation(navItems) {
+  if (navItems) cachedNavItems = navItems;
   const navContainer = document.getElementById('navLinks');
   if (!navContainer) return;
+
   navContainer.innerHTML = '';
-  (navItems || []).forEach(item => {
+  cachedNavItems.forEach(item => {
     const a = document.createElement('a');
     a.href = item.href;
-    a.textContent = item.label;
+    a.textContent = navLang === 'en' && item.labelEn ? item.labelEn : item.label;
     navContainer.appendChild(a);
+  });
+}
+
+function setupNavLanguageToggle() {
+  const langBtn = document.getElementById('langToggle');
+  if (!langBtn) return;
+
+  function updateBtnLabel() {
+    langBtn.innerHTML = navLang === 'pt'
+      ? '<strong>PT</strong> / EN'
+      : 'PT / <strong>EN</strong>';
+  }
+
+  updateBtnLabel();
+
+  langBtn.addEventListener('click', () => {
+    navLang = navLang === 'pt' ? 'en' : 'pt';
+    updateBtnLabel();
+    renderNavigation();
+  });
+}
+
+function updateUiLanguage() {
+  const isEn = navLang === 'en';
+
+  const langBtn = document.getElementById('langToggle');
+  if (langBtn) {
+    langBtn.innerHTML = isEn ? 'PT / <strong>EN</strong>' : '<strong>PT</strong> / EN';
+  }
+
+  const searchInput = document.getElementById('riderSearch');
+  if (searchInput) {
+    searchInput.placeholder = isEn ? 'Search equipment...' : 'Pesquisar equipamento...';
+  }
+
+  const clearBtn = document.querySelector('#searchStatus .search-clear');
+  if (clearBtn) {
+    clearBtn.textContent = isEn ? 'Clear' : 'Limpar';
+  }
+
+  const printBtn = document.querySelector('.btn-print');
+  if (printBtn) {
+    printBtn.textContent = isEn ? 'Print / PDF' : 'Imprimir / PDF';
+  }
+  const prevBtn = document.getElementById('searchPrevBtn');
+  if (prevBtn) prevBtn.textContent = isEn ? '↑ Previous' : '↑ Anterior';
+
+  const nextBtn = document.getElementById('searchNextBtn');
+  if (nextBtn) nextBtn.textContent = isEn ? 'Next ↓' : 'Seguinte ↓';
+}
+
+function setupNavLanguageToggle() {
+  const langBtn = document.getElementById('langToggle');
+  if (!langBtn) return;
+
+  updateUiLanguage();
+
+  langBtn.addEventListener('click', () => {
+    navLang = navLang === 'pt' ? 'en' : 'pt';
+    updateUiLanguage();
+    renderNavigation();
+    refreshSearchCountText();
   });
 }
 
@@ -611,6 +690,42 @@ function setupSearch() {
       focusSearchHit(e.shiftKey ? currentHitIndex - 1 : currentHitIndex + 1, true);
     }
   });
+}
+
+function formatSearchCountText(matches, rawQuery) {
+  if (navLang === 'en') {
+    return matches === 1
+      ? `1 record found for "${rawQuery}"`
+      : `${matches} records found for "${rawQuery}"`;
+  }
+  return matches === 1
+    ? `1 registo encontrado para "${rawQuery}"`
+    : `${matches} registos encontrados para "${rawQuery}"`;
+}
+
+function setSearchCountText(text) {
+  const searchCount = document.getElementById('searchCount');
+  const searchStatus = document.getElementById('searchStatus');
+  if (!searchCount) return;
+
+  searchCount.textContent = text;
+  searchCount.title = text;
+  if (searchStatus) {
+    searchStatus.title = text;
+  }
+}
+
+function refreshSearchCountText() {
+  const searchInput = document.getElementById('riderSearch');
+  const searchStatus = document.getElementById('searchStatus');
+  const searchCount = document.getElementById('searchCount');
+  if (!searchInput || !searchStatus || !searchCount) return;
+
+  const rawQuery = searchInput.value.trim();
+  if (!rawQuery || !searchStatus.classList.contains('active')) return;
+
+  const matches = document.querySelectorAll('tbody tr.search-target-row').length;
+  searchCount.textContent = formatSearchCountText(matches, rawQuery);
 }
 
 function clearSearch() {

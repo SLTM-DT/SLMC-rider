@@ -14,40 +14,16 @@
     "footerRight": "",
     "footerDisclaimer": "© 2026–2027 Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.<span class=\"en-sub\">© 2026–2027 All rights reserved. External links are illustrative only and non-binding. Subject to change without notice.</span>"
   },
-  "navigation": [
-    {
-      "href": "#info",
-      "label": "Info"
-    },
-    {
-      "href": "#sala-lmc",
-      "label": "1. Sala"
-    },
-    {
-      "href": "#maquinaria",
-      "label": "2. Maquinaria"
-    },
-    {
-      "href": "#iluminacao",
-      "label": "3. Iluminação"
-    },
-    {
-      "href": "#som",
-      "label": "4. Som"
-    },
-    {
-      "href": "#video",
-      "label": "5. Vídeo"
-    },
-    {
-      "href": "#comunicacoes",
-      "label": "6. Comunicações"
-    },
-    {
-      "href": "#anexos",
-      "label": "7. Anexos"
-    }
-  ],
+"navigation": [
+  { "href": "#info", "label": "Info", "labelEn": "Info" },
+  { "href": "#sala-lmc", "label": "1. Sala", "labelEn": "1. Venue" },
+  { "href": "#maquinaria", "label": "2. Maquinaria", "labelEn": "2. Machinery" },
+  { "href": "#iluminacao", "label": "3. Iluminação", "labelEn": "3. Lighting" },
+  { "href": "#som", "label": "4. Som", "labelEn": "4. Sound" },
+  { "href": "#video", "label": "5. Vídeo", "labelEn": "5. Video" },
+  { "href": "#comunicacoes", "label": "6. Comunicações", "labelEn": "6. Comms" },
+  { "href": "#anexos", "label": "7. Anexos", "labelEn": "7. Annexes" }
+],
   "heroFigure": {
     "type": "figure",
     "src": "imagens/fachada-sao-luiz.jpg",
@@ -1373,7 +1349,7 @@
             {
               "cells": [
                 {
-                  "html": "Ciclorama <em>Cyclorama</em>",
+                  "html": "Cicloramas <em>Cycloramas</em>",
                   "class": "col-type",
                   "rowspan": 3
                 },
@@ -1535,7 +1511,7 @@
                 },
                 {
                   
-                  "html": "Regulável em Incrementos de 20 cm (máx. 100 cm)<br><em>Adjustable in 20 cm increments (max. 100 cm)</em>",
+                  "html": "Regulável em Incrementos de 20 cm (máx. 100 cm)<br><span class=\"en-inline\">Adjustable in 20 cm increments (max. 100 cm)</span>",
                   "class": "col-num",
                   "rowspan": 2
                 },
@@ -1750,7 +1726,7 @@
                   "class": "col-type"
                 },
                 {
-                  "html": "—"
+                  "html": "<a href=\"anexos/cadeira_orquestra_preta.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Imagem de referência<span class=\"en-inline\">Reference image</span></a>"
                 },
                 {
                   "html": "30",
@@ -1964,7 +1940,8 @@
               "cells": [
                 {
                   "html": "Piano de cauda de concerto <em>Concert grand piano</em>",
-                  "class": "col-type"
+                  "class": "col-type",
+                  "rowspan": 2
                 },
                 {
                   "html": "<a href=\"https://www.steinway.com/pianos/steinway/grand/model-d?srsltid=AfmBOopBbzw6jScgjCAZv9bm2F3GhOqKtbKgC8SYNsI5EkqHbVgKfO4i\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Steinway &amp; Sons Model D</a>"
@@ -1980,10 +1957,6 @@
             },
             {
               "cells": [
-                {
-                  "html": "Piano de cauda de concerto <em>Concert grand piano",
-                  "class": "col-type"
-                },
                 {
                   "html": "<a href=\"https://www.grotrian.de/en/instruments/grand-pianos/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Grotrian-Steinweg</a>"
                 },
@@ -3905,7 +3878,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Bege<span class=\"en-inline\">Beije</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
+                  "html": "Bege<span class=\"en-inline\">Beige</span>, ficha TA4F<span class=\"en-inline\">connector</span>"
                 }
               ]
             },
@@ -5034,7 +5007,7 @@
                   "rowspan": 3
                 },
                 {
-                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos<span class=\"en-inline\">Technical drawings</span></a> <strong>(PDF)</strong>"
+                  "html": "><strong>(PDF)</strong>"
                 }
               ]
             },

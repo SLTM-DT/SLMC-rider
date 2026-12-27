@@ -78,40 +78,57 @@
     border-color: var(--accent-red);    
   }
 
+  .nav-links .nav-en {
+  font-size: 0.7rem;
+  font-style: italic;
+  font-weight: 400;
+  color: #767676; /* cinzento mais suave que --text-muted */
+  margin-top: 0.06rem;
+  letter-spacing: 0.01em;
+}
+
   .tools-bar {
     display: flex;
     align-items: center;
     gap: 0.5rem;
   }
 
-  .search-input {
-    font-family: var(--font-sans);
-    font-size: 0.82rem;
-    padding: 0.32rem 0.65rem;
-    border: 1px solid var(--border-mid);
-    border-radius: 4px;
-    width: 195px;
-    color: var(--text-primary);
-    background: #fff;
-  }
+.search-input {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  padding: 0.32rem 0.65rem;
+  border: 1px solid var(--border-mid);
+  border-radius: 4px;
+  flex: 1 1 150px;
+  min-width: 95px;
+  max-width: 195px;
+  color: var(--text-primary);
+  background: #fff;
+}
 
   .search-input:focus {
     outline: none;
     border-color: var(--accent-red);
   }
 
-  .btn-print {
-    font-family: var(--font-sans);
-    font-size: 0.8rem;
-    font-weight: 500;
-    padding: 0.34rem 0.7rem;
-    border: 1px solid var(--border-mid);
-    border-radius: 4px;
-    background: var(--bg-subtle);
-    color: var(--text-primary);
-    cursor: pointer;
-    transition: all 0.15s;
-  }
+.btn-print {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.34rem 0;
+  flex: 0 0 116px;
+  width: 116px;
+  min-width: 116px;
+  max-width: 116px;
+  text-align: center;
+  white-space: nowrap;
+  border: 1px solid var(--border-mid);
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.15s;
+}
 
   .btn-print:hover {
     border-color: var(--accent-red);
@@ -798,6 +815,11 @@ h3#sala-lmc.subchapter-title {
   cursor: pointer;
 }
 
+.footer-last-updated {
+  flex-basis: 100% !important;
+  text-align: right !important;
+}
+
 @media (max-width: 900px) {
   .nav-toggle {
     display: inline-flex;
@@ -834,25 +856,59 @@ h3#sala-lmc.subchapter-title {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.45rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .topbar-inner .search-status {
-  display: none;
-  margin: 0;
-  padding: 0.28rem 0.55rem;
-  background: var(--bg-subtle);
-  border: 1px solid var(--border-mid);
-  border-radius: 4px;
-  font-size: 0.78rem;
-  color: var(--text-secondary);
+  display: inline-flex;
   align-items: center;
   gap: 0.45rem;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 0;
+  opacity: 0;
+  padding: 0.28rem 0;
+  margin: 0 -0.22rem; /* anula o gap quando fechado */
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
   white-space: nowrap;
+  overflow: hidden;
+  pointer-events: none;
+  transition:
+    max-width 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease,
+    padding 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease;
 }
 
 .topbar-inner .search-status.active {
-  display: inline-flex;
+  max-width: 310px;
+  opacity: 1;
+  padding: 0.28rem 0.55rem;
+  margin: 0;
+  border-color: var(--border-mid);
+  pointer-events: auto;
+}
+
+.topbar-inner .search-status #searchCount {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.topbar-inner .search-actions,
+.topbar-inner .search-clear,
+.btn-lang,
+.btn-print {
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 @media (max-width: 900px) {
@@ -872,3 +928,67 @@ h3#sala-lmc.subchapter-title {
   display: block;
   flex-shrink: 0;
 }
+
+.footer-last-updated {
+  flex-basis: 100%;
+  text-align: right;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.btn-lang {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.34rem 0.6rem;
+  border: 1px solid var(--border-mid);
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.btn-lang strong {
+  color: var(--accent-red);
+  font-weight: 700;
+}
+
+.btn-lang:hover {
+  border-color: var(--accent-red);
+  color: var(--text-primary);
+}
+
+@media (min-width: 901px) {
+  .topbar-inner {
+    align-items: center;
+    row-gap: 0.6rem;
+  }
+
+  /* 1.ª linha: Logo à esquerda */
+  .topbar-inner .brand-mini {
+    order: 1;
+  }
+
+  /* 1.ª linha: Trio PT/EN + Pesquisa + Imprimir à direita */
+  .topbar-inner .tools-bar {
+    order: 2;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  /* 2.ª linha: Botões de navegação a ocupar a largura toda */
+  .topbar-inner .nav-links {
+    order: 3;
+    flex-basis: 100%;
+    width: 100%;
+    justify-content: center;
+    gap: 0.35rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border-light);
+  }
+}
+
