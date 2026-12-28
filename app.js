@@ -154,11 +154,34 @@ function renderNavigation(navItems) {
   const navContainer = document.getElementById('navLinks');
   if (!navContainer) return;
 
+  const isEn = navLang === 'en';
+  navContainer.classList.toggle('is-en', isEn);
+
   navContainer.innerHTML = '';
   cachedNavItems.forEach(item => {
     const a = document.createElement('a');
     a.href = item.href;
-    a.textContent = navLang === 'en' && item.labelEn ? item.labelEn : item.label;
+
+    const labelText = isEn && item.labelEn ? item.labelEn : item.label;
+    const match = labelText.match(/^(\d+\.\s*)(.+)$/);
+
+    if (match) {
+      const numSpan = document.createElement('span');
+      numSpan.className = 'nav-num';
+      numSpan.textContent = match[1];
+
+      const textSpan = document.createElement('span');
+      textSpan.className = 'nav-label';
+      textSpan.textContent = match[2];
+
+      a.append(numSpan, textSpan);
+    } else {
+      const textSpan = document.createElement('span');
+      textSpan.className = 'nav-label';
+      textSpan.textContent = labelText;
+      a.appendChild(textSpan);
+    }
+
     navContainer.appendChild(a);
   });
 }
