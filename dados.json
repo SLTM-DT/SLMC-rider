@@ -1956,7 +1956,7 @@
                 }
               ]
             },
-            {
+         {
               "cells": [
                 {
                   "html": "<a href=\"https://www.grotrian.de/en/instruments/grand-pianos/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Grotrian-Steinweg</a>"
@@ -1966,9 +1966,13 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "—"
+                  "html": "Não permitido piano preparado ou intervenções no instrumento. <span class=\"en-inline\">Prepared piano or modifications to the instrument are not permitted.</span>"
                 }
               ]
+            },           
+            {
+              "cells": [
+             ]
             },
             {
               "cells": [
