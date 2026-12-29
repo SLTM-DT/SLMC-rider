@@ -1034,29 +1034,3 @@ h3#sala-lmc.subchapter-title {
   margin-top: 0.15rem;
 }
 
-@media (max-width: 900px) {
-  .topbar-inner .nav-toggle {
-    order: 2;
-    margin-left: auto;
-  }
-
-  .topbar-inner .tools-bar {
-    display: none;
-    width: 100%;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.45rem;
-    order: 3;
-    padding-top: 0.5rem;
-    border-top: 1px solid var(--border-light);
-  }
-
-  .topbar-inner .nav-links.is-open {
-    order: 4;
-  }
-
-  .topbar-inner.is-open .tools-bar,
-  .topbar-inner:has(.nav-links.is-open) .tools-bar {
-    display: flex;
-  }
-}

@@ -30,13 +30,11 @@ function setupMobileNav() {
   const navLinks = document.getElementById('navLinks');
   if (!toggleBtn || !navLinks) return;
 
-  const topbarInner = navLinks.closest('.topbar-inner');
   const mobileQuery = window.matchMedia('(max-width: 900px)');
   let openedAt = 0;
 
   function setMenuOpen(isOpen) {
     navLinks.classList.toggle('is-open', isOpen);
-    if (topbarInner) topbarInner.classList.toggle('is-open', isOpen);
     toggleBtn.setAttribute('aria-expanded', String(isOpen));
     if (isOpen) openedAt = Date.now();
   }
@@ -56,7 +54,7 @@ function setupMobileNav() {
 function handleOutsidePress(event) {
     if (!mobileQuery.matches) return;
     if (!navLinks.classList.contains('is-open')) return;
-    if (Date.now() - openedAt < 120) return;
+    if (Date.now() - openedAt < 120) return; // evita fechar no próprio toque de abertura
     if (
       navLinks.contains(event.target) ||
       toggleBtn.contains(event.target) ||
@@ -185,6 +183,25 @@ function renderNavigation(navItems) {
     }
 
     navContainer.appendChild(a);
+  });
+}
+
+function setupNavLanguageToggle() {
+  const langBtn = document.getElementById('langToggle');
+  if (!langBtn) return;
+
+  function updateBtnLabel() {
+    langBtn.innerHTML = navLang === 'pt'
+      ? '<strong>PT</strong> / EN'
+      : 'PT / <strong>EN</strong>';
+  }
+
+  updateBtnLabel();
+
+  langBtn.addEventListener('click', () => {
+    navLang = navLang === 'pt' ? 'en' : 'pt';
+    updateBtnLabel();
+    renderNavigation();
   });
 }
 
@@ -693,20 +710,10 @@ function setupSearch() {
     searchStatus.classList.add('active');
   });
 
-searchInput.addEventListener('keydown', function (e) {
+  searchInput.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && searchMarks.length > 0) {
       e.preventDefault();
-      const targetIndex = currentHitIndex < 0 ? 0 : (e.shiftKey ? currentHitIndex - 1 : currentHitIndex + 1);
-      focusSearchHit(targetIndex, true);
-
-      if (window.matchMedia('(max-width: 900px)').matches) {
-        const navLinks = document.getElementById('navLinks');
-        const toggleBtn = document.getElementById('navToggle');
-        const topbarInner = navLinks && navLinks.closest('.topbar-inner');
-        if (navLinks) navLinks.classList.remove('is-open');
-        if (topbarInner) topbarInner.classList.remove('is-open');
-        if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
-      }
+      focusSearchHit(e.shiftKey ? currentHitIndex - 1 : currentHitIndex + 1, true);
     }
   });
 }
