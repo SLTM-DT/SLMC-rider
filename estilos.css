@@ -567,18 +567,121 @@ tbody tr.search-target-row > td {
   }
 
   /* Responsive */
-  @media (max-width: 900px) {
-    .bilingual-intro,
-    .info-grid-2 {
-      grid-template-columns: 1fr;
-    }
-    .search-input {
-      width: 145px;
-    }
-    .table-wrap table {
-      min-width: 600px;
-    }
-    .topbar {
+@media (max-width: 900px) {
+  .bilingual-intro,
+  .info-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand toggle"
+      "tools tools"
+      "nav   nav";
+    align-items: center;
+    gap: 0.45rem 0.6rem;
+    padding: 0.55rem 1rem;
+  }
+
+  .topbar-inner .brand-mini {
+    grid-area: brand;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    gap: 0.5rem;
+  }
+
+  .brand-mini img {
+    height: 22px;
+    flex-shrink: 0;
+  }
+
+  .brand-mini .brand-meta {
+    min-width: 0;
+  }
+
+  .brand-mini .topbar-brand {
+    font-size: clamp(0.66rem, 2.2vw, 0.76rem);
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .brand-mini .last-updated {
+    font-size: 0.56rem;
+  }
+
+  .topbar-inner .nav-toggle {
+    grid-area: toggle;
+    display: inline-flex;
+    align-self: center;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .topbar-inner .tools-bar {
+    grid-area: tools;
+    width: 100%;
+    padding-top: 0.45rem;
+    border-top: 1px solid var(--border-light);
+    gap: 0.4rem;
+  }
+
+  .topbar-inner .tools-bar .search-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: none;
+    width: auto;
+  }
+
+  .topbar-inner .tools-bar .btn-print {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    padding: 0.34rem 0.55rem;
+  }
+
+  .topbar-inner .nav-links {
+    grid-area: nav;
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding-top: 0.35rem;
+  }
+
+  .topbar-inner .nav-links.is-open {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    width: 100%;
+  }
+
+  .topbar-inner .nav-links.is-open a {
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .topbar-inner .search-status,
+  .topbar-inner .search-status.active {
+    display: none !important;
+  }
+
+  .table-wrap table {
+    min-width: 600px;
+  }
+
+  .topbar {
     transition: transform 0.25s ease, opacity 0.25s ease;
   }
 
@@ -587,7 +690,7 @@ tbody tr.search-target-row > td {
     opacity: 0;
     pointer-events: none;
   }
-  }
+}
 
  /* Print */
  @media print {
@@ -694,7 +797,7 @@ tbody tr.search-target-row > td {
   }
   
   .footer-logo-img {
-    height: 34px;
+    height: 10px;
   }
   
 }
@@ -803,10 +906,11 @@ h3#sala-lmc.subchapter-title {
 }
 
 .brand-mini .topbar-brand {
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  color: var(--text-secondary);
+font-size: clamp(0.68rem, 2.8vw, 0.82rem);
+line-height: 1.15;
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
 }
 
 .brand-mini .last-updated {
@@ -835,38 +939,6 @@ h3#sala-lmc.subchapter-title {
 .footer-last-updated {
   flex-basis: 100% !important;
   text-align: right !important;
-}
-
-@media (max-width: 900px) {
-  .nav-toggle {
-    display: inline-flex;
-  }
-
-  .topbar-inner .nav-links {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.25rem;
-    padding-top: 0.35rem;
-  }
-
-  .topbar-inner .nav-links.is-open {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.45rem;
-    width: 100%;
-  }
-
-  .topbar-inner .nav-links.is-open a {
-    display: inline-flex;
-    align-items: center;
-    width: auto;
-    flex: 0 0 auto;
-    white-space: nowrap;
-  }
 }
 
 .topbar-inner .tools-bar {
@@ -928,12 +1000,6 @@ h3#sala-lmc.subchapter-title {
   white-space: nowrap;
 }
 
-@media (max-width: 900px) {
-  .topbar-inner .search-status,
-  .topbar-inner .search-status.active {
-    display: none !important;
-  }
-}
 .footer-disclaimer {
     flex-basis: 100%;
     line-height: 1.45;
@@ -944,13 +1010,6 @@ h3#sala-lmc.subchapter-title {
   width: auto;
   display: block;
   flex-shrink: 0;
-}
-
-.footer-last-updated {
-  flex-basis: 100%;
-  text-align: right;
-  font-size: 0.78rem;
-  color: var(--text-muted);
 }
 
 .btn-lang {
@@ -1034,3 +1093,11 @@ h3#sala-lmc.subchapter-title {
   margin-top: 0.15rem;
 }
 
+@media (max-width: 480px) {
+.brand-mini .topbar-brand {
+  font-size: 0.68rem;
+ }
+.brand-mini .last-updated {
+  font-size: 0.55rem;
+ }
+}
