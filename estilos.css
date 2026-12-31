@@ -691,8 +691,7 @@ tbody tr.search-target-row > td {
     pointer-events: none;
   }
 }
-
- /* Print */
+ /* Print
  @media print {
   * {
     print-color-adjust: exact;
@@ -799,8 +798,34 @@ tbody tr.search-target-row > td {
   .footer-logo-img {
     height: 10px;
   }
-  
+
+  iframe,
+  video,
+  .no-print {
+    display: none !important;
+  }
+
+  * {
+    position: static !important;
+    backdrop-filter: none !important;
+  }
+
+  html,
+  body {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .table-wrap {
+    overflow: visible !important;
+  }
+
 }
+  */
   mark.search-hit {
   background-color: #fff3b0;
   color: var(--text-primary);
