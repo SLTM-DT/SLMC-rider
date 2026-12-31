@@ -80,7 +80,7 @@ function formatLastModified(headerValue) {
     month: '2-digit',
     year: 'numeric'
   }).format(date);
-  return `atualizado · updated ${formatted}`;
+  return `atualizado · updated · ${formatted}`;
 }
 
 function setElementText(id, value) {
@@ -99,9 +99,11 @@ function renderMeta(meta, lastModifiedHeader) {
 
   setElementText('topbarBrand', meta.topbarBrand || '');
 
-  const topbarLogo = document.getElementById('topbarLogo');
+const topbarLogo = document.getElementById('topbarLogo');
   if (topbarLogo) {
-    if (meta.logoSrc) topbarLogo.src = meta.logoSrc;
+    if (meta.logoSrc && topbarLogo.getAttribute('src') !== meta.logoSrc) {
+      topbarLogo.src = meta.logoSrc;
+    }
     topbarLogo.alt = meta.logoAlt || '';
   }
 

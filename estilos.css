@@ -82,21 +82,21 @@
   font-size: 0.7rem;
   font-style: italic;
   font-weight: 400;
-  color: #767676; /* cinzento mais suave que --text-muted */
+  color: #404040; /* cinzento mais suave que --text-muted */
   margin-top: 0.06rem;
   letter-spacing: 0.01em;
 }
 
 .nav-links.is-en a .nav-num {
   font-style: normal;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--text-secondary);
 }
 
 .nav-links.is-en a .nav-label {
   font-style: italic;
-  font-weight: 700;
-  color: #767676;
+  font-weight: 500;
+  color: #404040;
 }
 
 .nav-links.is-en a:hover .nav-num,

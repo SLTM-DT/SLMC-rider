@@ -7,12 +7,12 @@
     "docLogoSrc": "imagens/logo-sao-luiz.png",
     "footerLogoSrc": "imagens/logo-sao-luiz2.png",
     "institution": "São Luiz Teatro Municipal",
-    "riderLabel": "Rider Técnico <span class=\"en-inline\">Technical rider</span> · 2026 / 2027",
+    "riderLabel": "Rider Técnico <span class=\"en-inline\">Technical rider</span>",
     "lastUpdated": "Atualizado: 17/12/2026",
     "venue": "Sala Luis Miguel Cintra",
     "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra - Rider Técnico <span class=\"en-inline\">Technical Rider</span>",
     "footerRight": "",
-    "footerDisclaimer": "© 2026–2027 Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.<span class=\"en-sub\">© 2026–2027 All rights reserved. External links are illustrative only and non-binding. Subject to change without notice.</span>"
+    "footerDisclaimer": "© Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.<span class=\"en-sub\">© All rights reserved. External links are illustrative only and non-binding. Subject to change without notice.</span>"
   },
 "navigation": [
   { "href": "#info", "label": "Info", "labelEn": "Info" },
@@ -1966,7 +1966,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Não permitido piano preparado ou intervenções no instrumento. <span class=\"en-inline\">Prepared piano or modifications to the instrument are not permitted.</span>"
+                  "html": "Não permitido piano preparado ou intervenções no instrumento.<span class=\"en-inline\">Prepared piano or modifications to the instrument are not permitted.</span>"
                 }
               ]
             },           
