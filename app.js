@@ -32,11 +32,33 @@ function setupMobileNav() {
 
   const mobileQuery = window.matchMedia('(max-width: 900px)');
   let openedAt = 0;
+  let openScrollY = 0;
+  let lastScrollY = Math.max(0, window.scrollY);
+  let closingFromLink = false;
+  let ignoreScrollCloseUntil = 0;
+  let linkTimerId = null;
 
   function setMenuOpen(isOpen) {
     navLinks.classList.toggle('is-open', isOpen);
     toggleBtn.setAttribute('aria-expanded', String(isOpen));
-    if (isOpen) openedAt = Date.now();
+    if (isOpen) {
+      openedAt = Date.now();
+      openScrollY = Math.max(0, window.scrollY);
+      lastScrollY = openScrollY;
+    }
+  }
+
+  function armLinkScrollGuard(durationMs, shouldClose) {
+    clearTimeout(linkTimerId);
+    closingFromLink = true;
+    ignoreScrollCloseUntil = Date.now() + durationMs;
+    if (shouldClose) {
+      setMenuOpen(false);
+    }
+    linkTimerId = setTimeout(() => {
+      closingFromLink = false;
+      ignoreScrollCloseUntil = 0;
+    }, durationMs);
   }
 
   toggleBtn.addEventListener('click', event => {
@@ -46,27 +68,87 @@ function setupMobileNav() {
   });
 
   navLinks.addEventListener('click', event => {
-    if (mobileQuery.matches && event.target.closest('a')) {
-      setMenuOpen(false);
+    const link = event.target.closest('a');
+    if (!link || !mobileQuery.matches) return;
+
+    const href = link.getAttribute('href') || '';
+    const isAnchorLink = href.startsWith('#');
+
+    if (isAnchorLink) {
+      // Mantém o menu aberto durante o scroll suave até à secção
+      armLinkScrollGuard(3500, false);
+    } else {
+      armLinkScrollGuard(600, true);
     }
   });
 
-function handleOutsidePress(event) {
-    if (!mobileQuery.matches) return;
-    if (!navLinks.classList.contains('is-open')) return;
-    if (Date.now() - openedAt < 120) return; // evita fechar no próprio toque de abertura
-    if (
-      navLinks.contains(event.target) ||
-      toggleBtn.contains(event.target) ||
-      event.target.closest('.tools-bar')
-    ) return;
-    setMenuOpen(false);
+  window.addEventListener('scrollend', () => {
+    if (!closingFromLink) return;
+    clearTimeout(linkTimerId);
+    closingFromLink = false;
+    ignoreScrollCloseUntil = 0;
+    lastScrollY = Math.max(0, window.scrollY);
+  }, { passive: true });
+
+  function releaseLinkScrollGuard() {
+  clearTimeout(linkTimerId);
+  closingFromLink = false;
+  ignoreScrollCloseUntil = 0;
+}
+
+window.addEventListener('wheel', releaseLinkScrollGuard, { passive: true });
+window.addEventListener('touchstart', releaseLinkScrollGuard, { passive: true });
+
+  function releaseLinkScrollGuard() {
+    clearTimeout(linkTimerId);
+    closingFromLink = false;
+    ignoreScrollCloseUntil = 0;
+    openScrollY = Math.max(0, window.scrollY);
+    lastScrollY = openScrollY;
   }
 
-  document.addEventListener('pointerdown', handleOutsidePress, { passive: true });
+  window.addEventListener('wheel', releaseLinkScrollGuard, { passive: true });
+
+  window.addEventListener('scrollend', () => {
+    if (!closingFromLink) return;
+    releaseLinkScrollGuard();
+  }, { passive: true });
+
+  function handleScrollClose() {
+    const currentScrollY = Math.max(0, window.scrollY);
+
+    if (!mobileQuery.matches || !navLinks.classList.contains('is-open')) {
+      lastScrollY = currentScrollY;
+      return;
+    }
+
+    if (closingFromLink || Date.now() < ignoreScrollCloseUntil || isSearchProgrammaticScroll) {
+      lastScrollY = currentScrollY;
+      return;
+    }
+
+    if (Date.now() - openedAt < 220) {
+      lastScrollY = currentScrollY;
+      return;
+    }
+
+    const movedDownFromOpen = currentScrollY - openScrollY > 40;
+    const deltaDown = currentScrollY - lastScrollY > 4;
+
+    if (movedDownFromOpen && deltaDown) {
+      setMenuOpen(false);
+    }
+
+    lastScrollY = currentScrollY;
+  }
+
+  window.addEventListener('scroll', handleScrollClose, { passive: true });
 
   mobileQuery.addEventListener('change', event => {
     if (!event.matches) {
+      clearTimeout(linkTimerId);
+      closingFromLink = false;
+      ignoreScrollCloseUntil = 0;
       setMenuOpen(false);
     }
   });
@@ -159,7 +241,9 @@ function renderNavigation(navItems) {
   const isEn = navLang === 'en';
   navContainer.classList.toggle('is-en', isEn);
 
-  navContainer.innerHTML = '';
+  const inner = document.createElement('div');
+  inner.className = 'nav-links-inner';
+
   cachedNavItems.forEach(item => {
     const a = document.createElement('a');
     a.href = item.href;
@@ -184,8 +268,10 @@ function renderNavigation(navItems) {
       a.appendChild(textSpan);
     }
 
-    navContainer.appendChild(a);
+    inner.appendChild(a);
   });
+
+  navContainer.replaceChildren(inner);
 }
 
 function setupNavLanguageToggle() {

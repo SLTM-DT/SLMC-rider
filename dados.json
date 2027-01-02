@@ -1367,13 +1367,33 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "PVC cinzento-médio <span class=\"en-sub\">Mid-grey PVC</span>",
+                  "html": "PVC branco <span class=\"en-sub\">White PVC</span>",
                   "class": "col-num"
                 }
               ]
             },
             {
               "cells": [              
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "15,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "8,00m",
+                  "class": "col-num"
+                },
+                {
+                  "html": "PVC cinzento-médio <span class=\"en-sub\">Mid-grey PVC</span>",
+                  "class": "col-num"
+                }
+              ]
+            },
+            {
+              "cells": [             
                 {
                   "html": "1",
                   "class": "col-qty"
@@ -1388,26 +1408,6 @@
                 },
                 {
                   "html": "PVC cinzento-antracite <span class=\"en-sub\">Charcoal grey PVC</span>",
-                  "class": "col-num"
-                }
-              ]
-            },
-            {
-              "cells": [             
-                {
-                  "html": "1",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "15,00m",
-                  "class": "col-num"
-                },
-                {
-                  "html": "8,00m",
-                  "class": "col-num"
-                },
-                {
-                  "html": "PVC branco <span class=\"en-sub\">White PVC</span>",
                   "class": "col-num"
                 }
               ]
@@ -1867,7 +1867,7 @@
             {
               "cells": [
                 {
-                  "html": "Estantes de música em madeira <em>Wooden music stands</em>",
+                  "html": "Estantes de música<em>Music stands</em>",
                   "class": "col-type"
                 },
                 {
@@ -1878,14 +1878,14 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "—"
+                  "html": "Material: madeira <span class=\"en-sub\">Material: wood</span>"
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Estantes para maestro em madeira <em>Wooden conductor's music stands</em>",
+                  "html": "Estantes para maestro <em>Conductor's music stands</em>",
                   "class": "col-type"
                 },
                 {
@@ -1896,7 +1896,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "—"
+                  "html": "Material: madeira <span class=\"en-sub\">Material: wood</span>"
                 }
               ]
             },
@@ -2211,7 +2211,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Lâmpadas: CP60; CP61; CP62<span class=\"en-inline\">Lamps</span>"
+                  "html": "Lâmpadas<span class=\"en-inline\">Lamps</span>: CP60; CP61; CP62"
                 },
                 {
                   "html": "36 Porta-Filtros<span class=\"en-inline\">Color Frame</span>"
